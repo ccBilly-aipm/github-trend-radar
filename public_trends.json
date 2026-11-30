@@ -1,0 +1,1232 @@
+{
+  "schema": "github-trend-radar-public/v2.0",
+  "updated_at": "2026-11-30",
+  "scoring_version": "1.1.0",
+  "lifecycle_policy_version": "2.0.0",
+  "scoring_summary": {
+    "code_activity": 0.25,
+    "builder_endorsement": 0.3,
+    "demand_density": 0.25,
+    "star_momentum": 0.2
+  },
+  "indexed_repos_count": 24,
+  "trend_clusters_30d": [
+    {
+      "tag": "agent-skills",
+      "weight_sum": 33.3,
+      "builders": [
+        "MagicCube",
+        "NTaylorMullen",
+        "RomneyDa",
+        "SandyTao520",
+        "WillemJiang",
+        "abhipatel12",
+        "ant-kurt",
+        "asasemahmed",
+        "ashwin-ant",
+        "bcherny",
+        "bogini",
+        "chrisguidry",
+        "cj-ant",
+        "ericharmeling",
+        "henry-byted",
+        "hetaoBackend",
+        "hyeonsang010716",
+        "jacob314",
+        "jlowin",
+        "klazuka",
+        "obviyus",
+        "peterlai-ant",
+        "poteat",
+        "rlancemartin",
+        "scidomino",
+        "shakkernerd",
+        "steipete",
+        "strawgate",
+        "vincentkoc",
+        "zzstoatzz"
+      ]
+    },
+    {
+      "tag": "agent-sandbox",
+      "weight_sum": 27.1,
+      "builders": [
+        "CreatixChu",
+        "LegGasai",
+        "MagicCube",
+        "RomneyDa",
+        "WillemJiang",
+        "Winoren",
+        "Yzzz88",
+        "aibrahim-oai",
+        "begoniezhao",
+        "bolinfest",
+        "etraut-openai",
+        "henry-byted",
+        "hetaoBackend",
+        "hyeonsang010716",
+        "imccyu",
+        "jif-oai",
+        "lyingbug",
+        "obviyus",
+        "pakrym-oai",
+        "shakkernerd",
+        "steipete",
+        "tianyicui",
+        "turtle1999",
+        "vincentkoc",
+        "voidkey"
+      ]
+    },
+    {
+      "tag": "mcp-server",
+      "weight_sum": 20.3,
+      "builders": [
+        "MagMueller",
+        "ant-kurt",
+        "asasemahmed",
+        "ashwin-ant",
+        "bcherny",
+        "bogini",
+        "chrisguidry",
+        "cliffhall",
+        "dsp-ant",
+        "gregpr07",
+        "jlowin",
+        "jspahrsummers",
+        "mertunsall",
+        "olaservo",
+        "pirate",
+        "poteat",
+        "sauravpanda",
+        "strawgate",
+        "tadasant",
+        "zzstoatzz"
+      ]
+    },
+    {
+      "tag": "tool-calling",
+      "weight_sum": 19.6,
+      "builders": [
+        "CreatixChu",
+        "LegGasai",
+        "asasemahmed",
+        "chrisguidry",
+        "cj-ant",
+        "cliffhall",
+        "dsp-ant",
+        "ericharmeling",
+        "imccyu",
+        "jlowin",
+        "jspahrsummers",
+        "klazuka",
+        "olaservo",
+        "peterlai-ant",
+        "rlancemartin",
+        "strawgate",
+        "tadasant",
+        "tianyicui",
+        "turtle1999",
+        "zzstoatzz"
+      ]
+    },
+    {
+      "tag": "coding-agent",
+      "weight_sum": 16.2,
+      "builders": [
+        "NTaylorMullen",
+        "SandyTao520",
+        "abhipatel12",
+        "aibrahim-oai",
+        "ant-kurt",
+        "ashwin-ant",
+        "bcherny",
+        "bogini",
+        "bolinfest",
+        "etraut-openai",
+        "jacob314",
+        "jif-oai",
+        "pakrym-oai",
+        "poteat",
+        "scidomino"
+      ]
+    },
+    {
+      "tag": "cli-workflow",
+      "weight_sum": 16.2,
+      "builders": [
+        "NTaylorMullen",
+        "SandyTao520",
+        "abhipatel12",
+        "aibrahim-oai",
+        "ant-kurt",
+        "ashwin-ant",
+        "bcherny",
+        "bogini",
+        "bolinfest",
+        "etraut-openai",
+        "jacob314",
+        "jif-oai",
+        "pakrym-oai",
+        "poteat",
+        "scidomino"
+      ]
+    },
+    {
+      "tag": "agent-harness",
+      "weight_sum": 8.7,
+      "builders": [
+        "CreatixChu",
+        "LegGasai",
+        "NTaylorMullen",
+        "SandyTao520",
+        "abhipatel12",
+        "imccyu",
+        "jacob314",
+        "scidomino",
+        "tianyicui",
+        "turtle1999"
+      ]
+    },
+    {
+      "tag": "document-parsing",
+      "weight_sum": 8.0,
+      "builders": [
+        "Winoren",
+        "Yzzz88",
+        "begoniezhao",
+        "cj-ant",
+        "ericharmeling",
+        "klazuka",
+        "lyingbug",
+        "peterlai-ant",
+        "rlancemartin",
+        "voidkey"
+      ]
+    },
+    {
+      "tag": "personal-agent",
+      "weight_sum": 7.6,
+      "builders": [
+        "RomneyDa",
+        "obviyus",
+        "shakkernerd",
+        "steipete",
+        "vincentkoc"
+      ]
+    },
+    {
+      "tag": "local-inference",
+      "weight_sum": 6.9,
+      "builders": [
+        "CISC",
+        "JohannesGaessler",
+        "ggerganov",
+        "ngxson",
+        "slaren"
+      ]
+    },
+    {
+      "tag": "quantization",
+      "weight_sum": 6.9,
+      "builders": [
+        "CISC",
+        "JohannesGaessler",
+        "ggerganov",
+        "ngxson",
+        "slaren"
+      ]
+    }
+  ],
+  "top_repos": [
+    {
+      "full_name": "openai/codex",
+      "url": "https://github.com/openai/codex",
+      "status": "indexed",
+      "repo_type": "code_runtime",
+      "repo_score": 100.0,
+      "score_breakdown": {
+        "code": 100.0,
+        "builder": 100.0,
+        "demand": 100.0,
+        "momentum": 100.0,
+        "penalty": 0.0
+      },
+      "tags": [
+        "coding-agent",
+        "cli-workflow",
+        "agent-sandbox"
+      ],
+      "one_liner": "OpenAI 开源本地 Coding Agent（Rust 核心 + CLI/IDE/桌面），以沙箱、审批与多端协同把代码代理落到真实工程。",
+      "stars": 136880,
+      "last_tag": "rust-v0.172.0",
+      "last_read_at": "2026-11-28"
+    },
+    {
+      "full_name": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw",
+      "status": "indexed",
+      "repo_type": "code_runtime",
+      "repo_score": 98.1,
+      "score_breakdown": {
+        "code": 100.0,
+        "builder": 100.0,
+        "demand": 100.0,
+        "momentum": 90.4,
+        "penalty": 0.0
+      },
+      "tags": [
+        "personal-agent",
+        "agent-skills",
+        "agent-sandbox"
+      ],
+      "one_liner": "跑在自己设备上的个人助理网关：Gateway + 20 多个聊天渠道 + 设备节点，把 Personal Agent 变成常驻本地基础设施。",
+      "stars": 395462,
+      "last_tag": "v2026.11.10",
+      "last_read_at": "2026-11-28"
+    },
+    {
+      "full_name": "anthropics/claude-code",
+      "url": "https://github.com/anthropics/claude-code",
+      "status": "indexed",
+      "repo_type": "release_hub",
+      "repo_score": 89.1,
+      "score_breakdown": {
+        "code": 63.7,
+        "builder": 94.0,
+        "demand": 100.0,
+        "momentum": 100.0,
+        "penalty": 0.0
+      },
+      "tags": [
+        "coding-agent",
+        "cli-workflow",
+        "agent-skills",
+        "mcp-server"
+      ],
+      "one_liner": "终端/IDE/桌面的 Coding Agent 发行与插件枢纽：用 hooks、skills、MCP 与遥测把编码代理做成可治理的工作流。",
+      "stars": 157602,
+      "last_tag": "v2.1.332",
+      "last_read_at": "2026-11-28"
+    },
+    {
+      "full_name": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "status": "indexed",
+      "repo_type": "code_runtime",
+      "repo_score": 88.7,
+      "score_breakdown": {
+        "code": 100.0,
+        "builder": 100.0,
+        "demand": 79.5,
+        "momentum": 69.3,
+        "penalty": 0.0
+      },
+      "tags": [
+        "local-inference",
+        "quantization"
+      ],
+      "one_liner": "C/C++ LLM 推理引擎与 GGUF 生态核心：多后端、量化前沿、每日构建，本地/端侧推理事实标准。",
+      "stars": 136735,
+      "last_tag": "v1.1.0",
+      "last_read_at": "2026-11-28"
+    },
+    {
+      "full_name": "tencent/weknora",
+      "url": "https://github.com/tencent/weknora",
+      "status": "indexed",
+      "repo_type": "code_runtime",
+      "repo_score": 88.3,
+      "score_breakdown": {
+        "code": 100.0,
+        "builder": 80.0,
+        "demand": 100.0,
+        "momentum": 71.6,
+        "penalty": 0.0
+      },
+      "tags": [
+        "enterprise-rag",
+        "document-parsing",
+        "llm-wiki",
+        "agent-sandbox"
+      ],
+      "one_liner": "腾讯开源的企业知识平台：RAG + 推理 Agent + 自维护 Wiki，覆盖飞书/Confluence 等多源与 IM 分发；评分已用 GitHub API 近 30 天实测校准。",
+      "stars": 38510,
+      "last_tag": "v0.9.1",
+      "last_read_at": "2026-11-28"
+    },
+    {
+      "full_name": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "status": "indexed",
+      "repo_type": "code_runtime",
+      "repo_score": 85.7,
+      "score_breakdown": {
+        "code": 100.0,
+        "builder": 80.0,
+        "demand": 75.8,
+        "momentum": 88.5,
+        "penalty": 0.0
+      },
+      "tags": [
+        "agent-harness",
+        "tool-calling",
+        "agent-sandbox"
+      ],
+      "one_liner": "DeepSeek 的『一切皆插件』Agent Harness：用 Cordis 插件树与可回滚副作用，让模型、工具、会话与 Agent Loop 全部可替换。",
+      "stars": 289168,
+      "last_tag": "dsh-v0.2.3-alpha.2",
+      "last_read_at": "2026-11-28"
+    },
+    {
+      "full_name": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "status": "indexed",
+      "repo_type": "code_runtime",
+      "repo_score": 85.0,
+      "score_breakdown": {
+        "code": 100.0,
+        "builder": 94.0,
+        "demand": 77.5,
+        "momentum": 62.3,
+        "penalty": 0.0
+      },
+      "tags": [
+        "long-horizon-agent",
+        "multi-agent",
+        "agent-skills",
+        "agent-sandbox"
+      ],
+      "one_liner": "字节 long-horizon SuperAgent harness：子代理/记忆/沙箱/Skills/消息网关，v2.2 转向多实例与可信委派的部署级平台。",
+      "stars": 85997,
+      "last_tag": "v2.2.0",
+      "last_read_at": "2026-11-28"
+    },
+    {
+      "full_name": "PrefectHQ/fastmcp",
+      "url": "https://github.com/PrefectHQ/fastmcp",
+      "status": "indexed",
+      "repo_type": "code_runtime",
+      "repo_score": 83.9,
+      "score_breakdown": {
+        "code": 100.0,
+        "builder": 100.0,
+        "demand": 77.5,
+        "momentum": 47.7,
+        "penalty": 0.0
+      },
+      "tags": [
+        "mcp-server",
+        "tool-calling",
+        "agent-skills"
+      ],
+      "one_liner": "Python 版 MCP 框架：内置 OAuth、schema 校验、订阅、后台任务与 Skills 代理，把 MCP 从 demo 推到生产应用层。",
+      "stars": 28816,
+      "last_tag": "v4.2.6",
+      "last_read_at": "2026-11-28"
+    },
+    {
+      "full_name": "google-gemini/gemini-cli",
+      "url": "https://github.com/google-gemini/gemini-cli",
+      "status": "indexed",
+      "repo_type": "code_runtime",
+      "repo_score": 81.8,
+      "score_breakdown": {
+        "code": 100.0,
+        "builder": 94.0,
+        "demand": 63.5,
+        "momentum": 63.8,
+        "penalty": 0.0
+      },
+      "tags": [
+        "coding-agent",
+        "cli-workflow",
+        "agent-harness",
+        "agent-skills"
+      ],
+      "one_liner": "Google 的终端 Coding Agent：TypeScript monorepo + MCP/Extensions/hooks/skills，面向 Gemini Code Assist 企业版做可治理的本地编码工作流。",
+      "stars": 109423,
+      "last_tag": "v0.71.1",
+      "last_read_at": "2026-11-28"
+    },
+    {
+      "full_name": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "status": "indexed",
+      "repo_type": "spec_and_skills",
+      "repo_score": 80.9,
+      "score_breakdown": {
+        "code": 47.5,
+        "builder": 80.0,
+        "demand": 100.0,
+        "momentum": 100.0,
+        "penalty": 0.0
+      },
+      "tags": [
+        "agent-skills",
+        "tool-calling",
+        "document-parsing"
+      ],
+      "one_liner": "Anthropic 官方 Agent Skills 规范与示例库：用 SKILL.md + scripts/references 把可复用工作流封装成按需加载的技能包。",
+      "stars": 202649,
+      "last_tag": "",
+      "last_read_at": "2026-11-28"
+    },
+    {
+      "full_name": "modelcontextprotocol/servers",
+      "url": "https://github.com/modelcontextprotocol/servers",
+      "status": "indexed",
+      "repo_type": "code_runtime",
+      "repo_score": 78.0,
+      "score_breakdown": {
+        "code": 100.0,
+        "builder": 80.0,
+        "demand": 69.1,
+        "momentum": 58.4,
+        "penalty": 0.0
+      },
+      "tags": [
+        "mcp-server",
+        "tool-calling",
+        "local-memory"
+      ],
+      "one_liner": "MCP 官方参考 Server 集合：7 个活跃示范 server + 每周安全修复，是协议契约与工具参数安全的事实基准。",
+      "stars": 92373,
+      "last_tag": "v2.6.0",
+      "last_read_at": "2026-11-28"
+    },
+    {
+      "full_name": "browser-use/browser-use",
+      "url": "https://github.com/browser-use/browser-use",
+      "status": "indexed",
+      "repo_type": "code_runtime",
+      "repo_score": 75.8,
+      "score_breakdown": {
+        "code": 100.0,
+        "builder": 80.0,
+        "demand": 52.4,
+        "momentum": 68.6,
+        "penalty": 0.0
+      },
+      "tags": [
+        "browser-automation",
+        "computer-use",
+        "mcp-server"
+      ],
+      "one_liner": "浏览器 Agent 的库+CLI+云三件套：用 bu-4.0 与 stealth 云浏览器把无 API 网站的执行闭环产品化。",
+      "stars": 122400,
+      "last_tag": "1.0.9",
+      "last_read_at": "2026-11-28"
+    },
+    {
+      "full_name": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "status": "indexed",
+      "repo_type": "code_runtime",
+      "repo_score": 61.2,
+      "score_breakdown": {
+        "code": 100.0,
+        "builder": 0.0,
+        "demand": 91.4,
+        "momentum": 66.5,
+        "penalty": 0.0
+      },
+      "tags": [
+        "mcp-gateway",
+        "observability",
+        "tool-calling"
+      ],
+      "one_liner": "OpenAI/Anthropic 兼容的自托管 AI Gateway：统一 100+ LLM 的 SSE streaming 与 tool calls 代理，带成本追踪、日志与 MCP Gateway。",
+      "stars": 64180,
+      "last_tag": "v1.111.0",
+      "last_read_at": "2026-11-28"
+    },
+    {
+      "full_name": "maximhq/bifrost",
+      "url": "https://github.com/maximhq/bifrost",
+      "status": "indexed",
+      "repo_type": "code_runtime",
+      "repo_score": 61.0,
+      "score_breakdown": {
+        "code": 100.0,
+        "builder": 0.0,
+        "demand": 100.0,
+        "momentum": 55.1,
+        "penalty": 0.0
+      },
+      "tags": [
+        "mcp-gateway",
+        "observability",
+        "security-guardrails"
+      ],
+      "one_liner": "Go 模型与 MCP 网关，分离路由、上游失败回退、虚拟密钥政策以及尝试级用量记录。",
+      "stars": 10123,
+      "last_tag": "transports/v2.7.0",
+      "last_read_at": "2026-11-30"
+    },
+    {
+      "full_name": "dagucloud/dagu",
+      "url": "https://github.com/dagucloud/dagu",
+      "status": "indexed",
+      "repo_type": "code_runtime",
+      "repo_score": 52.5,
+      "score_breakdown": {
+        "code": 100.0,
+        "builder": 0.0,
+        "demand": 73.0,
+        "momentum": 46.2,
+        "penalty": 0.0
+      },
+      "tags": [
+        "long-horizon-agent",
+        "observability"
+      ],
+      "one_liner": "单二进制 self-hosted workflow engine：YAML DAG 调度、retry、human task 暂停/恢复与 run history，支持 coordinator/worker 分布式派单。",
+      "stars": 4723,
+      "last_tag": "v2.27.0",
+      "last_read_at": "2026-11-28"
+    },
+    {
+      "full_name": "Portkey-AI/gateway",
+      "url": "https://github.com/Portkey-AI/gateway",
+      "status": "indexed",
+      "repo_type": "code_runtime",
+      "repo_score": 47.1,
+      "score_breakdown": {
+        "code": 100.0,
+        "builder": 0.0,
+        "demand": 54.3,
+        "momentum": 42.7,
+        "penalty": 0.0
+      },
+      "tags": [
+        "mcp-gateway",
+        "observability",
+        "tool-calling"
+      ],
+      "one_liner": "TypeScript AI Gateway：OpenAI 兼容路由多 provider LLM，SSE streaming 与 tool calls 转换、guardrails 与请求日志，含 MCP Gateway。",
+      "stars": 13465,
+      "last_tag": "v1.15.2",
+      "last_read_at": "2026-11-28"
+    },
+    {
+      "full_name": "conductor-oss/conductor",
+      "url": "https://github.com/conductor-oss/conductor",
+      "status": "indexed",
+      "repo_type": "code_runtime",
+      "repo_score": 45.4,
+      "score_breakdown": {
+        "code": 100.0,
+        "builder": 0.0,
+        "demand": 46.5,
+        "momentum": 43.7,
+        "penalty": 0.0
+      },
+      "tags": [
+        "long-horizon-agent",
+        "observability"
+      ],
+      "one_liner": "Netflix 出身的 durable workflow/Agent 执行引擎：idempotency key 幂等启动、pause/resume、retry 与完整 event history。",
+      "stars": 32529,
+      "last_tag": "v3.34.5",
+      "last_read_at": "2026-11-28"
+    },
+    {
+      "full_name": "dapr/dapr",
+      "url": "https://github.com/dapr/dapr",
+      "status": "indexed",
+      "repo_type": "code_runtime",
+      "repo_score": 43.1,
+      "score_breakdown": {
+        "code": 100.0,
+        "builder": 0.0,
+        "demand": 45.2,
+        "momentum": 33.9,
+        "penalty": 0.0
+      },
+      "tags": [
+        "long-horizon-agent",
+        "observability",
+        "security-guardrails"
+      ],
+      "one_liner": "Kubernetes/edge 的 durable execution runtime：Workflow + Actors + Pub/Sub，提供 pause/resume、history API、retries 与访问策略。",
+      "stars": 26229,
+      "last_tag": "v1.19.2",
+      "last_read_at": "2026-11-28"
+    },
+    {
+      "full_name": "ArchiveBox/ArchiveBox",
+      "url": "https://github.com/ArchiveBox/ArchiveBox",
+      "status": "indexed",
+      "repo_type": "code_runtime",
+      "repo_score": 39.0,
+      "score_breakdown": {
+        "code": 67.2,
+        "builder": 0.0,
+        "demand": 52.0,
+        "momentum": 46.1,
+        "penalty": 0.0
+      },
+      "tags": [
+        "browser-automation",
+        "local-memory",
+        "cli-workflow"
+      ],
+      "one_liner": "自托管网页归档器，以 Crawl、Snapshot 和 ArchiveResult 组织多格式保存与失败插件重跑。",
+      "stars": 29129,
+      "last_tag": "v0.9.77",
+      "last_read_at": "2026-11-30"
+    },
+    {
+      "full_name": "linkwarden/linkwarden",
+      "url": "https://github.com/linkwarden/linkwarden",
+      "status": "indexed",
+      "repo_type": "code_runtime",
+      "repo_score": 35.7,
+      "score_breakdown": {
+        "code": 51.5,
+        "builder": 0.0,
+        "demand": 51.7,
+        "momentum": 49.6,
+        "penalty": 0.0
+      },
+      "tags": [
+        "browser-automation",
+        "document-parsing",
+        "local-memory"
+      ],
+      "one_liner": "面向团队的自托管收藏与网页留存工具，通过浏览器 worker 生成可读正文、图像、PDF 与离线页面。",
+      "stars": 20574,
+      "last_tag": "v2.17.0",
+      "last_read_at": "2026-11-30"
+    },
+    {
+      "full_name": "Helicone/helicone",
+      "url": "https://github.com/Helicone/helicone",
+      "status": "indexed",
+      "repo_type": "code_runtime",
+      "repo_score": 30.2,
+      "score_breakdown": {
+        "code": 46.8,
+        "builder": 0.0,
+        "demand": 48.1,
+        "momentum": 32.2,
+        "penalty": 0.0
+      },
+      "tags": [
+        "observability",
+        "security-guardrails"
+      ],
+      "one_liner": "LLM 观测与兼容网关，显式枚举自带密钥和平台付费尝试，并在执行器中接入余额预留及指标。",
+      "stars": 6296,
+      "last_tag": "v2025.08.21-1",
+      "last_read_at": "2026-11-30"
+    },
+    {
+      "full_name": "benchflow-ai/skillsbench",
+      "url": "https://github.com/benchflow-ai/skillsbench",
+      "status": "indexed",
+      "repo_type": "spec_and_skills",
+      "repo_score": 27.8,
+      "score_breakdown": {
+        "code": 39.9,
+        "builder": 0.0,
+        "demand": 46.0,
+        "momentum": 31.6,
+        "penalty": 0.0
+      },
+      "tags": [
+        "agent-skills",
+        "agent-eval",
+        "agent-sandbox"
+      ],
+      "one_liner": "Agent Skill 对照评测基准，以固定任务、容器、Oracle 和独立 verifier 比较宿主及有无 Skill 的结果。",
+      "stars": 1940,
+      "last_tag": "v1.1",
+      "last_read_at": "2026-11-30"
+    },
+    {
+      "full_name": "adbar/trafilatura",
+      "url": "https://github.com/adbar/trafilatura",
+      "status": "indexed",
+      "repo_type": "code_runtime",
+      "repo_score": 10.7,
+      "score_breakdown": {
+        "code": 100.0,
+        "builder": 0.0,
+        "demand": 70.9,
+        "momentum": 40.1,
+        "penalty": 40.0
+      },
+      "tags": [
+        "document-parsing",
+        "cli-workflow",
+        "context-compaction"
+      ],
+      "one_liner": "Python 网页正文与元数据提取器，支持精度/召回级联、来源候选与离线结构化输出。",
+      "stars": 7267,
+      "last_tag": "v2.4.0",
+      "last_read_at": "2026-11-30"
+    },
+    {
+      "full_name": "mozilla/readability",
+      "url": "https://github.com/mozilla/readability",
+      "status": "indexed",
+      "repo_type": "code_runtime",
+      "repo_score": 0.0,
+      "score_breakdown": {
+        "code": 39.4,
+        "builder": 0.0,
+        "demand": 21.4,
+        "momentum": 30.9,
+        "penalty": 40.0
+      },
+      "tags": [
+        "document-parsing",
+        "context-compaction"
+      ],
+      "one_liner": "Firefox Reader View 使用的 DOM 正文提取库，输出正文、作者与站点等元数据。",
+      "stars": 11568,
+      "last_tag": "0.6.0",
+      "last_read_at": "2026-11-30"
+    }
+  ],
+  "key_builders": [
+    {
+      "login": "karpathy",
+      "name": "Andrej Karpathy",
+      "url": "https://github.com/karpathy",
+      "tier": "S",
+      "weight_multiplier": 3.0,
+      "core_repos": [
+        "karpathy/llm-council"
+      ]
+    },
+    {
+      "login": "ggerganov",
+      "name": "Georgi Gerganov",
+      "url": "https://github.com/ggerganov",
+      "tier": "S",
+      "weight_multiplier": 3.0,
+      "core_repos": [
+        "ggml-org/llama.cpp"
+      ]
+    },
+    {
+      "login": "simonw",
+      "name": "Simon Willison",
+      "url": "https://github.com/simonw",
+      "tier": "S",
+      "weight_multiplier": 3.0,
+      "core_repos": [
+        "simonw/LLM",
+        "simonw/tools"
+      ]
+    },
+    {
+      "login": "steipete",
+      "name": "Peter Steinberger",
+      "url": "https://github.com/steipete",
+      "tier": "S",
+      "weight_multiplier": 3.0,
+      "core_repos": [
+        "openclaw/openclaw"
+      ]
+    },
+    {
+      "login": "jlowin",
+      "name": "Jeremiah Lowin",
+      "url": "https://github.com/jlowin",
+      "tier": "S",
+      "weight_multiplier": 3.0,
+      "core_repos": [
+        "PrefectHQ/fastmcp"
+      ]
+    },
+    {
+      "login": "bolinfest",
+      "name": "bolinfest",
+      "url": "https://github.com/bolinfest",
+      "tier": "A",
+      "weight_multiplier": 1.5,
+      "core_repos": [
+        "openai/codex"
+      ]
+    },
+    {
+      "login": "vincentkoc",
+      "name": "vincentkoc",
+      "url": "https://github.com/vincentkoc",
+      "tier": "A",
+      "weight_multiplier": 1.5,
+      "core_repos": [
+        "openclaw/openclaw"
+      ]
+    },
+    {
+      "login": "aibrahim-oai",
+      "name": "aibrahim-oai",
+      "url": "https://github.com/aibrahim-oai",
+      "tier": "A",
+      "weight_multiplier": 1.5,
+      "core_repos": [
+        "openai/codex"
+      ]
+    },
+    {
+      "login": "strawgate",
+      "name": "strawgate",
+      "url": "https://github.com/strawgate",
+      "tier": "A",
+      "weight_multiplier": 1.5,
+      "core_repos": [
+        "PrefectHQ/fastmcp"
+      ]
+    },
+    {
+      "login": "zzstoatzz",
+      "name": "zzstoatzz",
+      "url": "https://github.com/zzstoatzz",
+      "tier": "A",
+      "weight_multiplier": 1.5,
+      "core_repos": [
+        "PrefectHQ/fastmcp"
+      ]
+    },
+    {
+      "login": "etraut-openai",
+      "name": "etraut-openai",
+      "url": "https://github.com/etraut-openai",
+      "tier": "A",
+      "weight_multiplier": 1.5,
+      "core_repos": [
+        "openai/codex"
+      ]
+    },
+    {
+      "login": "RomneyDa",
+      "name": "RomneyDa",
+      "url": "https://github.com/RomneyDa",
+      "tier": "A",
+      "weight_multiplier": 1.5,
+      "core_repos": [
+        "openclaw/openclaw"
+      ]
+    },
+    {
+      "login": "ngxson",
+      "name": "ngxson",
+      "url": "https://github.com/ngxson",
+      "tier": "A",
+      "weight_multiplier": 1.5,
+      "core_repos": [
+        "ggml-org/llama.cpp"
+      ]
+    },
+    {
+      "login": "WillemJiang",
+      "name": "WillemJiang",
+      "url": "https://github.com/WillemJiang",
+      "tier": "A",
+      "weight_multiplier": 1.5,
+      "core_repos": [
+        "bytedance/deer-flow"
+      ]
+    },
+    {
+      "login": "jif-oai",
+      "name": "jif-oai",
+      "url": "https://github.com/jif-oai",
+      "tier": "A",
+      "weight_multiplier": 1.5,
+      "core_repos": [
+        "openai/codex"
+      ]
+    },
+    {
+      "login": "ashwin-ant",
+      "name": "ashwin-ant",
+      "url": "https://github.com/ashwin-ant",
+      "tier": "A",
+      "weight_multiplier": 1.5,
+      "core_repos": [
+        "anthropics/claude-code"
+      ]
+    },
+    {
+      "login": "jacob314",
+      "name": "jacob314",
+      "url": "https://github.com/jacob314",
+      "tier": "A",
+      "weight_multiplier": 1.5,
+      "core_repos": [
+        "google-gemini/gemini-cli"
+      ]
+    }
+  ],
+  "insights_summary": {
+    "counts": {
+      "patterns": 6,
+      "anti_patterns": 4,
+      "trend_shifts": 3
+    },
+    "patterns": [
+      {
+        "id": "PAT-001",
+        "title": "同事务登记投递意图与发件回执",
+        "tags": [
+          "long-horizon-agent",
+          "observability"
+        ],
+        "sources": [
+          "deepseek-ai/dsh-superagent-prototype",
+          "Engine",
+          "Outbox.send",
+          "deliver"
+        ],
+        "summary": "为每次业务交付分配稳定消息 ID，把 pending 发件回执和异步投递任务写入同一事务。提交后由独立执行器取件发送。原型按消息 ID 去重，对同一工作项和会话控制投递顺序，并区分已发、目标消失与暂时不可投递。",
+        "anchor": "db/insights/patterns.md#PAT-001"
+      },
+      {
+        "id": "PAT-002",
+        "title": "本地 Agent HTTP 服务分层约束访问",
+        "tags": [
+          "computer-use",
+          "security-guardrails"
+        ],
+        "sources": [
+          "bytedance/UI-TARS-desktop"
+        ],
+        "summary": "默认绑定 loopback。允许非 loopback 绑定前要求配置访问令牌。服务端分别校验允许的 Host 和浏览器 Origin，并对不允许的来源返回稳定的 403。限制条件应在有副作用的路由执行前生效。",
+        "anchor": "db/insights/patterns.md#PAT-002"
+      },
+      {
+        "id": "PAT-003",
+        "title": "用合成上游流回放各客户端协议契约",
+        "tags": [
+          "tool-calling",
+          "agent-eval",
+          "observability"
+        ],
+        "sources": [
+          "BerriAI/litellm",
+          "Portkey-AI/gateway"
+        ],
+        "summary": "固定合成上游应答、网络分块和终止位置。在每个客户端协议上分别断言文本、按工具调用索引拼装的参数、终止类型和错误分类。将下游断开、上游截断、上游正常结束建成独立样例，按请求关联原始事件与归一化结果。",
+        "anchor": "db/insights/patterns.md#PAT-003"
+      },
+      {
+        "id": "PAT-004",
+        "title": "分开记录原始快照、产物与步骤尝试",
+        "tags": [
+          "document-parsing",
+          "local-memory",
+          "observability"
+        ],
+        "sources": [
+          "ArchiveBox 按插件重跑",
+          "Linkwarden 保留成功格式并重置失败格式。 [插件重跑](https://github.com/ArchiveBox/ArchiveBox/blob/3396d164ca5013547d5470b81eee72f76d05128b/archivebox/core/models.py#L4409-L4421)",
+          "[格式修复](https://github.com/linkwarden/linkwarden/blob/24adcc146ba356632859a1e8adb4bffae2874d11/apps/web/pages/api/v1/worker/preservation.tsx#L128-L159)"
+        ],
+        "summary": "为原始输入保存来源、访问域与字节摘要，为产物保存版本、生成器和输出摘要，为每个处理步骤追加尝试记录。收件事件去重和内容合并分别做，同一份归档可保留多个来源。只重跑失败步骤，成功产物由同一归档 ID 和摘要引用。",
+        "anchor": "db/insights/patterns.md#PAT-004"
+      },
+      {
+        "id": "PAT-005",
+        "title": "在每次实际准出前授权并预留",
+        "tags": [
+          "security-guardrails",
+          "observability"
+        ],
+        "sources": [
+          "Bifrost 按回退和重试序号归集用量",
+          "Helicone 表达授权方式并提供事务预留。 [Bifrost 尝试记账](https://github.com/maximhq/bifrost/blob/38e217088aad3e87e8fee6b2f8ea2c666f0d037f/plugins/governance/main.go#L1237-L1261)",
+          "[Helicone 候选对象](https://github.com/Helicone/helicone/blob/9254d10e5f11af76912f050e6198f274abc2f005/worker/src/lib/ai-gateway/types.ts)",
+          "[钱包预留](https://github.com/Helicone/helicone/blob/9254d10e5f11af76912f050e6198f274abc2f005/worker/src/lib/durable-objects/Wallet.ts#L455-L532)"
+        ],
+        "summary": "在物理发送点绑定逻辑请求 ID、尝试 ID、授权域、额度池、凭据 ID、路由和价格版本。每次重试和回退重新检查实际候选。付费路径须有单独授权和原子预留回执，收到使用量后按尝试键幂等结算。",
+        "anchor": "db/insights/patterns.md#PAT-005"
+      },
+      {
+        "id": "PAT-006",
+        "title": "固定样例并独立采集触发与产物证据",
+        "tags": [
+          "agent-skills",
+          "agent-eval",
+          "agent-sandbox"
+        ],
+        "sources": [
+          "SkillsBench 分开版本化任务和执行器",
+          "并用宿主专属轨迹解释触发。 [版本合约](https://github.com/benchflow-ai/skillsbench/blob/2adce5ab404c0820cb791486f27c44f09df4cfde/docs/dataset-versioning.md#L9-L62)",
+          "[宿主证据](https://github.com/benchflow-ai/skillsbench/blob/2adce5ab404c0820cb791486f27c44f09df4cfde/docs/harnesses/skill-invocation-surfaces.md#L71-L131)"
+        ],
+        "summary": "固定输入、技能内容摘要、宿主和运行配置。用已知正确解先检查容器和 verifier，再用独立适配器记录每个宿主的触发证据，使用同一组断言检查产物。有 Skill 与无 Skill 分别统计。",
+        "anchor": "db/insights/patterns.md#PAT-006"
+      }
+    ],
+    "anti_patterns": [
+      {
+        "id": "ANTI-001",
+        "title": "将实验代码的模型适配视为稳定接口",
+        "tags": [
+          "multimodal-agent",
+          "agent-eval"
+        ],
+        "sources": [
+          "Tencent/SelfEvolvingAgent"
+        ],
+        "summary": "报告包含 generate 方法缺失、inputs_embeds 到达前向函数时为空，以及输入形状触发另一分支、剪枝被跳过却仍返回有效输出。",
+        "anchor": "db/insights/anti_patterns.md#ANTI-001"
+      },
+      {
+        "id": "ANTI-002",
+        "title": "把队列租约和实例去重当作业务副作用去重",
+        "tags": [
+          "long-horizon-agent",
+          "observability"
+        ],
+        "sources": [
+          "conductor-oss/conductor",
+          "dapr/dapr"
+        ],
+        "summary": "旧的 Conductor 队列可在第一执行端确认前过早投给第二端。Dapr Activity 明确采用至少一次，并可在重启或重试后再次调用工作方法。",
+        "anchor": "db/insights/anti_patterns.md#ANTI-002"
+      },
+      {
+        "id": "ANTI-003",
+        "title": "用归档时间戳判断每个产物可用",
+        "tags": [
+          "local-memory",
+          "observability"
+        ],
+        "sources": [
+          "ArchiveBox 曾有迁移后封存条目缺产物的报告",
+          "Linkwarden 的 worker 会在异常后的收尾更新留存时间。 [迁移 Issue 1935](https://github.com/ArchiveBox/ArchiveBox/issues/1935)",
+          "[处理收尾](https://github.com/linkwarden/linkwarden/blob/24adcc146ba356632859a1e8adb4bffae2874d11/apps/worker/lib/archiveHandler.ts#L202-L227)"
+        ],
+        "summary": "条目可打开但指定产物缺失，后续调度跳过了还需要补跑的步骤。",
+        "anchor": "db/insights/anti_patterns.md#ANTI-003"
+      },
+      {
+        "id": "ANTI-004",
+        "title": "把候选优先级或历史余额当作准出授权",
+        "tags": [
+          "security-guardrails",
+          "observability"
+        ],
+        "sources": [
+          "Bifrost 将拒绝是否继续回退作为独立条件",
+          "Helicone 区分 BYOK/PTB 并支持乐观余额检查。 [回退条件](https://github.com/maximhq/bifrost/blob/38e217088aad3e87e8fee6b2f8ea2c666f0d037f/core/bifrost.go#L5871-L5903)",
+          "[尝试执行器](https://github.com/Helicone/helicone/blob/9254d10e5f11af76912f050e6198f274abc2f005/worker/src/lib/ai-gateway/AttemptExecutor.ts)"
+        ],
+        "summary": "可用性策略可在更换提供方或同提供方换凭据时进入新的计费域。仅凭最后一次响应和异步账本难以确认前面的准出。",
+        "anchor": "db/insights/anti_patterns.md#ANTI-004"
+      }
+    ],
+    "trend_shifts": [
+      {
+        "id": "SHIFT-001",
+        "title": "工作流运行历史补齐关联标签与重试事件（2026-11）",
+        "tags": [
+          "long-horizon-agent",
+          "observability"
+        ],
+        "sources": [
+          "dapr/dapr",
+          "dagucloud/dagu"
+        ],
+        "summary": "两个独立引擎在同一周增强运行期证据。Dapr 在保存后把启动事件标签交给 event sink，使索引运行实例时可以直接使用这些标签。Dagu 在每次内联重试开始前持久化计数和 retriedAt，把原先要等终态才出现的信息提前给到运行界面。",
+        "anchor": "db/insights/trend_shifts.md#SHIFT-001"
+      },
+      {
+        "id": "SHIFT-002",
+        "title": "网页留存增加按产物去重与局部补跑（2026-11）",
+        "tags": [
+          "local-memory",
+          "document-parsing",
+          "observability"
+        ],
+        "sources": [
+          "ArchiveBox 主线合入限定范围的封存产物去重。Linkwarden 稳定版本有按失败格式重置并继续保留成功格式的处理。 [ArchiveBox PR 1996](https://github.com/ArchiveBox/ArchiveBox/pull/1996)",
+          "[Linkwarden 格式重置](https://github.com/linkwarden/linkwarden/blob/24adcc146ba356632859a1e8adb4bffae2874d11/apps/web/pages/api/v1/worker/preservation.tsx#L128-L159)"
+        ],
+        "summary": "网页条目有多个独立生命周期的文件和正文派生物。归档记录的更新开始围绕产物和阶段展开，可单独评估复用与补跑。",
+        "anchor": "db/insights/trend_shifts.md#SHIFT-002"
+      },
+      {
+        "id": "SHIFT-003",
+        "title": "网关开始按上游尝试归属授权与成本（2026-11）",
+        "tags": [
+          "security-guardrails",
+          "observability"
+        ],
+        "sources": [
+          "Bifrost 的主线用回退和重试序号分隔记账。Helicone 的开源网关以授权方式描述候选",
+          "再接入预留和转发。 [Bifrost 归属](https://github.com/maximhq/bifrost/blob/38e217088aad3e87e8fee6b2f8ea2c666f0d037f/plugins/governance/main.go#L1237-L1261)",
+          "[Helicone 架构](https://github.com/Helicone/helicone/blob/9254d10e5f11af76912f050e6198f274abc2f005/worker/src/lib/ai-gateway/ARCHITECTURE.md)"
+        ],
+        "summary": "两个代码样本都把一次逻辑调用拆成可观察的上游尝试。提供方健康、凭据访问能力和支出许可各自影响同一尝试。",
+        "anchor": "db/insights/trend_shifts.md#SHIFT-003"
+      }
+    ]
+  },
+  "tombstones_summary": {
+    "count": 4,
+    "items": [
+      {
+        "full_name": "Tencent/SelfEvolvingAgent",
+        "reason": "low_score_skipped",
+        "superseded_by": null,
+        "distilled_to": [
+          "db/insights/anti_patterns.md#ANTI-001"
+        ],
+        "summary_one_line": "论文复现代码缺少面向应用的稳定运行时，保存模型依赖与张量分支的复现边界。",
+        "reopen_if": [
+          "installable_maintained_runtime_release",
+          "versioned_model_interfaces_and_reproducibility_ci"
+        ],
+        "cooldown_until": "2027-05-29"
+      },
+      {
+        "full_name": "bytedance/ui-tars-desktop",
+        "reason": "upstream_archived",
+        "superseded_by": null,
+        "distilled_to": [
+          "db/insights/patterns.md#PAT-002"
+        ],
+        "summary_one_line": "上游已归档，留存本地 Agent Server 的 loopback、令牌和 Host/Origin 安全约束。",
+        "reopen_if": [
+          "unarchived_with_resumed_security_maintenance",
+          "maintained_successor_with_verified_migration"
+        ],
+        "cooldown_until": "2099-12-31"
+      },
+      {
+        "full_name": "deepseek-ai/dsh-superagent-prototype",
+        "reason": "low_score_skipped",
+        "superseded_by": null,
+        "distilled_to": [
+          "db/insights/patterns.md#PAT-001"
+        ],
+        "summary_one_line": "单次导入的 Harness 研究原型，缺少独立发布与持续反馈渠道，保留可迁移的事务出站设计。",
+        "reopen_if": [
+          "stable_installable_release",
+          "documented_upgrade_path_and_delivery_regression_tests"
+        ],
+        "cooldown_until": "2027-05-29"
+      },
+      {
+        "full_name": "j-256/stream-eval",
+        "reason": "low_score_skipped",
+        "superseded_by": null,
+        "distilled_to": [],
+        "summary_one_line": "保留过往实现证据，GitHub 近 30 天无提交、Issue 或 PR。现有技能评测基准已覆盖其通用结构。",
+        "reopen_if": [
+          "recent_release_with_active_maintenance",
+          "distinct_cross_host_acceptance_with_reproducible_fixtures"
+        ],
+        "cooldown_until": "2027-05-29"
+      }
+    ]
+  }
+}

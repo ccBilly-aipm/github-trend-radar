@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "description": "db/ideas/ideas_index.json 的标准结构定义（本 _schema.json 为公开参考文件；真实数据 db/ideas/ideas_index.json 已被 .gitignore 隔离永不开源）",
+  "valid_statuses": ["active", "exploring", "synthesized", "archived"],
+  "valid_priorities": ["P0", "P1", "P2"],
+  "valid_module_priorities": ["must", "should", "nice"],
+  "root_fields": {
+    "_schema_version": "1.0.0",
+    "updated_at": "YYYY-MM-DD",
+    "user_focus_themes": [
+      "用户近期 3~5 条核心关注主线（由 Codex 定期维护，仅存本地私有）"
+    ],
+    "items": {
+      "<idea_id: 如 idea-20261128-local-eval>": {
+        "id": "与 key 保持一致，小写字母/数字/连字符",
+        "title": "简短中文标题（10~25 字）",
+        "status": "active | exploring | synthesized | archived",
+        "priority": "P0 | P1 | P2",
+        "source": "codex_intake | manual | work_painpoint",
+        "created_at": "YYYY-MM-DD",
+        "updated_at": "YYYY-MM-DD",
+        "card_path": "db/ideas/YYYYMMDD_<slug>.md",
+        "summary": "一句话讲清目标：为谁解决什么痛点、最终期望做成什么能力",
+        "target_role": "目标角色（如：AI 产品/FDE、企业内部开发者、个人重度 Agent 用户）",
+        "core_pain_point": "具体痛点与摩擦环节",
+        "trigger_scenario": "触发场景（在什么真实时刻会用到）",
+        "non_goals": [
+          "明确排除的方向（至少 2 条，防止便宜模型搜偏）"
+        ],
+        "target_tags": [
+          "严格取自 db/taxonomy.json 的 canonical_tags（2~5 个）"
+        ],
+        "capability_modules": [
+          {
+            "name": "具体能力模块名称",
+            "priority": "must | should | nice",
+            "tags": ["1~3 个取自 db/taxonomy.json 的 canonical_tags"],
+            "search_queries": [
+              "2~3 组高精度英文 GitHub 检索词（用工程/协议词，避开泛词）"
+            ],
+            "exclude_terms": ["awesome", "tutorial", "course"]
+          }
+        ],
+        "acceptance_criteria": [
+          "2~4 条可验证的开源项目选型硬标准"
+        ],
+        "matched_repos": [
+          {
+            "full_name": "owner/repo",
+            "fit_score": 85,
+            "covered_modules": ["模块名"],
+            "reusable_parts": "可直接复用的模块或架构做法",
+            "gaps": "差距或需二次改造点"
+          }
+        ],
+        "brain_verdict": "由 Codex 在 Worker 完成候选仓建卡后回填：最终组合选型建议、淘汰项与下一步动作"
+      }
+    }
+  }
+}

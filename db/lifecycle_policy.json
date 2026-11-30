@@ -1,0 +1,123 @@
+{
+  "version": "2.0.0",
+  "updated_at": "2026-11-28",
+  "description": "GitHub Trend Radar v2.0 全生命周期、价值留存、知识提纯、研究延伸与本机防膨胀的唯一数值配置源（仅允许 Layer 0 架构师修改）",
+  "capacity_caps": {
+    "active_repo_cards_max": 40,
+    "builders_max": 120,
+    "run_log_active_lines_max": 60,
+    "etag_cache_max_mb": 2.0,
+    "etag_cache_ttl_days": 14,
+    "worker_missions_max": 25,
+    "gap_candidates_max": 25,
+    "discovered_candidates_max": 30,
+    "frontier_recent_repos_max": 15,
+    "frontier_discoveries_max": 12,
+    "frontier_active_branches_max": 8
+  },
+  "retention_scoring": {
+    "weights": {
+      "idea_anchor": 40,
+      "eco_quality": 30,
+      "graph_anchor": 20,
+      "freshness": 10
+    },
+    "idea_priority_points": {
+      "P0": 40,
+      "P1": 28,
+      "P2": 15
+    },
+    "graph_anchor_points": {
+      "active_seed": 20,
+      "hidden_gem_in_grace": 15,
+      "active_trend_cluster": 10
+    },
+    "freshness_points": {
+      "within_30d": 10,
+      "within_60d": 5,
+      "over_60d": 0
+    },
+    "thresholds": {
+      "keep_min_score": 55.0,
+      "watch_min_score": 40.0,
+      "purge_below_score": 40.0,
+      "new_repo_grace_days": 14,
+      "hidden_gem_grace_days": 45,
+      "stale_days_threshold": 45
+    }
+  },
+  "hard_purge_triggers": {
+    "purge_upstream_archived": true,
+    "purge_low_score_skipped": true,
+    "skipped_max_score": 55.0,
+    "exempt_skipped_flags": [
+      "metrics_proxy_missing",
+      "opendigger_missing"
+    ],
+    "purge_superseded_or_killed": true,
+    "require_tombstone_before_delete": true,
+    "require_distill_or_explicit_no_value": true
+  },
+  "builder_pruning": {
+    "protect_tiers": [
+      "S"
+    ],
+    "protect_manual_lock": true,
+    "demote_a_inactive_days": 90,
+    "purge_b_inactive_days": 60,
+    "signal_window_days": 30
+  },
+  "idea_lifecycle": {
+    "synthesized_distill_after_days": 14,
+    "archived_purge_after_days": 7
+  },
+  "prompt_evolution": {
+    "max_extension_depth": 2,
+    "branch_repo_budget": 3,
+    "auto_eligible_max_depth": 1,
+    "auto_eligible_budget": 2,
+    "convergence_coverage_pct": 85.0,
+    "convergence_min_matches": 2,
+    "max_zero_gain_repos_per_branch": 2,
+    "worker_batch_size": 5,
+    "worker_daily_repo_cap": 15,
+    "discover_gems_interval_days": 3
+  },
+  "brain_triggers": {
+    "new_cards_since_last_brain": 8,
+    "proposed_extensions_min": 3,
+    "purge_candidates_min": 3,
+    "days_since_last_brain": 7,
+    "p0_ready_coverage_pct": 60.0,
+    "consecutive_gate_failures": 2
+  },
+  "circuit_breakers": {
+    "max_consecutive_strict_failures": 2,
+    "lock_stale_minutes": 45,
+    "pause_p2_when_repo_cap_ratio": 0.9
+  },
+  "etag_cache_policy": {
+    "allowed_path_patterns": [
+      "^/repos/[^/]+/[^/]+$",
+      "^/repos/[^/]+/[^/]+/releases/latest$",
+      "^/repos/[^/]+/[^/]+/releases\\?per_page=1$"
+    ],
+    "forbidden_substrings": [
+      "/compare/",
+      "/commits/",
+      "/commits?",
+      "/issues?",
+      "/search/",
+      "/events/"
+    ],
+    "max_entry_bytes": 65536
+  },
+  "legacy_prompt_cleanup": {
+    "deprecated_prompts": [
+      "prompts/00_init_bootstrap_prompt.md",
+      "prompts/01_deep_mining_prompt.md",
+      "prompts/02_idea_anchor_prompt.md",
+      "prompts/03_batch2_harvest_and_remaining_seeds.md"
+    ]
+  }
+}

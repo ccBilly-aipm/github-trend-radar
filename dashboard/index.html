@@ -1,0 +1,1204 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GitHub Trend Radar v2 — 自治治理与知识提纯看板</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --card: #181b23;
+      --card-hover: #1f232e;
+      --border: #2a2f3d;
+      --text: #e6e8ef;
+      --muted: #8b93a7;
+      --accent: #4f8cff;
+      --accent-soft: rgba(79, 140, 255, 0.14);
+      --green: #34d399;
+      --green-soft: rgba(52, 211, 153, 0.14);
+      --amber: #fbbf24;
+      --amber-soft: rgba(251, 191, 36, 0.14);
+      --purple: #a78bfa;
+      --purple-soft: rgba(167, 139, 250, 0.14);
+      --red: #f87171;
+      --red-soft: rgba(248, 113, 113, 0.14);
+      --track: #232734;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding: 24px;
+      max-width: 1320px;
+      margin: 0 auto;
+    }
+    a { color: var(--accent); }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 { font-size: 22px; font-weight: 600; letter-spacing: -0.02em; }
+    h1 .v2-tag { font-size: 11px; color: var(--accent); background: var(--accent-soft); padding: 2px 7px; border-radius: 6px; vertical-align: middle; }
+    .subtitle { color: var(--muted); font-size: 13px; margin-top: 4px; }
+    .header-pills { display: flex; gap: 8px; flex-wrap: wrap; }
+    .meta-pill {
+      font-size: 12px;
+      color: var(--muted);
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+    [hidden] { display: none !important; }
+    .meta-pill.private-on { color: var(--purple); border-color: rgba(167, 139, 250, 0.4); }
+    .meta-pill.pill-ok { color: var(--green); border-color: rgba(52, 211, 153, 0.4); }
+    .meta-pill.pill-danger { color: var(--red); border-color: rgba(248, 113, 113, 0.5); background: var(--red-soft); }
+    .banner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      border-radius: 10px;
+      padding: 12px 16px;
+      margin-bottom: 12px;
+      font-size: 13px;
+      border: 1px solid var(--border);
+    }
+    .banner-danger { background: var(--red-soft); border-color: rgba(248, 113, 113, 0.45); color: #ffd7d7; }
+    .banner-warn { background: var(--amber-soft); border-color: rgba(251, 191, 36, 0.4); color: #ffe9b8; }
+    .banner-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 12px;
+      transition: all 0.15s;
+    }
+    .btn:hover { border-color: var(--accent); color: var(--accent); }
+    .kpis {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+    .kpi {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .kpi-label { font-size: 12px; color: var(--muted); }
+    .kpi-value { font-size: 24px; font-weight: 600; margin-top: 4px; }
+    .kpi-sub { font-size: 12px; color: var(--muted); margin-top: 4px; }
+    .kpi .progress-bar { margin: 8px 0 0; }
+    .tabs { display: flex; gap: 8px; margin-bottom: 18px; flex-wrap: wrap; }
+    .tab-btn {
+      background: var(--card);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 8px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 13px;
+      transition: all 0.15s;
+    }
+    .tab-btn.active { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+    .toolbar { display: flex; gap: 10px; margin-bottom: 16px; flex-wrap: wrap; }
+    input[type="text"], select {
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      outline: none;
+    }
+    input[type="text"] { min-width: 220px; flex: 1; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); gap: 14px; }
+    .stack { display: flex; flex-direction: column; gap: 12px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      transition: border-color 0.15s;
+    }
+    .card:hover { border-color: #3d4559; background: var(--card-hover); }
+    .repo-card { cursor: pointer; }
+    .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; margin-bottom: 8px; }
+    .card-title { font-size: 15px; font-weight: 600; color: var(--text); text-decoration: none; word-break: break-word; }
+    a.card-title:hover { color: var(--accent); }
+    .badge {
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+      font-weight: 500;
+    }
+    .badge-s { background: var(--purple-soft); color: var(--purple); }
+    .badge-a { background: var(--accent-soft); color: var(--accent); }
+    .badge-b { background: #232734; color: var(--muted); }
+    .badge-gem { background: var(--amber-soft); color: var(--amber); }
+    .badge-ok { background: var(--green-soft); color: var(--green); }
+    .badge-gap { background: var(--red-soft); color: var(--red); }
+    .flag {
+      font-size: 10.5px;
+      padding: 1px 7px;
+      border-radius: 5px;
+      background: #2b2340;
+      color: #d9c2ff;
+      border: 1px solid rgba(167, 139, 250, 0.25);
+    }
+    .desc { font-size: 13px; color: var(--muted); margin-bottom: 10px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    .tag {
+      font-size: 11px;
+      background: #232734;
+      color: #b7c0d6;
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+    .tag-nongoal { background: var(--red-soft); color: #f9b4b4; }
+    .meta-row {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+    .progress-bar { height: 6px; background: var(--track); border-radius: 999px; overflow: hidden; margin: 8px 0 10px; }
+    .progress-fill { height: 100%; background: linear-gradient(90deg, var(--accent), var(--green)); }
+    .module-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 8px;
+      background: #13161d;
+      border: 1px solid #222634;
+      border-radius: 8px;
+      font-size: 12px;
+      margin-top: 6px;
+    }
+    .verdict-box {
+      margin-top: 10px;
+      padding: 10px 12px;
+      background: rgba(167, 139, 250, 0.08);
+      border-left: 3px solid var(--purple);
+      border-radius: 6px;
+      font-size: 12.5px;
+      color: var(--text);
+    }
+    .panel { display: none; }
+    .panel.active { display: block; }
+    .empty {
+      background: var(--card);
+      border: 1px dashed var(--border);
+      border-radius: 12px;
+      padding: 28px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .empty code, .desc code, .body-md code {
+      background: #232734;
+      padding: 2px 6px;
+      border-radius: 4px;
+      color: #cfd7ec;
+      font-size: 12px;
+    }
+    .log-item {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 16px;
+      margin-bottom: 10px;
+      font-size: 13px;
+    }
+    .log-time { color: var(--accent); font-family: monospace; font-size: 12px; }
+    .section-title { font-size: 15px; font-weight: 600; margin: 20px 0 10px; }
+    .sub-title { font-size: 13px; font-weight: 600; color: var(--muted); margin: 14px 0 8px; }
+    .subcard { background: #13161d; border: 1px solid #222634; border-radius: 10px; padding: 12px; }
+    .kv { font-size: 12px; color: var(--muted); word-break: break-word; }
+    .mono { font-family: SFMono-Regular, Menlo, Consolas, monospace; font-size: 11.5px; }
+    .bar-row { display: grid; grid-template-columns: 116px 1fr 52px; gap: 8px; align-items: center; font-size: 12px; margin-top: 7px; color: var(--muted); }
+    .bar-track { height: 8px; background: var(--track); border-radius: 999px; overflow: hidden; }
+    .bar-fill { height: 100%; background: var(--accent); border-radius: 999px; }
+    .bar-fill.amber { background: var(--amber); }
+    .bar-fill.purple { background: var(--purple); }
+    .bar-fill.red { background: var(--red); }
+    .bar-fill.green { background: var(--green); }
+    .warn-item { font-size: 12.5px; color: var(--amber); background: var(--amber-soft); border-radius: 8px; padding: 8px 12px; margin-top: 8px; }
+    .danger-item { font-size: 12.5px; color: var(--red); background: var(--red-soft); border-radius: 8px; padding: 8px 12px; margin-top: 8px; }
+    details.fold { margin-top: 10px; }
+    details.fold summary { cursor: pointer; font-size: 12.5px; color: var(--accent); }
+    details.fold[open] summary { margin-bottom: 8px; }
+    .body-md { white-space: pre-wrap; font-size: 12.5px; color: #c9d1e3; background: #13161d; border-radius: 8px; padding: 10px 12px; margin-top: 8px; word-break: break-word; }
+    .drawer-overlay {
+      position: fixed; inset: 0; background: rgba(0, 0, 0, 0.55); opacity: 0; pointer-events: none;
+      transition: opacity 0.2s ease; z-index: 50;
+    }
+    .drawer-overlay.open { opacity: 1; pointer-events: auto; }
+    .drawer {
+      position: fixed; top: 0; right: 0; height: 100%; width: min(470px, 94vw);
+      background: var(--card); border-left: 1px solid var(--border);
+      transform: translateX(102%); transition: transform 0.22s ease;
+      z-index: 51; overflow-y: auto; padding: 20px;
+    }
+    .drawer.open { transform: translateX(0); }
+    .drawer-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 14px; }
+    .toast {
+      position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%);
+      background: #223047; color: #fff; padding: 10px 18px; border-radius: 8px;
+      font-size: 13px; opacity: 0; transition: opacity 0.2s; z-index: 60; pointer-events: none;
+    }
+    .toast.show { opacity: 1; }
+    .code-path { font-family: SFMono-Regular, Menlo, Consolas, monospace; font-size: 11.5px; background: #13161d; padding: 2px 6px; border-radius: 4px; }
+    .mini-pill { font-size: 11px; color: var(--muted); border: 1px solid var(--border); border-radius: 999px; padding: 1px 8px; }
+    .branch-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px; }
+    .copy-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    @media (max-width: 680px) {
+      body { padding: 14px; }
+      .kpis { grid-template-columns: 1fr 1fr; }
+      .grid { grid-template-columns: 1fr; }
+      .bar-row { grid-template-columns: 96px 1fr 46px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>GitHub Trend Radar <span class="v2-tag">v2.0</span></h1>
+      <div class="subtitle">四层自治治理 · 知识提纯与防复读墓碑 · 本机防膨胀 · 研究前沿状态机</div>
+    </div>
+    <div class="header-pills">
+      <div class="meta-pill" id="mode-pill">模式检测中...</div>
+      <div class="meta-pill" id="cycle-pill" hidden>Cycle #-</div>
+      <div class="meta-pill" id="breaker-pill" hidden>熔断状态</div>
+      <div class="meta-pill" id="updated-at">数据加载中...</div>
+    </div>
+  </header>
+
+  <div id="alert-banners"></div>
+
+  <section class="kpis" id="kpi-strip"></section>
+
+  <nav class="tabs" id="tab-nav">
+    <button class="tab-btn" data-tab="ideas">想法锚点 &amp; 方案匹配</button>
+    <button class="tab-btn" data-tab="missions">派单调度台</button>
+    <button class="tab-btn" data-tab="repos">项目目录库</button>
+    <button class="tab-btn" data-tab="insights">知识提纯库 &amp; 墓碑</button>
+    <button class="tab-btn" data-tab="governance">自治健康度 &amp; 研究前沿</button>
+    <button class="tab-btn" data-tab="builders">核心人物权重库</button>
+    <button class="tab-btn" data-tab="trends">趋势簇 · 词典 · 日志</button>
+  </nav>
+
+  <section class="panel" id="panel-ideas">
+    <div id="focus-themes-box" style="margin-bottom:14px;"></div>
+    <div class="stack" id="ideas-list"></div>
+  </section>
+
+  <section class="panel" id="panel-missions">
+    <div id="capacity-notice"></div>
+    <div class="toolbar">
+      <select id="mission-filter">
+        <option value="all">全部待执行任务</option>
+        <option value="P0_force_deep_read">P0 · 大脑点名源码深读</option>
+        <option value="P0_idea_gap">P0 · 想法能力缺口仓</option>
+        <option value="P1_extension_branch">P1 · 研究延伸分支</option>
+        <option value="P1_seed_patrol">P1 · 种子仓巡检</option>
+        <option value="P2_hidden_gem">P2 · 冷门潜力深挖池</option>
+      </select>
+    </div>
+    <div class="stack" id="missions-list"></div>
+    <details class="fold card" id="discovered-wrap" style="margin-top:14px;">
+      <summary>候选发现（大牛新开仓 &amp; 多人共同 Star）</summary>
+      <div id="discovered-box" style="margin-top:10px;"></div>
+    </details>
+  </section>
+
+  <section class="panel" id="panel-repos">
+    <div class="toolbar">
+      <input type="text" id="repo-search" placeholder="搜索项目名、定位或能力标签..." />
+      <select id="repo-filter">
+        <option value="all">全部项目（含种子仓）</option>
+        <option value="indexed">已深读入库</option>
+        <option value="hidden_gem_queue">冷门潜力深挖池</option>
+        <option value="skipped">已跳过</option>
+        <option value="archived">上游已归档</option>
+        <option value="seed">待初始化种子仓</option>
+      </select>
+      <select id="repo-sort">
+        <option value="repo_score">按 RepoScore 降序</option>
+        <option value="retention">按 RetentionScore 降序（私有）</option>
+        <option value="stars">按 Stars 降序</option>
+        <option value="last_read">按最近深读时间</option>
+      </select>
+    </div>
+    <div class="grid" id="repo-grid"></div>
+  </section>
+
+  <section class="panel" id="panel-insights">
+    <div class="toolbar">
+      <input type="text" id="insight-search" placeholder="搜索编号、标题、标签、摘要或正文..." />
+      <select id="insight-filter">
+        <option value="all">全部类型</option>
+        <option value="pat">V1 架构原语 PAT</option>
+        <option value="anti">V2 反模式 ANTI</option>
+        <option value="shift">V4 范式拐点 SHIFT</option>
+        <option value="dec">V3 私有决策 DEC</option>
+        <option value="tomb">避坑墓碑 Tombstones</option>
+      </select>
+    </div>
+    <div class="stack" id="insights-list"></div>
+  </section>
+
+  <section class="panel" id="panel-governance">
+    <div id="governance-body"></div>
+  </section>
+
+  <section class="panel" id="panel-builders">
+    <div class="toolbar">
+      <input type="text" id="builder-search" placeholder="搜索人物名、GitHub ID 或核心代表仓..." />
+      <select id="builder-tier-filter">
+        <option value="all">全部级别（S / A / B）</option>
+        <option value="S">仅 S 级（3.0x）</option>
+        <option value="A">仅 A 级（1.5x）</option>
+        <option value="B">仅 B 级（0.8x）</option>
+      </select>
+    </div>
+    <div class="grid" id="builder-grid"></div>
+  </section>
+
+  <section class="panel" id="panel-trends">
+    <div id="trend-clusters-box"></div>
+    <div class="section-title">28 个受控能力标签词典</div>
+    <div class="grid" id="taxonomy-grid"></div>
+    <div class="section-title">公私双轨隔离说明（v2.0）</div>
+    <div class="card">
+      <div class="card-top">
+        <span class="card-title">公开层与私有层数据硬隔离</span>
+        <span class="badge badge-ok">.gitignore 已保护</span>
+      </div>
+      <div class="desc">
+        <strong>公开层（Public，可开源）</strong>：<code>AGENTS.md</code>、<code>docs/</code>、<code>skills/</code>、<code>prompts/templates/</code>、<code>db/scoring_model.json</code>、<code>db/lifecycle_policy.json</code>、<code>db/taxonomy.json</code>、<code>db/seeds.json</code>、<code>db/repos_index.json</code>、<code>db/builders_index.json</code>、<code>db/tombstones.json</code>、<code>db/insights/*.md</code>、<code>dashboard/index.html</code>、<code>dashboard/data.js</code>。<br />
+        <strong>私有层（Private，永不推送）</strong>：<code>private/user_context.md</code>、<code>private/decisions_ledger.md</code>、<code>db/ideas/ideas_index.json</code>、<code>db/ideas/20*.md</code>、<code>prompts/runtime/*</code>、<code>memory/research_frontier.json</code>、<code>memory/lifecycle_report.json</code>、<code>memory/idea_matches.json</code>、<code>memory/worker_missions.json</code>、<code>memory/etag_cache.json</code>、<code>dashboard/private_data.js</code>。
+      </div>
+    </div>
+    <div class="section-title">运行日志时间线</div>
+    <div id="log-list"></div>
+  </section>
+
+  <div class="drawer-overlay" id="drawer-overlay"></div>
+  <aside class="drawer" id="repo-drawer" aria-hidden="true">
+    <div class="drawer-head">
+      <span class="section-title" style="margin:0;" id="drawer-title">仓库详情</span>
+      <button class="btn" id="drawer-close" type="button">关闭 (Esc)</button>
+    </div>
+    <div id="drawer-body"></div>
+  </aside>
+  <div class="toast" id="toast"></div>
+
+  <script src="data.js"></script>
+  <script src="private_data.js" onerror="window.RADAR_PRIVATE_DATA = null;"></script>
+  <script>
+    "use strict";
+    const D = window.RADAR_DATA || {};
+    const P = window.RADAR_PRIVATE_DATA || null;
+    const isPrivate = Boolean(P);
+
+    function escapeHtml(value) {
+      const text = value === null || value === undefined ? "" : String(value);
+      return text.replace(/[&<>"']/g, function (ch) {
+        if (ch === "&") return "&amp;";
+        if (ch === "<") return "&lt;";
+        if (ch === ">") return "&gt;";
+        if (ch === '"') return "&quot;";
+        return "&#39;";
+      });
+    }
+
+    function safeUrl(value) {
+      const text = value === null || value === undefined ? "" : String(value).trim();
+      return /^https?:\/\//i.test(text) ? text : "#";
+    }
+
+    function asArray(value) {
+      if (Array.isArray(value)) return value;
+      if (value && Array.isArray(value.items)) return value.items;
+      return [];
+    }
+
+    function asObject(value) {
+      return value && typeof value === "object" && !Array.isArray(value) ? value : {};
+    }
+
+    function fmt(value, fallback) {
+      return value === null || value === undefined || value === "" ? (fallback || "-") : value;
+    }
+
+    function clampPct(value) {
+      const num = Number(value);
+      if (!Number.isFinite(num)) return 0;
+      return Math.max(0, Math.min(100, num));
+    }
+
+    function barRow(label, value, cap, cls) {
+      const ratio = cap > 0 ? clampPct((Number(value) || 0) / cap * 100) : 0;
+      return '<div class="bar-row"><span>' + escapeHtml(label) + '</span><div class="bar-track"><div class="bar-fill ' + (cls || "") + '" style="width:' + ratio.toFixed(1) + '%"></div></div><span>' + escapeHtml(fmt(value, "0")) + (cap ? " / " + escapeHtml(cap) : "") + '</span></div>';
+    }
+
+    const COPY_TEXTS = {
+      brain: "请进入项目根目录，完整阅读并执行 prompts/runtime/brain_next_run.md。",
+      worker: "请进入项目根目录，完整阅读并执行 prompts/runtime/worker_next_run.md。"
+    };
+
+    function showToast(message) {
+      const toast = document.getElementById("toast");
+      if (!toast) return;
+      toast.textContent = message;
+      toast.classList.add("show");
+      setTimeout(function () { toast.classList.remove("show"); }, 1800);
+    }
+
+    function fallbackCopy(text) {
+      let ok = false;
+      try {
+        const area = document.createElement("textarea");
+        area.value = text;
+        area.style.position = "fixed";
+        area.style.opacity = "0";
+        document.body.appendChild(area);
+        area.select();
+        ok = document.execCommand("copy");
+        area.remove();
+      } catch (err) {
+        ok = false;
+      }
+      showToast(ok ? "已复制到剪贴板" : "复制失败，请手动选择文本");
+    }
+
+    function copyText(text, label) {
+      const done = function () { showToast("已复制：" + (label || "内容")); };
+      if (typeof navigator !== "undefined" && navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text); });
+      } else {
+        fallbackCopy(text);
+      }
+    }
+
+    const indexedItems = Object.values(asObject(asObject(D.repos_index).items))
+      .filter(function (r) { return r && typeof r === "object"; })
+      .sort(function (a, b) { return (b.repo_score || 0) - (a.repo_score || 0); });
+    const tombstones = asObject(asObject((P && P.tombstones) || D.tombstones).items);
+    const tombstoneList = Object.keys(tombstones).map(function (key) {
+      const item = asObject(tombstones[key]);
+      return Object.assign({ full_name: key }, item);
+    }).filter(function (item) { return item.full_name; });
+    const today = new Date().toISOString().slice(0, 10);
+    const tombstoneNames = new Set(tombstoneList.filter(function (t) {
+      return !t.cooldown_until || t.cooldown_until.slice(0, 10) >= today;
+    }).map(function (t) { return t.full_name.toLowerCase(); }));
+    const seedRepos = asArray(asObject(D.seeds).seed_repos);
+    const activeSeedRepos = seedRepos.filter(function (s) { return !tombstoneNames.has(s.full_name.toLowerCase()); });
+    const indexedNames = new Set(indexedItems.map(function (r) { return r.full_name.toLowerCase(); }));
+
+    const combinedRepos = indexedItems.map(function (r) {
+      return Object.assign({}, r, { _source: r.status || "indexed" });
+    }).concat(activeSeedRepos.filter(function (s) {
+      return !indexedNames.has(s.full_name.toLowerCase());
+    }).map(function (s) {
+      return {
+        full_name: s.full_name,
+        url: s.url,
+        status: "seed",
+        _source: "seed",
+        tier: s.tier,
+        category: s.category,
+        one_liner: s.focus,
+        tags: s.category ? [s.category] : [],
+        repo_score: null,
+        snapshot: {}
+      };
+    }));
+
+    const tierRank = { S: 0, A: 1, B: 2 };
+    const builders = Object.values(asObject(asObject(D.builders_index).items))
+      .filter(function (b) { return b && typeof b === "object"; })
+      .sort(function (a, b) {
+        return (tierRank[a.tier] === undefined ? 9 : tierRank[a.tier]) - (tierRank[b.tier] === undefined ? 9 : tierRank[b.tier])
+          || (b.builder_weight || 0) - (a.builder_weight || 0);
+      });
+    const clusters = asArray(D.trend_clusters);
+    const hiddenGems = indexedItems.filter(function (r) { return r.status === "hidden_gem_queue"; });
+
+    const ideaMatches = asObject(P && P.idea_matches);
+    const ideasMap = asObject(asObject(P && P.ideas_index).items);
+    const activeIdeas = asArray(ideaMatches.ideas);
+    const missionsData = asObject(P && P.worker_missions);
+    const missionsList = asArray(missionsData.missions);
+    const counts = asObject(missionsData.counts_by_type);
+
+    const lifecycle = asObject(P && P.lifecycle_report);
+    const health = asObject(lifecycle.health_summary);
+    const frontier = asObject(P && P.research_frontier);
+    const lastLog = asArray(D.run_logs)[0] || {};
+    const breaker = asObject(frontier.circuit_breaker).open !== undefined
+      ? asObject(frontier.circuit_breaker)
+      : asObject(lastLog.circuit_breaker);
+    const cycleNumber = frontier.cycle_number !== undefined && frontier.cycle_number !== null
+      ? frontier.cycle_number
+      : (lastLog.cycle_number !== undefined && lastLog.cycle_number !== null ? lastLog.cycle_number : null);
+
+    const assessments = Array.isArray(lifecycle.repo_assessments)
+      ? lifecycle.repo_assessments
+      : Object.values(asObject(lifecycle.repo_assessments));
+    const assessmentMap = new Map();
+    assessments.forEach(function (item) {
+      if (item && item.full_name) assessmentMap.set(item.full_name, item);
+    });
+
+    const patterns = asArray(asObject(D.insights).patterns);
+    const antiPatterns = asArray(asObject(D.insights).anti_patterns);
+    const trendShifts = asArray(asObject(D.insights).trend_shifts);
+    const decisions = asArray(P && P.decisions_ledger);
+
+    function renderHeaderAndBanners() {
+      document.getElementById("updated-at").textContent = "数据打包：" + (D.generated_at || "未生成");
+      const modePill = document.getElementById("mode-pill");
+      modePill.textContent = isPrivate ? "本地私有模式（含 Brain 私有层）" : "公开只读模式";
+      if (isPrivate) modePill.classList.add("private-on");
+
+      if (isPrivate && cycleNumber !== null) {
+        const cyclePill = document.getElementById("cycle-pill");
+        cyclePill.hidden = false;
+        cyclePill.textContent = "Cycle #" + cycleNumber;
+      }
+      if (isPrivate) {
+        const breakerPill = document.getElementById("breaker-pill");
+        breakerPill.hidden = false;
+        breakerPill.textContent = "熔断器：" + (breaker.open ? "已熔断" : "正常");
+        if (breaker.open) breakerPill.classList.add("pill-danger");
+        else breakerPill.classList.add("pill-ok");
+      }
+
+      const banners = [];
+      if (isPrivate && breaker.open) {
+        banners.push('<div class="banner banner-danger"><div><strong>质量熔断已打开</strong>：连续门禁失败 ' + escapeHtml(fmt(breaker.consecutive_strict_failures, "0")) + ' 次。原因：' + escapeHtml(breaker.reason || "未记录") + '。请暂停 Worker 并交由 Brain / Architect 排查。</div><div class="banner-actions"><button class="btn" type="button" data-copy="brain">复制 Brain 维护触发词</button></div></div>');
+      }
+      if (isPrivate && lifecycle.brain_maintenance_recommended === true) {
+        const flags = asArray(lifecycle.brain_trigger_flags).length ? asArray(lifecycle.brain_trigger_flags) : asArray(frontier.brain_trigger_flags);
+        banners.push('<div class="banner banner-warn"><div><strong>建议触发 Brain 维护</strong>：' + (flags.length ? flags.map(function (f) { return '<span class="mini-pill">' + escapeHtml(f) + '</span>'; }).join(" ") : "生命周期指标已越过阈值") + '</div><div class="banner-actions"><button class="btn" type="button" data-copy="brain">复制 Brain 维护触发词</button><button class="btn" type="button" data-copy="worker">复制 Worker 执行触发词</button></div></div>');
+      }
+      document.getElementById("alert-banners").innerHTML = banners.join("");
+    }
+
+    function renderKpis() {
+      const insightsTotal = patterns.length + antiPatterns.length + trendShifts.length;
+      const tombCount = tombstoneList.length > 0 ? tombstoneList.length : (Number.isFinite(health.tombstones_count) ? health.tombstones_count : 0);
+      const activeCards = Number.isFinite(health.active_repo_cards) ? health.active_repo_cards : indexedItems.filter(function (r) { return r.status === "indexed"; }).length;
+      const activeMax = Number.isFinite(health.active_repo_cards_max) ? health.active_repo_cards_max : 40;
+      const builderMax = Number.isFinite(health.builders_max) ? health.builders_max : 120;
+      const saCount = builders.filter(function (b) { return b.tier === "S" || b.tier === "A"; }).length;
+      const p0 = (counts.P0_idea_gap || 0) + (counts.P0_force_deep_read || 0);
+      const p1Branch = counts.P1_extension_branch || 0;
+      const p1Patrol = counts.P1_seed_patrol || 0;
+      const p2 = counts.P2_hidden_gem || 0;
+
+      const ideaCard = isPrivate
+        ? '<div class="kpi-label">活跃想法锚点（Brain）</div><div class="kpi-value">' + escapeHtml(activeIdeas.length) + '</div><div class="kpi-sub">' + escapeHtml(P.has_user_context ? "个人上下文已同步" : "待 Codex Brain 01 导入") + '</div>'
+        : '<div class="kpi-label">提纯知识条目数（Public）</div><div class="kpi-value">' + escapeHtml(insightsTotal) + '</div><div class="kpi-sub">PAT + ANTI + SHIFT 总和</div>';
+
+      const missionCard = isPrivate
+        ? '<div class="kpi-label">待执行派单（Worker）</div><div class="kpi-value">' + escapeHtml(missionsList.length) + '</div><div class="kpi-sub">P0:' + escapeHtml(p0) + ' · P1分支:' + escapeHtml(p1Branch) + ' · P1巡检:' + escapeHtml(p1Patrol) + ' · P2:' + escapeHtml(p2) + '</div>'
+        : '<div class="kpi-label">待执行派单（Worker）</div><div class="kpi-value">-</div><div class="kpi-sub">仅本地私有可见</div>';
+
+      const repoCard = '<div class="kpi-label">活跃仓水位</div><div class="kpi-value">' + escapeHtml(activeCards) + ' / ' + escapeHtml(activeMax) + '</div><div class="progress-bar"><div class="progress-fill" style="width:' + clampPct(activeMax ? activeCards / activeMax * 100 : 0).toFixed(1) + '%"></div></div><div class="kpi-sub">在库索引 ' + escapeHtml(indexedItems.length) + ' · 活跃种子仓 ' + escapeHtml(activeSeedRepos.length) + ' · 冷门池 ' + escapeHtml(hiddenGems.length) + '</div>';
+
+      const builderCard = '<div class="kpi-label">核心人物权重库</div><div class="kpi-value">' + escapeHtml(builders.length) + ' / ' + escapeHtml(builderMax) + '</div><div class="progress-bar"><div class="progress-fill" style="width:' + clampPct(builderMax ? builders.length / builderMax * 100 : 0).toFixed(1) + '%"></div></div><div class="kpi-sub">S/A 级核心人物 ' + escapeHtml(saCount) + ' 位</div>';
+
+      const clusterCard = '<div class="kpi-label">近 30 天新兴趋势簇</div><div class="kpi-value">' + escapeHtml(clusters.length) + '</div><div class="kpi-sub">人物权重和 ≥ 6.0 触发</div>';
+
+      const knowledgeCard = '<div class="kpi-label">知识提纯 &amp; 墓碑统计</div><div class="kpi-value">洞察 ' + escapeHtml(insightsTotal) + ' · 墓碑 ' + escapeHtml(tombCount) + '</div><div class="kpi-sub">PAT ' + escapeHtml(patterns.length) + ' · ANTI ' + escapeHtml(antiPatterns.length) + ' · SHIFT ' + escapeHtml(trendShifts.length) + (isPrivate ? ' · DEC ' + escapeHtml(decisions.length) : '') + '</div>';
+
+      document.getElementById("kpi-strip").innerHTML = '<div class="kpi">' + ideaCard + '</div><div class="kpi">' + missionCard + '</div><div class="kpi">' + repoCard + '</div><div class="kpi">' + builderCard + '</div><div class="kpi">' + clusterCard + '</div><div class="kpi">' + knowledgeCard + '</div>';
+    }
+
+    function renderIdeas() {
+      const themeBox = document.getElementById("focus-themes-box");
+      const listBox = document.getElementById("ideas-list");
+      if (!isPrivate) {
+        themeBox.innerHTML = "";
+        listBox.innerHTML = '<div class="empty">当前处于公开展示模式，个人想法锚点与私有上下文已通过 <code>.gitignore</code> 隔离，仅在本地运行时展示。公开层可在「知识提纯库 &amp; 墓碑」中查看 PAT / ANTI / SHIFT 知识。</div>';
+        return;
+      }
+      const themes = asArray(asObject(P.ideas_index).user_focus_themes);
+      themeBox.innerHTML = themes.length
+        ? '<div class="card"><div class="card-top"><span class="card-title">近期核心关注主线（Codex 维护）</span><span class="badge badge-s">私有</span></div><div class="tags">' + themes.map(function (t) { return '<span class="tag">' + escapeHtml(t) + '</span>'; }).join("") + '</div></div>'
+        : "";
+
+      if (!activeIdeas.length) {
+        listBox.innerHTML = '<div class="empty"><strong>尚未导入个人想法锚点</strong><br /><br />请将 <code>prompts/brain_01_codex_intake_and_decompose.md</code> 发送给最了解你的 <strong>Codex</strong>，由它把近期在做的事、业务痛点与想法拆解写入 <code>db/ideas/ideas_index.json</code>，再执行 <code>python3 scripts/idea_radar.py --validate-ideas --match --search-gaps --build-missions</code> 即可在此看到实时方案匹配与缺口。</div>';
+        return;
+      }
+
+      listBox.innerHTML = activeIdeas.map(function (item) {
+        const raw = asObject(ideasMap[item.idea_id]);
+        const priBadge = item.priority === "P0" ? "badge-gap" : item.priority === "P1" ? "badge-gem" : "badge-b";
+        const coverage = clampPct(item.coverage_pct);
+        const pendingBrain = !raw.brain_verdict && Number(item.coverage_pct) >= 60;
+
+        const modsHtml = asArray(item.module_reports).map(function (m) {
+          const stClass = m.status === "covered" ? "badge-ok" : m.status === "partial" ? "badge-gem" : "badge-gap";
+          const stLabel = m.status === "covered" ? "已覆盖" : m.status === "partial" ? "部分覆盖" : "缺口待搜";
+          const top = asArray(m.top_repos)[0];
+          const topRepo = top ? "命中: " + top.full_name + " (" + fmt(top.fit) + "%)" : "库内暂无命中";
+          return '<div class="module-row"><span><strong>[' + escapeHtml(fmt(m.priority)) + ']</strong> ' + escapeHtml(fmt(m.name)) + ' · <span style="color:var(--muted)">' + escapeHtml(topRepo) + '</span></span><span class="badge ' + stClass + '">' + stLabel + '</span></div>';
+        }).join("");
+
+        const matchesHtml = asArray(item.top_matches).length
+          ? '<div class="tags" style="margin-top:10px;">' + asArray(item.top_matches).map(function (r) {
+            return '<a class="tag" style="text-decoration:none;" href="' + escapeHtml(safeUrl(r.url)) + '" target="_blank" rel="noopener">' + escapeHtml(fmt(r.full_name)) + ' · 匹配 ' + escapeHtml(fmt(r.fit_score)) + '%</a>';
+          }).join("") + '</div>'
+          : "";
+
+        const verdictHtml = raw.brain_verdict
+          ? '<div class="verdict-box"><strong>Codex 大脑收口结论：</strong>' + escapeHtml(raw.brain_verdict) + '</div>'
+          : "";
+
+        const acceptance = asArray(raw.acceptance_criteria);
+        const acceptanceHtml = acceptance.length
+          ? '<details class="fold"><summary>验收标准（' + escapeHtml(acceptance.length) + ' 条）</summary><ul style="margin:8px 0 0 18px;font-size:12.5px;color:#c9d1e3;">' + acceptance.map(function (a) { return '<li style="margin-bottom:6px;">' + escapeHtml(a) + '</li>'; }).join("") + '</ul></details>'
+          : "";
+
+        const nonGoals = asArray(raw.non_goals);
+        const nonGoalsHtml = nonGoals.length
+          ? '<div class="tags" style="margin-top:6px;">' + nonGoals.map(function (g) { return '<span class="tag tag-nongoal">非目标：' + escapeHtml(g) + '</span>'; }).join("") + '</div>'
+          : "";
+
+        return '<div class="card"><div class="card-top"><div><span class="card-title">' + escapeHtml(fmt(item.title)) + '</span><div class="desc" style="margin:4px 0 0;">' + escapeHtml(fmt(item.summary, "")) + '</div></div><div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;"><span class="badge ' + priBadge + '">' + escapeHtml(fmt(item.priority)) + '</span><span class="badge badge-a">覆盖率 ' + escapeHtml(coverage) + '%</span>' + (pendingBrain ? '<span class="badge badge-gem">待 Brain 收口</span>' : '') + '</div></div><div class="progress-bar"><div class="progress-fill" style="width:' + coverage.toFixed(1) + '%"></div></div><div class="tags">' + asArray(item.target_tags).map(function (t) { return '<span class="tag">#' + escapeHtml(t) + '</span>'; }).join("") + '</div>' + modsHtml + matchesHtml + verdictHtml + acceptanceHtml + nonGoalsHtml + '</div>';
+      }).join("");
+    }
+
+    function renderDiscovered() {
+      const wrap = document.getElementById("discovered-wrap");
+      const box = document.getElementById("discovered-box");
+      if (!isPrivate) {
+        wrap.hidden = true;
+        box.innerHTML = "";
+        return;
+      }
+      wrap.hidden = false;
+      const dc = asObject(P.discovered_candidates);
+      const newRepos = asArray(dc.new_repos_by_sa_builders);
+      const coStar = asArray(dc.co_starred_by_multiple_builders);
+
+      function candidateCard(entry) {
+        const c = typeof entry === "string" ? { full_name: entry } : asObject(entry);
+        const buildersList = asArray(c.builders).map(function (b) { return typeof b === "string" ? b : asObject(b).login; }).filter(Boolean);
+        return '<div class="subcard" style="margin-top:8px;"><div class="card-top"><a class="card-title" href="' + escapeHtml(safeUrl(c.url)) + '" target="_blank" rel="noopener">' + escapeHtml(fmt(c.full_name)) + '</a><span class="mini-pill">Stars ' + escapeHtml(fmt(c.stars)) + '</span></div><div class="desc">' + escapeHtml(fmt(c.one_liner || c.reason || c.focus, "暂无摘要")) + '</div>' + (buildersList.length ? '<div class="tags">' + buildersList.map(function (b) { return '<span class="tag">@' + escapeHtml(b) + '</span>'; }).join("") + '</div>' : "") + '</div>';
+      }
+
+      const newHtml = newRepos.length ? '<div class="sub-title" style="margin-top:4px;">S/A 级人物新开仓（' + escapeHtml(newRepos.length) + '）</div>' + newRepos.map(candidateCard).join("") : "";
+      const coHtml = coStar.length ? '<div class="sub-title" style="margin-top:10px;">多人共同 Star 候选（' + escapeHtml(coStar.length) + '）</div>' + coStar.map(candidateCard).join("") : "";
+      box.innerHTML = (newHtml + coHtml) || '<div class="empty" style="padding:18px;">暂无新发现候选。运行 <code>python3 scripts/harvest_builders.py --discover-gems</code> 拉取。</div>';
+    }
+
+    function renderMissions() {
+      const notice = document.getElementById("capacity-notice");
+      const box = document.getElementById("missions-list");
+      if (!isPrivate) {
+        notice.innerHTML = "";
+        box.innerHTML = '<div class="empty">派单调度台仅在本地私有模式下展示。</div>';
+        renderDiscovered();
+        return;
+      }
+      notice.innerHTML = missionsData.p2_paused_for_capacity === true
+        ? '<div class="banner banner-warn"><div><strong>容量保护已生效</strong>：活跃仓接近硬上限，Engine 已暂停派发 P2 冷门深挖任务，需先完成「提纯 → 立碑 → 物理删除」腾出空间。</div></div>'
+        : "";
+      const f = document.getElementById("mission-filter").value || "all";
+      const list = missionsList.filter(function (m) { return f === "all" || m.mission_type === f; });
+      if (!list.length) {
+        box.innerHTML = '<div class="empty">当前筛选条件下暂无待执行任务。可运行 <code>python3 scripts/patrol_gatekeeper.py --patrol</code> 或 <code>python3 scripts/idea_radar.py --search-gaps --build-missions</code>。</div>';
+        renderDiscovered();
+        return;
+      }
+      const labelMap = {
+        P0_force_deep_read: ["P0 点名深读", "badge-s"],
+        P0_idea_gap: ["P0 想法缺口", "badge-gap"],
+        P1_extension_branch: ["P1 · 研究延伸分支", "badge-gem"],
+        P1_seed_patrol: ["P1 种子巡检", "badge-a"],
+        P2_hidden_gem: ["P2 冷门深挖", "badge-gem"]
+      };
+      box.innerHTML = list.map(function (m, idx) {
+        const meta = labelMap[m.mission_type] || [fmt(m.mission_type), "badge-b"];
+        return '<div class="card"><div class="card-top"><a class="card-title" href="' + escapeHtml(safeUrl(m.url)) + '" target="_blank" rel="noopener">#' + escapeHtml(idx + 1) + ' · ' + escapeHtml(fmt(m.full_name)) + '</a><span class="badge ' + meta[1] + '">' + escapeHtml(meta[0]) + '</span></div><div class="desc">' + escapeHtml(fmt(m.reason || m.focus, "")) + '</div><div class="meta-row"><span>动作: ' + escapeHtml(fmt(m.action)) + '</span><span>Stars: ' + escapeHtml(fmt(m.stars)) + '</span><span>预估分: ' + escapeHtml(fmt(m.estimated_score !== undefined ? m.estimated_score : m.prelim_score)) + '</span>' + (m.estimated_route ? '<span>路由: ' + escapeHtml(m.estimated_route) + '</span>' : "") + '</div></div>';
+      }).join("");
+      renderDiscovered();
+    }
+
+    const bannerBox = document.getElementById("alert-banners");
+    if (bannerBox.addEventListener) {
+      bannerBox.addEventListener("click", function (event) {
+        const target = event && event.target;
+        const btn = target && target.closest ? target.closest("[data-copy]") : null;
+        if (!btn) return;
+        const key = btn.dataset ? btn.dataset.copy : "";
+        if (COPY_TEXTS[key]) copyText(COPY_TEXTS[key], key === "brain" ? "Brain 维护触发词" : "Worker 执行触发词");
+      });
+    }
+
+    function repoStatusBadge(r) {
+      switch (r._source) {
+        case "hidden_gem_queue": return '<span class="badge badge-gem">冷门深挖</span>';
+        case "seed": return '<span class="badge badge-a">种子待跑 · ' + escapeHtml(fmt(r.tier, "A")) + '</span>';
+        case "skipped": return '<span class="badge badge-b">已跳过</span>';
+        case "archived": return '<span class="badge badge-gap">上游归档</span>';
+        default: return '<span class="badge badge-ok">已入库 · ' + escapeHtml(fmt(r.repo_score)) + '分</span>';
+      }
+    }
+
+    function findRepo(fullName) {
+      return combinedRepos.find(function (r) { return r.full_name === fullName; }) || { full_name: fullName, snapshot: {} };
+    }
+
+    function renderRepos() {
+      const q = document.getElementById("repo-search").value.trim().toLowerCase();
+      const filter = document.getElementById("repo-filter").value || "all";
+      const sort = document.getElementById("repo-sort").value || "repo_score";
+      const list = combinedRepos.filter(function (r) {
+        if (filter !== "all" && r._source !== filter) return false;
+        if (!q) return true;
+        const hay = [r.full_name, r.one_liner || "", r.repo_type || ""].concat(asArray(r.tags)).join(" ").toLowerCase();
+        return hay.indexOf(q) !== -1;
+      });
+      const retentionOf = function (r) {
+        const a = assessmentMap.get(r.full_name);
+        return a && Number.isFinite(a.retention_score) ? a.retention_score : -1;
+      };
+      list.sort(function (a, b) {
+        if (sort === "retention") return retentionOf(b) - retentionOf(a) || (b.repo_score || 0) - (a.repo_score || 0);
+        if (sort === "stars") return ((b.snapshot && b.snapshot.stars) || 0) - ((a.snapshot && a.snapshot.stars) || 0);
+        if (sort === "last_read") return String((b.snapshot && b.snapshot.last_read_at) || "").localeCompare(String((a.snapshot && a.snapshot.last_read_at) || ""));
+        return (b.repo_score || 0) - (a.repo_score || 0);
+      });
+      const grid = document.getElementById("repo-grid");
+      if (!list.length) {
+        grid.innerHTML = '<div class="empty">当前筛选条件下暂无项目。</div>';
+        return;
+      }
+      grid.innerHTML = list.map(function (r) {
+        const assessment = assessmentMap.get(r.full_name);
+        const retentionBadge = assessment && Number.isFinite(assessment.retention_score)
+          ? '<span class="badge ' + (assessment.retention_score >= 55 ? "badge-ok" : assessment.retention_score >= 40 ? "badge-gem" : "badge-gap") + '">留存 ' + escapeHtml(assessment.retention_score) + '</span>'
+          : "";
+        const flags = asArray(r.data_flags).map(function (f) { return '<span class="flag">' + escapeHtml(f) + '</span>'; }).join("");
+        const snap = asObject(r.snapshot);
+        const bd = asObject(r.score_breakdown);
+        const bdText = bd.code !== undefined
+          ? "代码:" + escapeHtml(fmt(bd.code)) + " · 人物:" + escapeHtml(fmt(bd.builder)) + " · 需求:" + escapeHtml(fmt(bd.demand)) + " · 增速:" + escapeHtml(fmt(bd.momentum)) + (bd.penalty ? " · 惩罚:" + escapeHtml(bd.penalty) : "")
+          : "";
+        return '<div class="card repo-card" data-repo="' + escapeHtml(r.full_name) + '"><div class="card-top"><a class="card-title" href="' + escapeHtml(safeUrl(r.url)) + '" target="_blank" rel="noopener">' + escapeHtml(r.full_name) + '</a><div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;">' + retentionBadge + repoStatusBadge(r) + '<button class="btn repo-detail" type="button" data-repo="' + escapeHtml(r.full_name) + '">详情</button></div></div><div class="desc">' + escapeHtml(fmt(r.one_liner, "暂无摘要")) + '</div>' + (bdText ? '<div style="font-size:11.5px;color:var(--muted);margin-bottom:6px;">' + bdText + '</div>' : "") + (flags ? '<div class="tags" style="margin-bottom:6px;">' + flags + '</div>' : "") + '<div class="tags">' + asArray(r.tags).map(function (t) { return '<span class="tag">' + escapeHtml(t) + '</span>'; }).join("") + '</div><div class="meta-row"><span>Stars: ' + escapeHtml(fmt(snap.stars)) + '</span><span>版本: ' + escapeHtml(fmt(snap.last_tag, "待抓取")) + '</span><span>上次深读: ' + escapeHtml(fmt(snap.last_read_at, "未读取")) + '</span><span>类型: ' + escapeHtml(fmt(r.repo_type)) + '</span></div></div>';
+      }).join("");
+
+      grid.querySelectorAll(".repo-card").forEach(function (card) {
+        card.addEventListener("click", function (event) {
+          if (event.target && event.target.closest && event.target.closest("a")) return;
+          openDrawer(card.dataset ? card.dataset.repo : card.getAttribute("data-repo"));
+        });
+      });
+      grid.querySelectorAll(".repo-detail").forEach(function (btn) {
+        btn.addEventListener("click", function (event) {
+          if (event.stopPropagation) event.stopPropagation();
+          openDrawer(btn.dataset ? btn.dataset.repo : btn.getAttribute("data-repo"));
+        });
+      });
+    }
+
+    function scoreBarsHtml(breakdown) {
+      const bd = asObject(breakdown);
+      if (Object.keys(bd).length === 0) {
+        return '<div class="kv">暂无防刷榜评分拆解（运行巡检后生成）。</div>';
+      }
+      const defs = [
+        ["code", "代码质量", ""],
+        ["builder", "人物权重", ""],
+        ["demand", "真实需求", ""],
+        ["momentum", "增长动能", ""],
+        ["penalty", "惩罚项", "red"]
+      ];
+      return defs.filter(function (d) { return bd[d[0]] !== undefined; }).map(function (d) {
+        const raw = Number(bd[d[0]]) || 0;
+        const width = clampPct(raw);
+        return '<div class="bar-row"><span>' + escapeHtml(d[1]) + '</span><div class="bar-track"><div class="bar-fill ' + d[2] + '" style="width:' + width.toFixed(1) + '%"></div></div><span>' + escapeHtml(fmt(raw)) + '</span></div>';
+      }).join("");
+    }
+
+    function retentionBarsHtml(assessment) {
+      const rb = asObject(assessment && assessment.retention_breakdown);
+      if (Object.keys(rb).length === 0) {
+        return '<div class="kv">暂无 RetentionScore 拆解（运行 <code>python3 scripts/lifecycle_scan.py --scan</code> 生成）。</div>';
+      }
+      const defs = [["idea", "需求锚定", 40, ""], ["eco", "生态质量", 30, "amber"], ["graph", "标杆锚点", 20, "purple"], ["fresh", "演化鲜度", 10, "green"]];
+      return defs.map(function (d) {
+        const value = Number(rb[d[0]]) || 0;
+        return barRow(d[1] + "（上限 " + d[2] + "）", value, d[2], d[3]);
+      }).join("");
+    }
+
+    function drawerBodyHtml(repo) {
+      const assessment = assessmentMap.get(repo.full_name) || null;
+      const snap = asObject(repo.snapshot);
+      const buildersList = asArray(repo.associated_builders);
+      const reasons = asArray(assessment && assessment.reasons);
+      const cardPath = repo.card_path || (assessment && assessment.card_path) || "";
+      const copyBtn = cardPath
+        ? '<button class="btn" type="button" data-copy-path="' + escapeHtml(cardPath) + '">复制路径</button>'
+        : "";
+      const reasonsHtml = reasons.length
+        ? '<div class="tags" style="margin-top:6px;">' + reasons.map(function (x) { return '<span class="tag tag-nongoal">' + escapeHtml(x) + '</span>'; }).join("") + '</div>'
+        : "";
+      return '<div class="subcard"><div class="card-top"><span class="card-title">' + escapeHtml(repo.full_name) + '</span><a class="tag" href="' + escapeHtml(safeUrl(repo.url)) + '" target="_blank" rel="noopener">GitHub ↗</a></div><div class="desc" style="margin-bottom:6px;">' + escapeHtml(fmt(repo.one_liner, "暂无摘要")) + '</div><div class="kv">类型: ' + escapeHtml(fmt(repo.repo_type)) + ' · 状态: ' + escapeHtml(fmt(repo._source || repo.status)) + ' · Stars: ' + escapeHtml(fmt(snap.stars)) + ' · 版本: ' + escapeHtml(fmt(snap.last_tag, "待抓取")) + ' · 上次深读: ' + escapeHtml(fmt(snap.last_read_at, "未读取")) + '</div>' + (cardPath ? '<div class="copy-row" style="margin-top:8px;"><span class="code-path">' + escapeHtml(cardPath) + '</span>' + copyBtn + '</div>' : '<div class="kv" style="margin-top:8px;">暂无本地卡片路径</div>') + '</div>' + '<div class="sub-title">四维防刷榜评分</div><div class="subcard">' + scoreBarsHtml(repo.score_breakdown) + '</div>' + '<div class="sub-title">四维留存价值拆解</div><div class="subcard"><div class="kv" style="margin-bottom:4px;">RetentionScore: <strong style="color:var(--text);">' + escapeHtml(fmt(assessment && assessment.retention_score)) + '</strong> · 建议动作: <span class="badge ' + (!assessment || !assessment.recommended_action ? "badge-b" : assessment.recommended_action === "keep" || assessment.recommended_action === "active" ? "badge-ok" : assessment.recommended_action === "watch" ? "badge-gem" : "badge-gap") + '">' + escapeHtml(fmt(assessment && assessment.recommended_action, "未评估")) + '</span></div>' + retentionBarsHtml(assessment) + reasonsHtml + '</div>' + '<div class="sub-title">关联高权重人物</div><div class="subcard">' + (buildersList.length ? '<div class="tags">' + buildersList.map(function (b) { return '<span class="tag">@' + escapeHtml(b) + '</span>'; }).join("") + '</div>' : '<div class="kv">暂无关联人物。</div>') + '</div>';
+    }
+
+    function openDrawer(fullName) {
+      if (!fullName) return;
+      const repo = findRepo(fullName);
+      document.getElementById("drawer-title").textContent = repo.full_name;
+      document.getElementById("drawer-body").innerHTML = drawerBodyHtml(repo);
+      document.getElementById("drawer-overlay").classList.add("open");
+      const drawer = document.getElementById("repo-drawer");
+      drawer.classList.add("open");
+      if (drawer.setAttribute) drawer.setAttribute("aria-hidden", "false");
+      if (document.body && document.body.style) document.body.style.overflow = "hidden";
+    }
+
+    function closeDrawer() {
+      document.getElementById("drawer-overlay").classList.remove("open");
+      const drawer = document.getElementById("repo-drawer");
+      drawer.classList.remove("open");
+      if (drawer.setAttribute) drawer.setAttribute("aria-hidden", "true");
+      if (document.body && document.body.style) document.body.style.overflow = "";
+    }
+
+    function insightEntries() {
+      const entries = [];
+      patterns.forEach(function (p) { entries.push(Object.assign({}, asObject(p), { _kind: "pat", _label: "V1 · 架构原语", _cls: "badge-a" })); });
+      antiPatterns.forEach(function (p) { entries.push(Object.assign({}, asObject(p), { _kind: "anti", _label: "V2 · 反模式", _cls: "badge-gap" })); });
+      trendShifts.forEach(function (p) { entries.push(Object.assign({}, asObject(p), { _kind: "shift", _label: "V4 · 范式拐点", _cls: "badge-gem" })); });
+      if (isPrivate) decisions.forEach(function (p) { entries.push(Object.assign({}, asObject(p), { _kind: "dec", _label: "V3 · 私有决策", _cls: "badge-s" })); });
+      return entries;
+    }
+
+    function insightText(entry) {
+      return [entry.id, entry.code, entry.title, entry.summary, entry.body_markdown, entry.sources, entry.dates, entry.file, entry.anchor].concat(asArray(entry.tags)).join(" ").toLowerCase();
+    }
+
+    function tombText(item) {
+      return [item.full_name, item.reason, item.summary_one_line, item.superseded_by].concat(asArray(item.distilled_to), asArray(item.reopen_if)).join(" ").toLowerCase();
+    }
+
+    function renderInsights() {
+      const box = document.getElementById("insights-list");
+      const q = document.getElementById("insight-search").value.trim().toLowerCase();
+      const filter = document.getElementById("insight-filter").value || "all";
+      const allEntries = insightEntries();
+      const entries = allEntries.filter(function (e) {
+        if (filter !== "all" && filter !== e._kind) return false;
+        return !q || insightText(e).indexOf(q) !== -1;
+      });
+      const tombs = (filter === "all" || filter === "tomb")
+        ? tombstoneList.filter(function (t) { return !q || tombText(t).indexOf(q) !== -1; })
+        : [];
+      const hasAny = allEntries.length + tombstoneList.length > 0;
+
+      if (!entries.length && !tombs.length) {
+        if (!hasAny) {
+          box.innerHTML = isPrivate
+            ? '<div class="empty"><strong>当前尚未完成首轮 Brain 提纯</strong><br /><br />请让常驻 Brain 阅读并执行 <code>prompts/runtime/brain_next_run.md</code>，按 V1～V5 金标准把可迁移架构原语（PAT）、反模式（ANTI）、范式拐点（SHIFT）沉淀到 <code>db/insights/</code>，并为淘汰仓库写入 <code>db/tombstones.json</code>。</div>'
+            : '<div class="empty"><strong>公开知识库尚无提纯条目</strong><br /><br />提纯后的 PAT / ANTI / SHIFT 条目与防复读墓碑会随 <code>data.js</code> 一同发布。</div>';
+        } else {
+          box.innerHTML = '<div class="empty">当前筛选条件下暂无条目。</div>';
+        }
+        return;
+      }
+
+      const insightCards = entries.map(function (e) {
+        const id = e.id || e.code || "ENTRY";
+        const tags = asArray(e.tags).map(function (t) { return '<span class="tag">' + escapeHtml(t) + '</span>'; }).join("");
+        const sources = Array.isArray(e.sources) ? e.sources.join(" · ") : e.sources;
+        let anchor = e.anchor || e.file || "";
+        if (e.file && e.anchor && !e.anchor.includes("#") && !e.anchor.includes("/")) {
+          anchor = e.file + "#" + e.anchor;
+        }
+        const body = e.body_markdown
+          ? '<details class="fold"><summary>展开完整正文</summary><div class="body-md">' + escapeHtml(e.body_markdown) + '</div></details>'
+          : "";
+        return '<div class="card"><div class="card-top"><span class="card-title">[' + escapeHtml(id) + '] ' + escapeHtml(fmt(e.title)) + '</span><span class="badge ' + e._cls + '">' + escapeHtml(e._label) + '</span></div>' + (e.summary ? '<div class="desc">' + escapeHtml(e.summary) + '</div>' : "") + (tags ? '<div class="tags">' + tags + '</div>' : "") + (sources || e.dates || anchor ? '<div class="kv" style="margin-top:8px;">证据来源: ' + escapeHtml(fmt(sources, "-")) + ' · 日期: ' + escapeHtml(fmt(e.dates, "-")) + (anchor ? ' · 锚点: <span class="code-path">' + escapeHtml(anchor) + '</span>' : "") + '</div>' : "") + body + '</div>';
+      }).join("");
+
+      const tombCards = tombs.map(function (t) {
+        const distilled = asArray(t.distilled_to);
+        const reopen = asArray(t.reopen_if);
+        return '<div class="card"><div class="card-top"><span class="card-title">' + escapeHtml(t.full_name) + '</span><span class="badge badge-gap">避坑墓碑 · ' + escapeHtml(fmt(t.reason)) + '</span></div>' + (t.summary_one_line ? '<div class="desc">' + escapeHtml(t.summary_one_line) + '</div>' : "") + '<div class="kv" style="margin-top:6px;">淘汰时间: ' + escapeHtml(fmt(t.purged_at)) + ' · 冷却至: ' + escapeHtml(fmt(t.cooldown_until)) + (t.superseded_by ? ' · 上位替代: ' + escapeHtml(t.superseded_by) : "") + (t.no_distillable_value ? ' · 无可提纯价值' : "") + '</div>' + (distilled.length ? '<div class="kv" style="margin-top:6px;">已提纯至: ' + distilled.map(function (d) { return '<span class="code-path">' + escapeHtml(d) + '</span>'; }).join(" ") + '</div>' : "") + (reopen.length ? '<div class="kv" style="margin-top:4px;">重开条件: ' + reopen.map(function (d) { return '<span class="tag">' + escapeHtml(d) + '</span>'; }).join(" ") + '</div>' : "") + '</div>';
+      }).join("");
+
+      box.innerHTML = insightCards + (tombCards ? '<div class="section-title" style="margin-top:6px;">已淘汰仓库防复读墓碑（' + escapeHtml(tombs.length) + '）</div>' + tombCards : "");
+    }
+
+    function listBlock(title, items, renderItem, emptyText) {
+      if (!items.length) {
+        return '<div class="kv" style="margin-top:8px;">' + escapeHtml(title) + '：' + escapeHtml(emptyText || "无") + '</div>';
+      }
+      return '<div class="sub-title">' + escapeHtml(title) + '（' + escapeHtml(items.length) + '）</div><div class="subcard">' + items.map(renderItem).join("") + '</div>';
+    }
+
+    function assessmentItem(item) {
+      const x = typeof item === "string" ? { full_name: item } : asObject(item);
+      const reasons = asArray(x.reasons).map(function (r) { return '<span class="tag tag-nongoal">' + escapeHtml(r) + '</span>'; }).join("");
+      return '<div style="margin-top:6px;"><span class="mono">' + escapeHtml(fmt(x.full_name)) + '</span> <span class="mini-pill">Retention ' + escapeHtml(fmt(x.retention_score)) + '</span> <span class="mini-pill">' + escapeHtml(fmt(x.status)) + '</span>' + (reasons ? '<div class="tags" style="margin-top:4px;">' + reasons + '</div>' : "") + '</div>';
+    }
+
+    function branchBadgeClass(status) {
+      switch (status) {
+        case "approved": return "badge-a";
+        case "auto_eligible": return "badge-ok";
+        case "running": return "badge-s";
+        case "proposed": return "badge-gem";
+        default: return "badge-b";
+      }
+    }
+
+    function renderGovernance() {
+      const body = document.getElementById("governance-body");
+      if (!isPrivate) {
+        body.innerHTML = '<div class="empty">本面板展示本机容量水位、生命周期体检与私有研究前沿，仅本地私有模式可见。<br /><br />公开数据中的提纯知识与墓碑统计已随 <code>data.js</code> 发布，可在「知识提纯库 &amp; 墓碑」中查看。</div>';
+        return;
+      }
+
+      const activeCards = Number(health.active_repo_cards) || 0;
+      const activeMax = Number(health.active_repo_cards_max) || 40;
+      const buildersTotal = Number(health.builders_total) || builders.length;
+      const buildersMax = Number(health.builders_max) || 120;
+      const etagBytes = Number(health.etag_cache_bytes) || 0;
+      const etagMB = Math.round(etagBytes / 1048576 * 100) / 100;
+      const etagCapMB = Math.round((Number(health.etag_cache_cap_bytes) || 2097152) / 1048576 * 10) / 10;
+      const runLogLines = Number(health.run_log_lines) || 0;
+      const runLogCap = Number(health.run_log_cap) || 60;
+      const deprecated = asArray(health.deprecated_prompts_present);
+      const flags = asArray(lifecycle.brain_trigger_flags);
+      const tombDisplay = tombstoneList.length > 0 ? tombstoneList.length : health.tombstones_count;
+
+      let html = '<div class="card"><div class="card-top"><span class="card-title">本机容量防膨胀与生命周期体检</span><span class="badge badge-a">policy v' + escapeHtml(fmt(lifecycle.policy_version)) + ' · ' + escapeHtml(fmt(lifecycle.date)) + '</span></div>';
+      html += barRow("活跃仓库卡", activeCards, activeMax, activeCards >= activeMax * 0.9 ? "red" : "");
+      html += barRow("核心人物", buildersTotal, buildersMax, "");
+      html += barRow("ETag 缓存（MB）", etagMB, etagCapMB, health.etag_cache_bloated ? "red" : "amber");
+      html += barRow("运行日志（行）", runLogLines, runLogCap, health.run_log_needs_rollup ? "red" : "green");
+      html += '<div class="kv" style="margin-top:8px;">在库卡片 ' + escapeHtml(fmt(health.repo_cards_on_disk)) + ' 份 · 墓碑 ' + escapeHtml(fmt(tombDisplay)) + ' 条 · ETag 缓存' + (health.etag_cache_bloated ? '已超限' : '未超限') + ' · 日志' + (health.run_log_needs_rollup ? '待滚动压缩' : '水位正常') + '</div>';
+      html += listBlock("待提纯淘汰 distill_pending", asArray(lifecycle.distill_pending), assessmentItem, "无（先提纯、后立碑、再删除）");
+      html += listBlock("已批准待删 purge_approved", asArray(lifecycle.purge_approved), assessmentItem, "无");
+      html += listBlock("待口径校准 recalibrate_first", asArray(lifecycle.recalibrate_first), assessmentItem, "无");
+      html += flags.length ? '<div class="warn-item">Brain 触发标记：' + flags.map(function (f) { return escapeHtml(f); }).join(" · ") + '</div>' : "";
+      html += deprecated.length ? '<div class="warn-item">历史冗余 Prompt 待清理（' + escapeHtml(deprecated.length) + '）：' + deprecated.map(function (p) { return '<span class="code-path">' + escapeHtml(p) + '</span>'; }).join(" ") + '</div>' : "";
+      html += '</div>';
+
+      const rf = frontier;
+      const cb = asObject(rf.circuit_breaker);
+      const branches = asArray(rf.extension_branches);
+      const discoveries = asArray(rf.key_discoveries);
+      const pitfalls = asArray(rf.recent_pitfalls);
+      const recently = asArray(rf.recently_researched);
+      const focusThemes = asArray(rf.current_focus_themes);
+
+      html += '<div class="section-title">研究前沿状态机（research_frontier）</div><div class="card"><div class="card-top"><span class="card-title">Cycle #' + escapeHtml(fmt(rf.cycle_number)) + ' · ' + escapeHtml(fmt(rf.updated_at)) + '</span><div style="display:flex;gap:6px;flex-wrap:wrap;"><span class="badge ' + (cb.open ? "badge-gap" : "badge-ok") + '">熔断器 ' + (cb.open ? "已熔断" : "正常") + '</span><span class="badge badge-a">今日 Worker 已读 ' + escapeHtml(fmt(asObject(rf.daily_worker_reads).count, "0")) + '</span></div></div>';
+      if (cb.open) html += '<div class="danger-item">熔断原因：' + escapeHtml(fmt(cb.reason, "未记录")) + ' · 连续失败 ' + escapeHtml(fmt(cb.consecutive_strict_failures, "0")) + ' 次</div>';
+      html += '<div class="kv" style="margin-top:6px;">上次 Brain 维护：' + escapeHtml(fmt(rf.last_brain_maintenance_at)) + ' · 每日读取日期：' + escapeHtml(fmt(asObject(rf.daily_worker_reads).date)) + '</div>';
+      html += focusThemes.length ? '<div class="tags" style="margin-top:8px;">' + focusThemes.map(function (t) { return '<span class="tag">' + escapeHtml(t) + '</span>'; }).join("") + '</div>' : "";
+      html += '</div>';
+
+      html += '<div class="sub-title">延伸分支树（' + escapeHtml(branches.length) + '）</div>';
+      if (!branches.length) {
+        html += '<div class="empty" style="padding:18px;">暂无研究延伸分支。Worker 深读后可按 <code>status=proposed</code> 回写，由 Brain 审批。</div>';
+      } else {
+        html += '<div class="branch-grid">' + branches.map(function (b) {
+          const depth = Number(b.depth) || 0;
+          const consumed = Number(b.repos_consumed) || 0;
+          const budget = Number(b.budget_repos) || 3;
+          const queries = asArray(b.search_queries);
+          return '<div class="card"><div class="card-top"><span class="card-title mono">' + escapeHtml(fmt(b.branch_id, "BRANCH")) + '</span><span class="badge ' + branchBadgeClass(b.status) + '">' + escapeHtml(fmt(b.status, "unknown")) + '</span></div><div class="desc">' + escapeHtml(fmt(b.question, "（未填写研究问题）")) + '</div><div class="kv">深度 ' + escapeHtml(depth) + '/2 · 母想法: ' + escapeHtml(fmt(b.parent_idea_id)) + '</div>' + barRow("分支预算", consumed, budget, consumed >= budget ? "red" : "purple") + (queries.length ? '<div class="tags" style="margin-top:6px;">' + queries.map(function (q) { return '<span class="tag mono">' + escapeHtml(q) + '</span>'; }).join("") + '</div>' : "") + '</div>';
+        }).join("") + '</div>';
+      }
+
+      html += '<div class="sub-title">工作记忆新发现 key_discoveries（' + escapeHtml(discoveries.length) + '）</div>';
+      if (!discoveries.length) {
+        html += '<div class="empty" style="padding:18px;">暂无新发现。Worker 深读中发现的跨仓共性机制与新兴协议会写入此窗口。</div>';
+      } else {
+        html += '<div class="stack">' + discoveries.map(function (dItem) {
+          const x = typeof dItem === "string" ? { title: dItem } : asObject(dItem);
+          const src = asArray(x.source_repos);
+          return '<div class="card"><div class="card-top"><span class="card-title">' + escapeHtml(fmt(x.title || x.summary, "未命名发现")) + '</span><span class="badge ' + (x.distilled ? "badge-ok" : "badge-gem") + '">' + (x.distilled ? "已提纯" : "待提纯") + '</span></div>' + (x.summary && x.title ? '<div class="desc">' + escapeHtml(x.summary) + '</div>' : "") + (x.evidence ? '<div class="kv">证据: ' + escapeHtml(x.evidence) + '</div>' : "") + (src.length ? '<div class="tags" style="margin-top:6px;">' + src.map(function (s) { return '<span class="tag">' + escapeHtml(s) + '</span>'; }).join("") + '</div>' : "") + '</div>';
+        }).join("") + '</div>';
+      }
+
+      html += '<div class="sub-title">历史踩坑警示 recent_pitfalls（' + escapeHtml(pitfalls.length) + '）</div>';
+      html += pitfalls.length
+        ? pitfalls.map(function (p) { return '<div class="warn-item">' + escapeHtml(typeof p === "string" ? p : JSON.stringify(p)) + '</div>'; }).join("")
+        : '<div class="empty" style="padding:18px;">暂无历史踩坑记录。</div>';
+
+      html += '<div class="sub-title">最近研究窗口 recently_researched（' + escapeHtml(recently.length) + '）</div>';
+      html += recently.length
+        ? '<div class="subcard">' + recently.map(function (r) {
+          const x = typeof r === "string" ? { full_name: r } : asObject(r);
+          return '<div style="margin-top:6px;"><span class="mono">' + escapeHtml(fmt(x.full_name)) + '</span> <span class="mini-pill">' + escapeHtml(fmt(x.read_at)) + '</span> <span class="mini-pill">score ' + escapeHtml(fmt(x.score)) + '</span>' + (x.takeaway ? '<div class="kv">' + escapeHtml(x.takeaway) + '</div>' : "") + '</div>';
+        }).join("") + '</div>'
+        : '<div class="kv">无。</div>';
+
+      body.innerHTML = html;
+    }
+
+    function renderBuilders() {
+      const q = document.getElementById("builder-search").value.trim().toLowerCase();
+      const tierF = document.getElementById("builder-tier-filter").value || "all";
+      const list = builders.filter(function (b) {
+        if (tierF !== "all" && b.tier !== tierF) return false;
+        if (!q) return true;
+        const hay = [b.login, b.name || ""].concat(asArray(b.core_repos)).join(" ").toLowerCase();
+        return hay.indexOf(q) !== -1;
+      });
+      const grid = document.getElementById("builder-grid");
+      if (!list.length) {
+        grid.innerHTML = '<div class="empty">当前筛选条件下暂无人物。</div>';
+        return;
+      }
+      grid.innerHTML = list.map(function (b) {
+        const cls = b.tier === "S" ? "badge-s" : b.tier === "A" ? "badge-a" : "badge-b";
+        const signals = asArray(b.recent_signals_30d);
+        const signalTags = [];
+        const extraTags = [];
+        signals.forEach(function (sig) {
+          const s = typeof sig === "string" ? { full_name: sig } : asObject(sig);
+          const name = s.full_name || s.repo || s.name || "";
+          if (name) signalTags.push('<span class="tag">' + escapeHtml(name) + '</span>');
+          asArray(s.tags).forEach(function (t) { extraTags.push('<span class="tag">#' + escapeHtml(t) + '</span>'); });
+        });
+        return '<div class="card"><div class="card-top"><a class="card-title" href="' + escapeHtml(safeUrl(b.url)) + '" target="_blank" rel="noopener">' + escapeHtml(fmt(b.name, b.login)) + ' (@' + escapeHtml(fmt(b.login)) + ')</a><div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;">' + (b.manual_lock ? '<span class="badge badge-gem">manual_lock</span>' : "") + '<span class="badge ' + cls + '">' + escapeHtml(fmt(b.tier)) + ' 级 · ' + escapeHtml(fmt(b.weight_multiplier)) + 'x</span></div></div><div class="desc">核心代表仓：' + escapeHtml(asArray(b.core_repos).join(", ") || "-") + '</div>' + (signalTags.length ? '<div class="tags"><span class="kv">近 30 天信号：</span>' + signalTags.join("") + '</div>' : '<div class="kv">近 30 天暂无新信号</div>') + (extraTags.length ? '<div class="tags">' + extraTags.join("") + '</div>' : "") + '<div class="meta-row"><span>权重分: ' + escapeHtml(fmt(b.builder_weight)) + '</span><span>OpenRank(12m): ' + escapeHtml(fmt(b.openrank_12m_avg, "无数据")) + '</span><span>近30天信号: ' + escapeHtml(signals.length) + ' 条</span></div></div>';
+      }).join("");
+    }
+
+    function renderTrends() {
+      const box = document.getElementById("trend-clusters-box");
+      if (!clusters.length) {
+        box.innerHTML = '<div class="empty">完成巡检与人物信号同步后，当同一能力标签下关联人物权重和 ≥ 6.0，这里会自动亮起「新兴趋势簇」。</div>';
+      } else {
+        box.innerHTML = '<div class="section-title" style="margin-top:0;">近 30 天新兴趋势簇</div><div class="grid">' + clusters.map(function (c) {
+          const members = asArray(c.builders);
+          return '<div class="card"><div class="card-top"><span class="card-title">#' + escapeHtml(fmt(c.tag)) + '</span><span class="badge badge-gem">权重和 ' + escapeHtml(fmt(c.weight_sum)) + '</span></div><div class="desc">关联 ' + escapeHtml(members.length) + ' 位人物</div><div class="tags">' + members.map(function (x) { return '<span class="tag">@' + escapeHtml(x) + '</span>'; }).join("") + '</div></div>';
+        }).join("") + '</div>';
+      }
+      const domains = asObject(asObject(D.taxonomy).domains);
+      document.getElementById("taxonomy-grid").innerHTML = Object.keys(domains).map(function (key) {
+        const d = asObject(domains[key]);
+        return '<div class="card"><div class="card-top"><span class="card-title">' + escapeHtml(fmt(d.label, key)) + '</span><span class="mini-pill">' + escapeHtml(asArray(d.canonical_tags).length) + ' tags</span></div><div class="tags">' + asArray(d.canonical_tags).map(function (t) { return '<span class="tag">' + escapeHtml(t) + '</span>'; }).join("") + '</div></div>';
+      }).join("");
+    }
+
+    function renderLogs() {
+      const logs = asArray(D.run_logs);
+      document.getElementById("log-list").innerHTML = logs.length
+        ? logs.map(function (l) {
+          const cb = asObject(l.circuit_breaker);
+          const counts = asObject(l.queue_counts);
+          return '<div class="log-item"><div class="log-time">' + escapeHtml(fmt(l.timestamp)) + ' · [' + escapeHtml(fmt(l.mode, "run")) + ']' + (l.cycle_number !== undefined && l.cycle_number !== null ? ' · Cycle #' + escapeHtml(l.cycle_number) : "") + (cb.open ? ' · <span style="color:var(--red);">熔断已打开</span>' : "") + '</div><div style="margin-top:4px;">' + escapeHtml(fmt(l.summary, "")) + '</div>' + (l.incident ? '<div class="kv" style="margin-top:4px;">事件: ' + escapeHtml(l.incident) + '</div>' : "") + (l.resolution ? '<div class="kv" style="margin-top:2px;">处置: ' + escapeHtml(l.resolution) + '</div>' : "") + '<div style="margin-top:4px;color:var(--muted);font-size:12px;">检查: ' + escapeHtml(fmt(l.repos_checked, 0)) + ' · 深读: ' + escapeHtml(fmt(l.repos_deep_read, 0)) + ' · 跳过: ' + escapeHtml(fmt(l.repos_skipped, 0)) + ' · 队列: ' + escapeHtml(fmt(l.queue_total, 0)) + ' (P0深读 ' + escapeHtml(fmt(counts.P0_force_deep_read, 0)) + ' / P0缺口 ' + escapeHtml(fmt(counts.P0_idea_gap, 0)) + ' / P1分支 ' + escapeHtml(fmt(counts.P1_extension_branch, 0)) + ' / P1巡检 ' + escapeHtml(fmt(counts.P1_seed_patrol, 0)) + ' / P2 ' + escapeHtml(fmt(counts.P2_hidden_gem, 0)) + ')' + (l.strict_validation ? ' · 门禁: ' + escapeHtml(l.strict_validation) : "") + '</div></div>';
+        }).join("")
+        : '<div class="empty">暂无运行日志。</div>';
+    }
+
+    const tabButtons = Array.prototype.slice.call(document.querySelectorAll(".tab-btn"));
+    let activeTab = isPrivate ? "ideas" : "repos";
+
+    function activateTab(name) {
+      let target = name;
+      if (!document.getElementById("panel-" + target) && tabButtons.length) target = tabButtons[0].dataset.tab;
+      tabButtons.forEach(function (btn) {
+        btn.classList.toggle("active", btn.dataset.tab === target);
+      });
+      document.querySelectorAll(".panel").forEach(function (panel) {
+        panel.classList.toggle("active", panel.id === "panel-" + target);
+      });
+      activeTab = target;
+    }
+
+    tabButtons.forEach(function (btn) {
+      btn.addEventListener("click", function () { activateTab(btn.dataset.tab); });
+    });
+
+    document.getElementById("mission-filter").addEventListener("change", renderMissions);
+    document.getElementById("repo-search").addEventListener("input", renderRepos);
+    document.getElementById("repo-filter").addEventListener("change", renderRepos);
+    document.getElementById("repo-sort").addEventListener("change", renderRepos);
+    document.getElementById("insight-search").addEventListener("input", renderInsights);
+    document.getElementById("insight-filter").addEventListener("change", renderInsights);
+    document.getElementById("builder-search").addEventListener("input", renderBuilders);
+    document.getElementById("builder-tier-filter").addEventListener("change", renderBuilders);
+    document.getElementById("drawer-close").addEventListener("click", closeDrawer);
+    document.getElementById("drawer-overlay").addEventListener("click", closeDrawer);
+
+    const drawerBody = document.getElementById("drawer-body");
+    if (drawerBody.addEventListener) {
+      drawerBody.addEventListener("click", function (event) {
+        const target = event && event.target;
+        const btn = target && target.closest ? target.closest("[data-copy-path]") : null;
+        if (!btn) return;
+        const path = btn.dataset ? btn.dataset.copyPath : "";
+        if (path) copyText(path, "本地卡片路径");
+      });
+    }
+    document.addEventListener("keydown", function (event) {
+      if (event && event.key === "Escape") closeDrawer();
+    });
+
+    const insightFilterEl = document.getElementById("insight-filter");
+    if (!isPrivate && insightFilterEl.options) {
+      Array.prototype.forEach.call(insightFilterEl.options, function (opt) {
+        if (opt.value === "dec") { opt.hidden = true; opt.disabled = true; }
+      });
+    }
+
+    renderHeaderAndBanners();
+    renderKpis();
+    renderIdeas();
+    renderMissions();
+    renderRepos();
+    renderInsights();
+    renderGovernance();
+    renderBuilders();
+    renderTrends();
+    renderLogs();
+    activateTab(isPrivate ? "ideas" : "repos");
+
+    window.__radarDashboard = {
+      isPrivate: isPrivate,
+      escapeHtml: escapeHtml,
+      safeUrl: safeUrl,
+      openDrawer: openDrawer,
+      closeDrawer: closeDrawer,
+      get activeTab() { return activeTab; }
+    };
+  </script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+{
+  "version": "1.1.0",
+  "updated_at": "2026-11-28",
+  "repo_scoring": {
+    "weights": {
+      "code_activity": 0.25,
+      "builder_endorsement": 0.30,
+      "demand_density": 0.25,
+      "star_momentum": 0.20
+    },
+    "formulas": {
+      "code_activity": {
+        "contributor_multiplier": 12.0,
+        "non_doc_ratio_multiplier": 40.0,
+        "exclude_bots": true
+      },
+      "builder_endorsement": {
+        "unit": "sum_of_unique_builder_multipliers",
+        "score_per_weight_unit": 20.0,
+        "org_floor_mode": "max_with_builder_sum"
+      },
+      "demand_density": {
+        "issue_log_multiplier": 8.5,
+        "tech_fork_ratio_multiplier": 150.0,
+        "tech_fork_ratio_cap": 30.0,
+        "issues_disabled_proxy_log_multiplier": 9.0,
+        "issues_disabled_fork_star_multiplier": 250.0,
+        "issues_disabled_fork_star_cap": 40.0
+      },
+      "star_momentum": {
+        "log2_14d_multiplier": 6.5
+      }
+    },
+    "org_tier_floors": {
+      "description": "头部 AI 实验室或核心基础设施官方组织仓保底权重（与关联个人权重和取 max，避免未扩库前官方仓 builder=0，同时防止重复叠加）",
+      "tier_s_floor_weight": 2.5,
+      "tier_a_floor_weight": 1.5,
+      "tier_s_orgs": [
+        "anthropics",
+        "openai",
+        "google-gemini",
+        "deepseek-ai",
+        "ggml-org",
+        "modelcontextprotocol",
+        "openclaw"
+      ],
+      "tier_a_orgs": [
+        "bytedance",
+        "tencent",
+        "coze-dev",
+        "prefecthq",
+        "browser-use",
+        "langchain-ai",
+        "huggingface",
+        "vllm-project",
+        "sgl-project",
+        "vercel"
+      ]
+    },
+    "repo_types": {
+      "code_runtime": {
+        "description": "标准开源代码/运行时项目",
+        "exempt_low_code_penalty": false
+      },
+      "spec_and_skills": {
+        "description": "官方协议规范、Skill 包或评测基准仓（允许文档占比高，但仍拒绝 awesome- 列表）",
+        "exempt_low_code_penalty": true
+      },
+      "release_hub": {
+        "description": "闭源或半开源产品的官方发布、插件与反馈枢纽仓（需标记 closed_source_core 并过滤发布机器人）",
+        "exempt_low_code_penalty": true
+      }
+    },
+    "penalties": {
+      "awesome_or_low_code_ratio": {
+        "code_file_ratio_below": 0.15,
+        "deduct_points": 40
+      },
+      "high_star_low_activity": {
+        "stars_above": 1000,
+        "active_code_contributors_30d_max": 1,
+        "valid_issues_prs_30d_max": 2,
+        "deduct_points": 35
+      }
+    },
+    "routing_thresholds": {
+      "daily_must_read_min_score": 65,
+      "hidden_gem_queue": {
+        "stars_below": 1500,
+        "min_builder_score_or": 60,
+        "min_code_score_or": 70,
+        "min_total_score": 45
+      }
+    }
+  },
+  "builder_weighting": {
+    "weights": {
+      "track_record": 0.40,
+      "openrank": 0.30,
+      "consistency_90d": 0.20,
+      "manual_boost": 0.10
+    },
+    "tiers": {
+      "S": {
+        "min_score": 80,
+        "multiplier": 3.0,
+        "new_repo_trigger": "immediate"
+      },
+      "A": {
+        "min_score": 60,
+        "multiplier": 1.5,
+        "new_repo_trigger": "active_2_weeks"
+      },
+      "B": {
+        "min_score": 40,
+        "multiplier": 0.8,
+        "new_repo_trigger": "cluster_only"
+      }
+    },
+    "trend_cluster": {
+      "window_days": 30,
+      "min_unique_builder_weight_sum": 6.0
+    }
+  },
+  "reread_triggers": {
+    "semver_major": true,
+    "v0_to_v1": true,
+    "ignore_calver_major": true,
+    "min_days_since_last_read": 14,
+    "min_non_doc_commits": 40,
+    "require_core_tree_hash_change": true,
+    "star_multiplier": 2.0,
+    "min_star_delta": 1000,
+    "min_new_sa_builders": 2
+  }
+}

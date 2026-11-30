@@ -1,0 +1,79 @@
+{
+  "_schema": {
+    "version": "1.0.0",
+    "description": "永久防复读墓碑账本（Public-safe）：记录已物理删除/淘汰的 GitHub 仓库原因、提纯去向与复活条件，所有巡检/扩搜/发现脚本源头 0-Token 拦截冷却期内条目。",
+    "item_fields": {
+      "full_name": "owner/repo",
+      "purged_at": "YYYY-MM-DD",
+      "reason": "upstream_archived | low_score_skipped | brain_kill_list | superseded | stale_evicted | capacity_evicted | research_only_demo",
+      "superseded_by": "可选：更优上位替代仓库 owner/repo",
+      "distilled_to": [
+        "提纯去向锚点，如 db/insights/patterns.md#PAT-001（本机私有决策账本锚点仅存于本地，不随公开导出）"
+      ],
+      "no_distillable_value": "boolean；若确认无任何可迁移知识可提纯，必须由 Brain 显式签字为 true",
+      "summary_one_line": "一句话记住为什么淘汰（不含私人敏感细节）",
+      "reopen_if": [
+        "翻盘复活条件，如 unarchived / major_v2_rewrite / active_contributors_30d_gt_10"
+      ],
+      "cooldown_until": "YYYY-MM-DD（常规淘汰默认 180 天，上游归档默认 2099-12-31）"
+    }
+  },
+  "updated_at": "2026-11-30",
+  "items": {
+    "deepseek-ai/dsh-superagent-prototype": {
+      "full_name": "deepseek-ai/dsh-superagent-prototype",
+      "purged_at": "2026-11-30",
+      "reason": "low_score_skipped",
+      "summary_one_line": "单次导入的 Harness 研究原型，缺少独立发布与持续反馈渠道，保留可迁移的事务出站设计。",
+      "distilled_to": [
+        "db/insights/patterns.md#PAT-001"
+      ],
+      "reopen_if": [
+        "stable_installable_release",
+        "documented_upgrade_path_and_delivery_regression_tests"
+      ],
+      "cooldown_until": "2027-05-29"
+    },
+    "bytedance/ui-tars-desktop": {
+      "full_name": "bytedance/ui-tars-desktop",
+      "purged_at": "2026-11-30",
+      "reason": "upstream_archived",
+      "summary_one_line": "上游已归档，留存本地 Agent Server 的 loopback、令牌和 Host/Origin 安全约束。",
+      "distilled_to": [
+        "db/insights/patterns.md#PAT-002"
+      ],
+      "reopen_if": [
+        "unarchived_with_resumed_security_maintenance",
+        "maintained_successor_with_verified_migration"
+      ],
+      "cooldown_until": "2099-12-31"
+    },
+    "Tencent/SelfEvolvingAgent": {
+      "full_name": "Tencent/SelfEvolvingAgent",
+      "purged_at": "2026-11-30",
+      "reason": "low_score_skipped",
+      "summary_one_line": "论文复现代码缺少面向应用的稳定运行时，保存模型依赖与张量分支的复现边界。",
+      "distilled_to": [
+        "db/insights/anti_patterns.md#ANTI-001"
+      ],
+      "reopen_if": [
+        "installable_maintained_runtime_release",
+        "versioned_model_interfaces_and_reproducibility_ci"
+      ],
+      "cooldown_until": "2027-05-29"
+    },
+    "j-256/stream-eval": {
+      "full_name": "j-256/stream-eval",
+      "purged_at": "2026-11-30",
+      "reason": "low_score_skipped",
+      "summary_one_line": "保留过往实现证据，GitHub 近 30 天无提交、Issue 或 PR。现有技能评测基准已覆盖其通用结构。",
+      "no_distillable_value": true,
+      "distilled_to": [],
+      "reopen_if": [
+        "recent_release_with_active_maintenance",
+        "distinct_cross_host_acceptance_with_reproducible_fixtures"
+      ],
+      "cooldown_until": "2027-05-29"
+    }
+  }
+}

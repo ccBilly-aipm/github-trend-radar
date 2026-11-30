@@ -1,0 +1,27 @@
+name: CI Validate
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run unit tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Run database strict gatekeeper
+        run: python3 scripts/patrol_gatekeeper.py --validate --strict
+
+      - name: Run public/private boundary audit
+        run: python3 scripts/privacy_audit.py --check-gitignore --check-git --check-files

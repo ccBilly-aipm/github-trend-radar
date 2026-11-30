@@ -1,0 +1,167 @@
+{
+  "version": "1.0.0",
+  "updated_at": "2026-11-27",
+  "seed_repos": [
+    {
+      "full_name": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "category": "protocol_and_shell",
+      "repo_type": "spec_and_skills",
+      "tier": "S",
+      "focus": "Agent Skills 官方规范与示例，追踪模块化任务封装标准演进"
+    },
+    {
+      "full_name": "anthropics/claude-code",
+      "url": "https://github.com/anthropics/claude-code/releases",
+      "category": "protocol_and_shell",
+      "repo_type": "release_hub",
+      "tier": "S",
+      "focus": "终端 Coding Agent 标杆，追踪 Release 与高频 Issues 中的真实工程痛点"
+    },
+    {
+      "full_name": "openai/codex",
+      "url": "https://github.com/openai/codex",
+      "category": "protocol_and_shell",
+      "tier": "S",
+      "focus": "OpenAI 开源终端 Agent，对齐本地 Codex 生态"
+    },
+    {
+      "full_name": "google-gemini/gemini-cli",
+      "url": "https://github.com/google-gemini/gemini-cli",
+      "category": "protocol_and_shell",
+      "tier": "A",
+      "focus": "Google 开源终端 Agent，观察 MCP 扩展与长上下文任务调度"
+    },
+    {
+      "full_name": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "category": "protocol_and_shell",
+      "tier": "S",
+      "focus": "DeepSeek 插件化 Agent Harness，直接对应本地工具链"
+    },
+    {
+      "full_name": "deepseek-ai/dsh-superagent-prototype",
+      "url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+      "category": "protocol_and_shell",
+      "tier": "A",
+      "focus": "DeepSeek 自主 Agent 原型实验仓"
+    },
+    {
+      "full_name": "modelcontextprotocol/servers",
+      "url": "https://github.com/modelcontextprotocol/servers",
+      "category": "protocol_and_shell",
+      "tier": "A",
+      "focus": "MCP 官方参考 Server 集合，观察外部系统接入标准"
+    },
+    {
+      "full_name": "PrefectHQ/fastmcp",
+      "url": "https://github.com/prefecthq/fastmcp",
+      "category": "protocol_and_shell",
+      "tier": "A",
+      "focus": "Python MCP 框架，观察从单机工具向权限治理与网关演进"
+    },
+    {
+      "full_name": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw",
+      "category": "personal_and_multimodal",
+      "tier": "S",
+      "focus": "现象级开源 Personal Agent，挖掘全天候个人代理的真实刚需"
+    },
+    {
+      "full_name": "browser-use/browser-use",
+      "url": "https://github.com/browser-use/browser-use",
+      "category": "personal_and_multimodal",
+      "tier": "A",
+      "focus": "AI 浏览器自动化标杆，解决无 API 网站的执行闭环"
+    },
+    {
+      "full_name": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "category": "china_big_tech",
+      "tier": "S",
+      "focus": "字节长程多 Agent 系统（记忆/Skills/子代理/消息网关）"
+    },
+    {
+      "full_name": "bytedance/ui-tars-desktop",
+      "url": "https://github.com/bytedance/ui-tars-desktop",
+      "category": "china_big_tech",
+      "tier": "A",
+      "focus": "字节多模态 GUI Agent 栈"
+    },
+    {
+      "full_name": "coze-dev/coze-loop",
+      "url": "https://github.com/coze-dev/coze-loop",
+      "category": "china_big_tech",
+      "tier": "A",
+      "focus": "字节 Coze 体系的 Agent 观测、评测与调优平台"
+    },
+    {
+      "full_name": "Tencent/SelfEvolvingAgent",
+      "url": "https://github.com/Tencent/SelfEvolvingAgent",
+      "category": "china_big_tech",
+      "tier": "A",
+      "focus": "腾讯 AI Lab 自进化 Agent 研究仓"
+    },
+    {
+      "full_name": "tencent/weknora",
+      "url": "https://github.com/tencent/weknora",
+      "category": "china_big_tech",
+      "tier": "A",
+      "focus": "腾讯开源 LLM 知识库平台，观察文档解析与知识检索工程"
+    },
+    {
+      "full_name": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "category": "local_inference",
+      "tier": "S",
+      "focus": "本地/端侧推理第一风向标，通过 PR 速度判断新模型架构关注度"
+    }
+  ],
+  "seed_builders": [
+    {
+      "login": "karpathy",
+      "name": "Andrej Karpathy",
+      "url": "https://github.com/karpathy",
+      "tier": "S",
+      "manual_lock": true,
+      "weight_multiplier": 3.0,
+      "signal_note": "范式级风向标（如 llm-wiki.md 知识库模式），新开原型或 Gist 往往预示半年后的主流方向"
+    },
+    {
+      "login": "simonw",
+      "name": "Simon Willison",
+      "url": "https://github.com/simonw",
+      "tier": "S",
+      "manual_lock": true,
+      "weight_multiplier": 3.0,
+      "signal_note": "AI 工程与 CLI 工具链活体雷达（LLM / tools / coding agent），高频沉淀实战小工具"
+    },
+    {
+      "login": "steipete",
+      "name": "Peter Steinberger",
+      "url": "https://github.com/steipete",
+      "tier": "S",
+      "manual_lock": true,
+      "weight_multiplier": 3.0,
+      "signal_note": "OpenClaw 创始人，代表 Personal Agent 一线实战与 Skill 自动化前沿"
+    },
+    {
+      "login": "jlowin",
+      "name": "Jeremiah Lowin",
+      "url": "https://github.com/jlowin",
+      "tier": "S",
+      "manual_lock": true,
+      "weight_multiplier": 3.0,
+      "signal_note": "FastMCP 作者，观察 MCP 协议与 Agent 工作流编排演进"
+    },
+    {
+      "login": "ggerganov",
+      "name": "Georgi Gerganov",
+      "url": "https://github.com/ggerganov",
+      "tier": "S",
+      "manual_lock": true,
+      "weight_multiplier": 3.0,
+      "signal_note": "llama.cpp 创始人，端侧推理与新开源模型生态定调人"
+    }
+  ]
+}

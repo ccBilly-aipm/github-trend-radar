@@ -1,0 +1,81 @@
+{
+  "version": "1.0.0",
+  "updated_at": "2026-11-27",
+  "instruction": "执行模型为项目打标签时，必须优先从 canonical_tags 中选择 2~4 个标签；若出现近义词，按 aliases 归并，禁止随意造新词，以保证趋势簇聚合准确。",
+  "domains": {
+    "agent_architecture": {
+      "label": "Agent 架构与编排",
+      "canonical_tags": [
+        "personal-agent",
+        "coding-agent",
+        "multi-agent",
+        "long-horizon-agent",
+        "self-evolving-agent",
+        "agent-harness"
+      ]
+    },
+    "tooling_and_protocols": {
+      "label": "协议、Skill 与工具生态",
+      "canonical_tags": [
+        "agent-skills",
+        "mcp-server",
+        "mcp-gateway",
+        "tool-calling",
+        "cli-workflow"
+      ]
+    },
+    "execution_and_environment": {
+      "label": "执行环境、GUI 与沙箱",
+      "canonical_tags": [
+        "gui-agent",
+        "browser-automation",
+        "agent-sandbox",
+        "computer-use"
+      ]
+    },
+    "memory_and_knowledge": {
+      "label": "记忆、上下文与知识库",
+      "canonical_tags": [
+        "local-memory",
+        "context-compaction",
+        "llm-wiki",
+        "enterprise-rag",
+        "document-parsing"
+      ]
+    },
+    "evaluation_and_ops": {
+      "label": "评测、观测与治理",
+      "canonical_tags": [
+        "agent-eval",
+        "observability",
+        "prompt-optimization",
+        "security-guardrails"
+      ]
+    },
+    "local_and_multimodal": {
+      "label": "端侧推理与多模态",
+      "canonical_tags": [
+        "local-inference",
+        "quantization",
+        "multimodal-agent",
+        "voice-agent"
+      ]
+    }
+  },
+  "aliases": {
+    "long-term-memory": "local-memory",
+    "agent-memory": "local-memory",
+    "context-management": "context-compaction",
+    "skills": "agent-skills",
+    "mcp": "mcp-server",
+    "browser-agent": "browser-automation",
+    "web-agent": "browser-automation",
+    "desktop-agent": "gui-agent",
+    "sandbox": "agent-sandbox",
+    "rag": "enterprise-rag",
+    "evals": "agent-eval",
+    "benchmark": "agent-eval",
+    "terminal-agent": "coding-agent",
+    "autonomous-agent": "long-horizon-agent"
+  }
+}

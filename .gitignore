@@ -1,0 +1,24 @@
+# 私有与本地运行时文件（未来开源时永不提交）
+private/
+db/ideas/*
+!db/ideas/_template.md
+!db/ideas/_schema.json
+dashboard/private_data.js
+prompts/runtime/
+prompts/dev/
+memory/etag_cache.json
+memory/pending_tasks.json
+memory/discovered_candidates.json
+memory/idea_matches.json
+memory/worker_missions.json
+memory/research_frontier.json
+memory/lifecycle_report.json
+memory/run_log_rollup.json
+memory/.radar.lock
+memory/.trash/
+ops/launchd/*.local.plist
+ops/launchd/logs/
+.env
+.DS_Store
+__pycache__/
+*.pyc

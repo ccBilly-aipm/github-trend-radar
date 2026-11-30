@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>{{LABEL}}</string>
+
+  <key>WorkingDirectory</key>
+  <string>{{PROJECT_ROOT}}</string>
+
+  <!-- 默认安全模式：每日定时执行 0-Token 引擎巡检 + 缓存瘦身 + 编译最新固定路径动态提示词 -->
+  <!-- 可选 Worker 调度参数见 ops/launchd/README.md -->
+  <key>ProgramArguments</key>
+  <array>
+    <string>{{PYTHON_BIN}}</string>
+    <string>{{PROJECT_ROOT}}/scripts/cycle_orchestrator.py</string>
+    <string>--mode</string>
+    <string>daily-engine</string>
+{{EXTRA_ARGS}}
+  </array>
+
+  <!-- 每日定时巡检一次（可按需改为 StartInterval 3600*6 等） -->
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Hour</key>
+    <integer>{{HOUR}}</integer>
+    <key>Minute</key>
+    <integer>{{MINUTE}}</integer>
+  </dict>
+
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key>
+    <string>{{PATH_ENV}}</string>
+    <key>PYTHONIOENCODING</key>
+    <string>utf-8</string>
+  </dict>
+
+  <key>StandardOutPath</key>
+  <string>{{PROJECT_ROOT}}/ops/launchd/logs/daily_engine.out.log</string>
+  <key>StandardErrorPath</key>
+  <string>{{PROJECT_ROOT}}/ops/launchd/logs/daily_engine.err.log</string>
+</dict>
+</plist>

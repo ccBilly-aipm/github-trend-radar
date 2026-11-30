@@ -1,0 +1,1818 @@
+{
+  "_schema": {
+    "description": "核心人物权重库（Builder Graph），记录人物分数、分层及近30天动向",
+    "item_fields": {
+      "login": "github_login",
+      "name": "Display Name",
+      "url": "https://github.com/login",
+      "tier": "S | A | B",
+      "manual_lock": false,
+      "builder_weight": "0-100",
+      "weight_multiplier": "3.0 | 1.5 | 0.8",
+      "openrank_12m_avg": 0,
+      "core_repos": [
+        "owner/repo"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "owner/new-repo",
+          "event_type": "created | active_commit | starred",
+          "tags": [
+            "capability-tag"
+          ],
+          "observed_at": "YYYY-MM-DD"
+        }
+      ],
+      "last_checked_at": "YYYY-MM-DD"
+    }
+  },
+  "updated_at": "2026-11-30",
+  "items": {
+    "karpathy": {
+      "login": "karpathy",
+      "name": "Andrej Karpathy",
+      "url": "https://github.com/karpathy",
+      "tier": "S",
+      "manual_lock": true,
+      "builder_weight": 95,
+      "weight_multiplier": 3.0,
+      "openrank_12m_avg": 2.82,
+      "core_repos": [
+        "karpathy/llm-council"
+      ],
+      "recent_signals_30d": [],
+      "last_checked_at": "2026-11-30"
+    },
+    "simonw": {
+      "login": "simonw",
+      "name": "Simon Willison",
+      "url": "https://github.com/simonw",
+      "tier": "S",
+      "manual_lock": true,
+      "builder_weight": 92,
+      "weight_multiplier": 3.0,
+      "openrank_12m_avg": 9.63,
+      "core_repos": [
+        "simonw/LLM",
+        "simonw/tools"
+      ],
+      "recent_signals_30d": [],
+      "last_checked_at": "2026-11-30"
+    },
+    "steipete": {
+      "login": "steipete",
+      "name": "Peter Steinberger",
+      "url": "https://github.com/steipete",
+      "tier": "S",
+      "manual_lock": true,
+      "builder_weight": 90,
+      "weight_multiplier": 3.0,
+      "openrank_12m_avg": 218.73,
+      "core_repos": [
+        "openclaw/openclaw"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "openclaw/openclaw",
+          "event_type": "core_repo",
+          "tags": [
+            "personal-agent",
+            "agent-skills",
+            "agent-sandbox"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "jlowin": {
+      "login": "jlowin",
+      "name": "Jeremiah Lowin",
+      "url": "https://github.com/jlowin",
+      "tier": "S",
+      "manual_lock": true,
+      "builder_weight": 88,
+      "weight_multiplier": 3.0,
+      "openrank_12m_avg": 21.81,
+      "core_repos": [
+        "PrefectHQ/fastmcp"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "PrefectHQ/fastmcp",
+          "event_type": "core_repo",
+          "tags": [
+            "mcp-server",
+            "tool-calling",
+            "agent-skills"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "ggerganov": {
+      "login": "ggerganov",
+      "name": "Georgi Gerganov",
+      "url": "https://github.com/ggerganov",
+      "tier": "S",
+      "manual_lock": true,
+      "builder_weight": 95,
+      "weight_multiplier": 3.0,
+      "openrank_12m_avg": 20.29,
+      "core_repos": [
+        "ggml-org/llama.cpp"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "ggml-org/llama.cpp",
+          "event_type": "core_repo",
+          "tags": [
+            "local-inference",
+            "quantization"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "rlancemartin": {
+      "login": "rlancemartin",
+      "name": "rlancemartin",
+      "url": "https://github.com/rlancemartin",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 49.6,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 5.5,
+      "core_repos": [
+        "anthropics/skills"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "anthropics/skills",
+          "event_type": "core_repo",
+          "tags": [
+            "agent-skills",
+            "tool-calling",
+            "document-parsing"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "klazuka": {
+      "login": "klazuka",
+      "name": "klazuka",
+      "url": "https://github.com/klazuka",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 44.2,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 1.04,
+      "core_repos": [
+        "anthropics/skills"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "anthropics/skills",
+          "event_type": "core_repo",
+          "tags": [
+            "agent-skills",
+            "tool-calling",
+            "document-parsing"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "cj-ant": {
+      "login": "cj-ant",
+      "name": "cj-ant",
+      "url": "https://github.com/cj-ant",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 56.5,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": null,
+      "core_repos": [
+        "anthropics/skills"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "anthropics/skills",
+          "event_type": "core_repo",
+          "tags": [
+            "agent-skills",
+            "tool-calling",
+            "document-parsing"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "peterlai-ant": {
+      "login": "peterlai-ant",
+      "name": "peterlai-ant",
+      "url": "https://github.com/peterlai-ant",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 56.5,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": null,
+      "core_repos": [
+        "anthropics/skills"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "anthropics/skills",
+          "event_type": "core_repo",
+          "tags": [
+            "agent-skills",
+            "tool-calling",
+            "document-parsing"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "ericharmeling": {
+      "login": "ericharmeling",
+      "name": "ericharmeling",
+      "url": "https://github.com/ericharmeling",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 44.3,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 1.11,
+      "core_repos": [
+        "anthropics/skills"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "anthropics/skills",
+          "event_type": "core_repo",
+          "tags": [
+            "agent-skills",
+            "tool-calling",
+            "document-parsing"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "poteat": {
+      "login": "poteat",
+      "name": "poteat",
+      "url": "https://github.com/poteat",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 56.5,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": null,
+      "core_repos": [
+        "anthropics/claude-code"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "anthropics/claude-code",
+          "event_type": "core_repo",
+          "tags": [
+            "coding-agent",
+            "cli-workflow",
+            "agent-skills",
+            "mcp-server"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "bcherny": {
+      "login": "bcherny",
+      "name": "bcherny",
+      "url": "https://github.com/bcherny",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 48.1,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 4.24,
+      "core_repos": [
+        "anthropics/claude-code"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "anthropics/claude-code",
+          "event_type": "core_repo",
+          "tags": [
+            "coding-agent",
+            "cli-workflow",
+            "agent-skills",
+            "mcp-server"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "ant-kurt": {
+      "login": "ant-kurt",
+      "name": "ant-kurt",
+      "url": "https://github.com/ant-kurt",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 48.1,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 4.29,
+      "core_repos": [
+        "anthropics/claude-code"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "anthropics/claude-code",
+          "event_type": "core_repo",
+          "tags": [
+            "coding-agent",
+            "cli-workflow",
+            "agent-skills",
+            "mcp-server"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "ashwin-ant": {
+      "login": "ashwin-ant",
+      "name": "ashwin-ant",
+      "url": "https://github.com/ashwin-ant",
+      "tier": "A",
+      "manual_lock": false,
+      "builder_weight": 60.9,
+      "weight_multiplier": 1.5,
+      "openrank_12m_avg": 14.91,
+      "core_repos": [
+        "anthropics/claude-code"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "anthropics/claude-code",
+          "event_type": "core_repo",
+          "tags": [
+            "coding-agent",
+            "cli-workflow",
+            "agent-skills",
+            "mcp-server"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "bogini": {
+      "login": "bogini",
+      "name": "bogini",
+      "url": "https://github.com/bogini",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 46.0,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 2.51,
+      "core_repos": [
+        "anthropics/claude-code"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "anthropics/claude-code",
+          "event_type": "core_repo",
+          "tags": [
+            "coding-agent",
+            "cli-workflow",
+            "agent-skills",
+            "mcp-server"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "jif-oai": {
+      "login": "jif-oai",
+      "name": "jif-oai",
+      "url": "https://github.com/jif-oai",
+      "tier": "A",
+      "manual_lock": false,
+      "builder_weight": 61.7,
+      "weight_multiplier": 1.5,
+      "openrank_12m_avg": 15.6,
+      "core_repos": [
+        "openai/codex"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "openai/codex",
+          "event_type": "core_repo",
+          "tags": [
+            "coding-agent",
+            "cli-workflow",
+            "agent-sandbox"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "etraut-openai": {
+      "login": "etraut-openai",
+      "name": "etraut-openai",
+      "url": "https://github.com/etraut-openai",
+      "tier": "A",
+      "manual_lock": false,
+      "builder_weight": 69.6,
+      "weight_multiplier": 1.5,
+      "openrank_12m_avg": 22.19,
+      "core_repos": [
+        "openai/codex"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "openai/codex",
+          "event_type": "core_repo",
+          "tags": [
+            "coding-agent",
+            "cli-workflow",
+            "agent-sandbox"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "bolinfest": {
+      "login": "bolinfest",
+      "name": "bolinfest",
+      "url": "https://github.com/bolinfest",
+      "tier": "A",
+      "manual_lock": false,
+      "builder_weight": 73.0,
+      "weight_multiplier": 1.5,
+      "openrank_12m_avg": 29.78,
+      "core_repos": [
+        "openai/codex"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "openai/codex",
+          "event_type": "core_repo",
+          "tags": [
+            "coding-agent",
+            "cli-workflow",
+            "agent-sandbox"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "pakrym-oai": {
+      "login": "pakrym-oai",
+      "name": "pakrym-oai",
+      "url": "https://github.com/pakrym-oai",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 58.9,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 13.22,
+      "core_repos": [
+        "openai/codex"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "openai/codex",
+          "event_type": "core_repo",
+          "tags": [
+            "coding-agent",
+            "cli-workflow",
+            "agent-sandbox"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "aibrahim-oai": {
+      "login": "aibrahim-oai",
+      "name": "aibrahim-oai",
+      "url": "https://github.com/aibrahim-oai",
+      "tier": "A",
+      "manual_lock": false,
+      "builder_weight": 72.5,
+      "weight_multiplier": 1.5,
+      "openrank_12m_avg": 24.6,
+      "core_repos": [
+        "openai/codex"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "openai/codex",
+          "event_type": "core_repo",
+          "tags": [
+            "coding-agent",
+            "cli-workflow",
+            "agent-sandbox"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "scidomino": {
+      "login": "scidomino",
+      "name": "scidomino",
+      "url": "https://github.com/scidomino",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 56.7,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 11.43,
+      "core_repos": [
+        "google-gemini/gemini-cli"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "google-gemini/gemini-cli",
+          "event_type": "core_repo",
+          "tags": [
+            "coding-agent",
+            "cli-workflow",
+            "agent-harness",
+            "agent-skills"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "NTaylorMullen": {
+      "login": "NTaylorMullen",
+      "name": "NTaylorMullen",
+      "url": "https://github.com/NTaylorMullen",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 51.8,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 7.33,
+      "core_repos": [
+        "google-gemini/gemini-cli"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "google-gemini/gemini-cli",
+          "event_type": "core_repo",
+          "tags": [
+            "coding-agent",
+            "cli-workflow",
+            "agent-harness",
+            "agent-skills"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "abhipatel12": {
+      "login": "abhipatel12",
+      "name": "abhipatel12",
+      "url": "https://github.com/abhipatel12",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 52.4,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 7.85,
+      "core_repos": [
+        "google-gemini/gemini-cli"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "google-gemini/gemini-cli",
+          "event_type": "core_repo",
+          "tags": [
+            "coding-agent",
+            "cli-workflow",
+            "agent-harness",
+            "agent-skills"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "jacob314": {
+      "login": "jacob314",
+      "name": "jacob314",
+      "url": "https://github.com/jacob314",
+      "tier": "A",
+      "manual_lock": false,
+      "builder_weight": 60.9,
+      "weight_multiplier": 1.5,
+      "openrank_12m_avg": 14.91,
+      "core_repos": [
+        "google-gemini/gemini-cli"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "google-gemini/gemini-cli",
+          "event_type": "core_repo",
+          "tags": [
+            "coding-agent",
+            "cli-workflow",
+            "agent-harness",
+            "agent-skills"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "SandyTao520": {
+      "login": "SandyTao520",
+      "name": "SandyTao520",
+      "url": "https://github.com/SandyTao520",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 53.0,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 8.32,
+      "core_repos": [
+        "google-gemini/gemini-cli"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "google-gemini/gemini-cli",
+          "event_type": "core_repo",
+          "tags": [
+            "coding-agent",
+            "cli-workflow",
+            "agent-harness",
+            "agent-skills"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "tianyicui": {
+      "login": "tianyicui",
+      "name": "tianyicui",
+      "url": "https://github.com/tianyicui",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 56.5,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": null,
+      "core_repos": [
+        "deepseek-ai/deepseek-harness"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "deepseek-ai/deepseek-harness",
+          "event_type": "core_repo",
+          "tags": [
+            "agent-harness",
+            "tool-calling",
+            "agent-sandbox"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "LegGasai": {
+      "login": "LegGasai",
+      "name": "LegGasai",
+      "url": "https://github.com/LegGasai",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 56.5,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": null,
+      "core_repos": [
+        "deepseek-ai/deepseek-harness"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "deepseek-ai/deepseek-harness",
+          "event_type": "core_repo",
+          "tags": [
+            "agent-harness",
+            "tool-calling",
+            "agent-sandbox"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "imccyu": {
+      "login": "imccyu",
+      "name": "imccyu",
+      "url": "https://github.com/imccyu",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 56.5,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": null,
+      "core_repos": [
+        "deepseek-ai/deepseek-harness"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "deepseek-ai/deepseek-harness",
+          "event_type": "core_repo",
+          "tags": [
+            "agent-harness",
+            "tool-calling",
+            "agent-sandbox"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "CreatixChu": {
+      "login": "CreatixChu",
+      "name": "CreatixChu",
+      "url": "https://github.com/CreatixChu",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 56.5,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": null,
+      "core_repos": [
+        "deepseek-ai/deepseek-harness"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "deepseek-ai/deepseek-harness",
+          "event_type": "core_repo",
+          "tags": [
+            "agent-harness",
+            "tool-calling",
+            "agent-sandbox"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "turtle1999": {
+      "login": "turtle1999",
+      "name": "turtle1999",
+      "url": "https://github.com/turtle1999",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 56.5,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": null,
+      "core_repos": [
+        "deepseek-ai/deepseek-harness"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "deepseek-ai/deepseek-harness",
+          "event_type": "core_repo",
+          "tags": [
+            "agent-harness",
+            "tool-calling",
+            "agent-sandbox"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "cliffhall": {
+      "login": "cliffhall",
+      "name": "cliffhall",
+      "url": "https://github.com/cliffhall",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 52.8,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 8.13,
+      "core_repos": [
+        "modelcontextprotocol/servers"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "modelcontextprotocol/servers",
+          "event_type": "core_repo",
+          "tags": [
+            "mcp-server",
+            "tool-calling",
+            "local-memory"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "olaservo": {
+      "login": "olaservo",
+      "name": "olaservo",
+      "url": "https://github.com/olaservo",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 55.0,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 9.98,
+      "core_repos": [
+        "modelcontextprotocol/servers"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "modelcontextprotocol/servers",
+          "event_type": "core_repo",
+          "tags": [
+            "mcp-server",
+            "tool-calling",
+            "local-memory"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "tadasant": {
+      "login": "tadasant",
+      "name": "tadasant",
+      "url": "https://github.com/tadasant",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 49.1,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 5.08,
+      "core_repos": [
+        "modelcontextprotocol/servers"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "modelcontextprotocol/servers",
+          "event_type": "core_repo",
+          "tags": [
+            "mcp-server",
+            "tool-calling",
+            "local-memory"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "jspahrsummers": {
+      "login": "jspahrsummers",
+      "name": "jspahrsummers",
+      "url": "https://github.com/jspahrsummers",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 48.6,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 4.69,
+      "core_repos": [
+        "modelcontextprotocol/servers"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "modelcontextprotocol/servers",
+          "event_type": "core_repo",
+          "tags": [
+            "mcp-server",
+            "tool-calling",
+            "local-memory"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "dsp-ant": {
+      "login": "dsp-ant",
+      "name": "dsp-ant",
+      "url": "https://github.com/dsp-ant",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 49.2,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 5.13,
+      "core_repos": [
+        "modelcontextprotocol/servers"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "modelcontextprotocol/servers",
+          "event_type": "core_repo",
+          "tags": [
+            "mcp-server",
+            "tool-calling",
+            "local-memory"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "zzstoatzz": {
+      "login": "zzstoatzz",
+      "name": "zzstoatzz",
+      "url": "https://github.com/zzstoatzz",
+      "tier": "A",
+      "manual_lock": false,
+      "builder_weight": 71.6,
+      "weight_multiplier": 1.5,
+      "openrank_12m_avg": 23.85,
+      "core_repos": [
+        "PrefectHQ/fastmcp"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "PrefectHQ/fastmcp",
+          "event_type": "core_repo",
+          "tags": [
+            "mcp-server",
+            "tool-calling",
+            "agent-skills"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "strawgate": {
+      "login": "strawgate",
+      "name": "strawgate",
+      "url": "https://github.com/strawgate",
+      "tier": "A",
+      "manual_lock": false,
+      "builder_weight": 72.1,
+      "weight_multiplier": 1.5,
+      "openrank_12m_avg": 24.21,
+      "core_repos": [
+        "PrefectHQ/fastmcp"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "PrefectHQ/fastmcp",
+          "event_type": "core_repo",
+          "tags": [
+            "mcp-server",
+            "tool-calling",
+            "agent-skills"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "asasemahmed": {
+      "login": "asasemahmed",
+      "name": "asasemahmed",
+      "url": "https://github.com/asasemahmed",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 56.5,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": null,
+      "core_repos": [
+        "PrefectHQ/fastmcp"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "PrefectHQ/fastmcp",
+          "event_type": "core_repo",
+          "tags": [
+            "mcp-server",
+            "tool-calling",
+            "agent-skills"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "chrisguidry": {
+      "login": "chrisguidry",
+      "name": "chrisguidry",
+      "url": "https://github.com/chrisguidry",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 50.1,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 5.93,
+      "core_repos": [
+        "PrefectHQ/fastmcp"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "PrefectHQ/fastmcp",
+          "event_type": "core_repo",
+          "tags": [
+            "mcp-server",
+            "tool-calling",
+            "agent-skills"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "vincentkoc": {
+      "login": "vincentkoc",
+      "name": "vincentkoc",
+      "url": "https://github.com/vincentkoc",
+      "tier": "A",
+      "manual_lock": false,
+      "builder_weight": 73.0,
+      "weight_multiplier": 1.5,
+      "openrank_12m_avg": 61.3,
+      "core_repos": [
+        "openclaw/openclaw"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "openclaw/openclaw",
+          "event_type": "core_repo",
+          "tags": [
+            "personal-agent",
+            "agent-skills",
+            "agent-sandbox"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "shakkernerd": {
+      "login": "shakkernerd",
+      "name": "shakkernerd",
+      "url": "https://github.com/shakkernerd",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 52.5,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 7.94,
+      "core_repos": [
+        "openclaw/openclaw"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "openclaw/openclaw",
+          "event_type": "core_repo",
+          "tags": [
+            "personal-agent",
+            "agent-skills",
+            "agent-sandbox"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "obviyus": {
+      "login": "obviyus",
+      "name": "obviyus",
+      "url": "https://github.com/obviyus",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 53.4,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 8.69,
+      "core_repos": [
+        "openclaw/openclaw"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "openclaw/openclaw",
+          "event_type": "core_repo",
+          "tags": [
+            "personal-agent",
+            "agent-skills",
+            "agent-sandbox"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "RomneyDa": {
+      "login": "RomneyDa",
+      "name": "RomneyDa",
+      "url": "https://github.com/RomneyDa",
+      "tier": "A",
+      "manual_lock": false,
+      "builder_weight": 63.8,
+      "weight_multiplier": 1.5,
+      "openrank_12m_avg": 17.36,
+      "core_repos": [
+        "openclaw/openclaw"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "openclaw/openclaw",
+          "event_type": "core_repo",
+          "tags": [
+            "personal-agent",
+            "agent-skills",
+            "agent-sandbox"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "MagMueller": {
+      "login": "MagMueller",
+      "name": "MagMueller",
+      "url": "https://github.com/MagMueller",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 57.6,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 12.17,
+      "core_repos": [
+        "browser-use/browser-use"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "browser-use/browser-use",
+          "event_type": "core_repo",
+          "tags": [
+            "browser-automation",
+            "computer-use",
+            "mcp-server"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "pirate": {
+      "login": "pirate",
+      "name": "pirate",
+      "url": "https://github.com/pirate",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 51.6,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 7.18,
+      "core_repos": [
+        "browser-use/browser-use"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "browser-use/browser-use",
+          "event_type": "core_repo",
+          "tags": [
+            "browser-automation",
+            "computer-use",
+            "mcp-server"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "gregpr07": {
+      "login": "gregpr07",
+      "name": "gregpr07",
+      "url": "https://github.com/gregpr07",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 46.0,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 2.46,
+      "core_repos": [
+        "browser-use/browser-use"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "browser-use/browser-use",
+          "event_type": "core_repo",
+          "tags": [
+            "browser-automation",
+            "computer-use",
+            "mcp-server"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "mertunsall": {
+      "login": "mertunsall",
+      "name": "mertunsall",
+      "url": "https://github.com/mertunsall",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 53.0,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 8.32,
+      "core_repos": [
+        "browser-use/browser-use"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "browser-use/browser-use",
+          "event_type": "core_repo",
+          "tags": [
+            "browser-automation",
+            "computer-use",
+            "mcp-server"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "sauravpanda": {
+      "login": "sauravpanda",
+      "name": "sauravpanda",
+      "url": "https://github.com/sauravpanda",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 52.8,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 8.14,
+      "core_repos": [
+        "browser-use/browser-use"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "browser-use/browser-use",
+          "event_type": "core_repo",
+          "tags": [
+            "browser-automation",
+            "computer-use",
+            "mcp-server"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "MagicCube": {
+      "login": "MagicCube",
+      "name": "MagicCube",
+      "url": "https://github.com/MagicCube",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 56.5,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": null,
+      "core_repos": [
+        "bytedance/deer-flow"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "bytedance/deer-flow",
+          "event_type": "core_repo",
+          "tags": [
+            "long-horizon-agent",
+            "multi-agent",
+            "agent-skills",
+            "agent-sandbox"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "WillemJiang": {
+      "login": "WillemJiang",
+      "name": "WillemJiang",
+      "url": "https://github.com/WillemJiang",
+      "tier": "A",
+      "manual_lock": false,
+      "builder_weight": 62.4,
+      "weight_multiplier": 1.5,
+      "openrank_12m_avg": 16.15,
+      "core_repos": [
+        "bytedance/deer-flow"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "bytedance/deer-flow",
+          "event_type": "core_repo",
+          "tags": [
+            "long-horizon-agent",
+            "multi-agent",
+            "agent-skills",
+            "agent-sandbox"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "hetaoBackend": {
+      "login": "hetaoBackend",
+      "name": "hetaoBackend",
+      "url": "https://github.com/hetaoBackend",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 49.4,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 5.34,
+      "core_repos": [
+        "bytedance/deer-flow"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "bytedance/deer-flow",
+          "event_type": "core_repo",
+          "tags": [
+            "long-horizon-agent",
+            "multi-agent",
+            "agent-skills",
+            "agent-sandbox"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "henry-byted": {
+      "login": "henry-byted",
+      "name": "henry-byted",
+      "url": "https://github.com/henry-byted",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 56.5,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": null,
+      "core_repos": [
+        "bytedance/deer-flow"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "bytedance/deer-flow",
+          "event_type": "core_repo",
+          "tags": [
+            "long-horizon-agent",
+            "multi-agent",
+            "agent-skills",
+            "agent-sandbox"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "hyeonsang010716": {
+      "login": "hyeonsang010716",
+      "name": "hyeonsang010716",
+      "url": "https://github.com/hyeonsang010716",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 46.5,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 2.9,
+      "core_repos": [
+        "bytedance/deer-flow"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "bytedance/deer-flow",
+          "event_type": "core_repo",
+          "tags": [
+            "long-horizon-agent",
+            "multi-agent",
+            "agent-skills",
+            "agent-sandbox"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "ulivz": {
+      "login": "ulivz",
+      "name": "ulivz",
+      "url": "https://github.com/ulivz",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 56.9,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 11.58,
+      "core_repos": [
+        "bytedance/ui-tars-desktop"
+      ],
+      "recent_signals_30d": [],
+      "last_checked_at": "2026-11-30"
+    },
+    "ycjcl868": {
+      "login": "ycjcl868",
+      "name": "ycjcl868",
+      "url": "https://github.com/ycjcl868",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 45.6,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 2.2,
+      "core_repos": [
+        "bytedance/ui-tars-desktop"
+      ],
+      "recent_signals_30d": [],
+      "last_checked_at": "2026-11-30"
+    },
+    "ZhaoHeh": {
+      "login": "ZhaoHeh",
+      "name": "ZhaoHeh",
+      "url": "https://github.com/ZhaoHeh",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 56.5,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": null,
+      "core_repos": [
+        "bytedance/ui-tars-desktop"
+      ],
+      "recent_signals_30d": [],
+      "last_checked_at": "2026-11-30"
+    },
+    "cjraft": {
+      "login": "cjraft",
+      "name": "cjraft",
+      "url": "https://github.com/cjraft",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 56.5,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": null,
+      "core_repos": [
+        "bytedance/ui-tars-desktop"
+      ],
+      "recent_signals_30d": [],
+      "last_checked_at": "2026-11-30"
+    },
+    "skychx": {
+      "login": "skychx",
+      "name": "skychx",
+      "url": "https://github.com/skychx",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 46.2,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 2.65,
+      "core_repos": [
+        "bytedance/ui-tars-desktop"
+      ],
+      "recent_signals_30d": [],
+      "last_checked_at": "2026-11-30"
+    },
+    "lsy357": {
+      "login": "lsy357",
+      "name": "lsy357",
+      "url": "https://github.com/lsy357",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 48.1,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 4.29,
+      "core_repos": [
+        "coze-dev/coze-loop"
+      ],
+      "recent_signals_30d": [],
+      "last_checked_at": "2026-11-30"
+    },
+    "tpfz": {
+      "login": "tpfz",
+      "name": "tpfz",
+      "url": "https://github.com/tpfz",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 48.6,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 4.65,
+      "core_repos": [
+        "coze-dev/coze-loop"
+      ],
+      "recent_signals_30d": [],
+      "last_checked_at": "2026-11-30"
+    },
+    "kidkidkid": {
+      "login": "kidkidkid",
+      "name": "kidkidkid",
+      "url": "https://github.com/kidkidkid",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 56.5,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": null,
+      "core_repos": [
+        "coze-dev/coze-loop"
+      ],
+      "recent_signals_30d": [],
+      "last_checked_at": "2026-11-30"
+    },
+    "mocayo": {
+      "login": "mocayo",
+      "name": "mocayo",
+      "url": "https://github.com/mocayo",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 56.5,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": null,
+      "core_repos": [
+        "coze-dev/coze-loop"
+      ],
+      "recent_signals_30d": [],
+      "last_checked_at": "2026-11-30"
+    },
+    "cuichen01": {
+      "login": "cuichen01",
+      "name": "cuichen01",
+      "url": "https://github.com/cuichen01",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 46.0,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 2.52,
+      "core_repos": [
+        "coze-dev/coze-loop"
+      ],
+      "recent_signals_30d": [],
+      "last_checked_at": "2026-11-30"
+    },
+    "tqfang": {
+      "login": "tqfang",
+      "name": "tqfang",
+      "url": "https://github.com/tqfang",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 56.5,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": null,
+      "core_repos": [
+        "Tencent/SelfEvolvingAgent"
+      ],
+      "recent_signals_30d": [],
+      "last_checked_at": "2026-11-30"
+    },
+    "zhangce01": {
+      "login": "zhangce01",
+      "name": "zhangce01",
+      "url": "https://github.com/zhangce01",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 56.5,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": null,
+      "core_repos": [
+        "Tencent/SelfEvolvingAgent"
+      ],
+      "recent_signals_30d": [],
+      "last_checked_at": "2026-11-30"
+    },
+    "lyingbug": {
+      "login": "lyingbug",
+      "name": "lyingbug",
+      "url": "https://github.com/lyingbug",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 52.0,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 7.49,
+      "core_repos": [
+        "tencent/weknora"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "tencent/weknora",
+          "event_type": "core_repo",
+          "tags": [
+            "enterprise-rag",
+            "document-parsing",
+            "llm-wiki",
+            "agent-sandbox"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "voidkey": {
+      "login": "voidkey",
+      "name": "voidkey",
+      "url": "https://github.com/voidkey",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 56.5,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": null,
+      "core_repos": [
+        "tencent/weknora"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "tencent/weknora",
+          "event_type": "core_repo",
+          "tags": [
+            "enterprise-rag",
+            "document-parsing",
+            "llm-wiki",
+            "agent-sandbox"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "begoniezhao": {
+      "login": "begoniezhao",
+      "name": "begoniezhao",
+      "url": "https://github.com/begoniezhao",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 46.6,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 3.02,
+      "core_repos": [
+        "tencent/weknora"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "tencent/weknora",
+          "event_type": "core_repo",
+          "tags": [
+            "enterprise-rag",
+            "document-parsing",
+            "llm-wiki",
+            "agent-sandbox"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "Winoren": {
+      "login": "Winoren",
+      "name": "Winoren",
+      "url": "https://github.com/Winoren",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 56.5,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": null,
+      "core_repos": [
+        "tencent/weknora"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "tencent/weknora",
+          "event_type": "core_repo",
+          "tags": [
+            "enterprise-rag",
+            "document-parsing",
+            "llm-wiki",
+            "agent-sandbox"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "Yzzz88": {
+      "login": "Yzzz88",
+      "name": "Yzzz88",
+      "url": "https://github.com/Yzzz88",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 56.5,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": null,
+      "core_repos": [
+        "tencent/weknora"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "tencent/weknora",
+          "event_type": "core_repo",
+          "tags": [
+            "enterprise-rag",
+            "document-parsing",
+            "llm-wiki",
+            "agent-sandbox"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "ngxson": {
+      "login": "ngxson",
+      "name": "ngxson",
+      "url": "https://github.com/ngxson",
+      "tier": "A",
+      "manual_lock": false,
+      "builder_weight": 62.5,
+      "weight_multiplier": 1.5,
+      "openrank_12m_avg": 16.26,
+      "core_repos": [
+        "ggml-org/llama.cpp"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "ggml-org/llama.cpp",
+          "event_type": "core_repo",
+          "tags": [
+            "local-inference",
+            "quantization"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "JohannesGaessler": {
+      "login": "JohannesGaessler",
+      "name": "JohannesGaessler",
+      "url": "https://github.com/JohannesGaessler",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 51.2,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 6.87,
+      "core_repos": [
+        "ggml-org/llama.cpp"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "ggml-org/llama.cpp",
+          "event_type": "core_repo",
+          "tags": [
+            "local-inference",
+            "quantization"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "CISC": {
+      "login": "CISC",
+      "name": "CISC",
+      "url": "https://github.com/CISC",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 57.5,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 12.06,
+      "core_repos": [
+        "ggml-org/llama.cpp"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "ggml-org/llama.cpp",
+          "event_type": "core_repo",
+          "tags": [
+            "local-inference",
+            "quantization"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    },
+    "slaren": {
+      "login": "slaren",
+      "name": "slaren",
+      "url": "https://github.com/slaren",
+      "tier": "B",
+      "manual_lock": false,
+      "builder_weight": 55.6,
+      "weight_multiplier": 0.8,
+      "openrank_12m_avg": 10.53,
+      "core_repos": [
+        "ggml-org/llama.cpp"
+      ],
+      "recent_signals_30d": [
+        {
+          "repo": "ggml-org/llama.cpp",
+          "event_type": "core_repo",
+          "tags": [
+            "local-inference",
+            "quantization"
+          ],
+          "observed_at": "2026-11-28"
+        }
+      ],
+      "last_checked_at": "2026-11-30"
+    }
+  }
+}
