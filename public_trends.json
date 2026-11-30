@@ -258,7 +258,7 @@
         "agent-sandbox"
       ],
       "one_liner": "OpenAI 开源本地 Coding Agent（Rust 核心 + CLI/IDE/桌面），以沙箱、审批与多端协同把代码代理落到真实工程。",
-      "stars": 136880,
+      "stars": 136882,
       "last_tag": "rust-v0.172.0",
       "last_read_at": "2026-11-28"
     },
@@ -281,7 +281,7 @@
         "agent-sandbox"
       ],
       "one_liner": "跑在自己设备上的个人助理网关：Gateway + 20 多个聊天渠道 + 设备节点，把 Personal Agent 变成常驻本地基础设施。",
-      "stars": 395462,
+      "stars": 395464,
       "last_tag": "v2026.11.10",
       "last_read_at": "2026-11-28"
     },
@@ -327,7 +327,7 @@
         "quantization"
       ],
       "one_liner": "C/C++ LLM 推理引擎与 GGUF 生态核心：多后端、量化前沿、每日构建，本地/端侧推理事实标准。",
-      "stars": 136735,
+      "stars": 136740,
       "last_tag": "v1.1.0",
       "last_read_at": "2026-11-28"
     },
@@ -374,7 +374,7 @@
         "agent-sandbox"
       ],
       "one_liner": "DeepSeek 的『一切皆插件』Agent Harness：用 Cordis 插件树与可回滚副作用，让模型、工具、会话与 Agent Loop 全部可替换。",
-      "stars": 289168,
+      "stars": 289173,
       "last_tag": "dsh-v0.2.3-alpha.2",
       "last_read_at": "2026-11-28"
     },
@@ -421,7 +421,7 @@
         "agent-skills"
       ],
       "one_liner": "Python 版 MCP 框架：内置 OAuth、schema 校验、订阅、后台任务与 Skills 代理，把 MCP 从 demo 推到生产应用层。",
-      "stars": 28816,
+      "stars": 28817,
       "last_tag": "v4.2.6",
       "last_read_at": "2026-11-28"
     },
@@ -445,7 +445,7 @@
         "agent-skills"
       ],
       "one_liner": "Google 的终端 Coding Agent：TypeScript monorepo + MCP/Extensions/hooks/skills，面向 Gemini Code Assist 企业版做可治理的本地编码工作流。",
-      "stars": 109423,
+      "stars": 109426,
       "last_tag": "v0.71.1",
       "last_read_at": "2026-11-28"
     },
@@ -468,7 +468,7 @@
         "document-parsing"
       ],
       "one_liner": "Anthropic 官方 Agent Skills 规范与示例库：用 SKILL.md + scripts/references 把可复用工作流封装成按需加载的技能包。",
-      "stars": 202649,
+      "stars": 202656,
       "last_tag": "",
       "last_read_at": "2026-11-28"
     },
@@ -491,7 +491,7 @@
         "local-memory"
       ],
       "one_liner": "MCP 官方参考 Server 集合：7 个活跃示范 server + 每周安全修复，是协议契约与工具参数安全的事实基准。",
-      "stars": 92373,
+      "stars": 92375,
       "last_tag": "v2.6.0",
       "last_read_at": "2026-11-28"
     },
@@ -514,7 +514,7 @@
         "mcp-server"
       ],
       "one_liner": "浏览器 Agent 的库+CLI+云三件套：用 bu-4.0 与 stealth 云浏览器把无 API 网站的执行闭环产品化。",
-      "stars": 122400,
+      "stars": 122401,
       "last_tag": "1.0.9",
       "last_read_at": "2026-11-28"
     },

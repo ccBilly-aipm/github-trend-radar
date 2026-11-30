@@ -1,5 +1,5 @@
 window.RADAR_DATA = {
-  "generated_at": "2026-11-30 15:44 UTC",
+  "generated_at": "2026-11-30 16:02 UTC",
   "seeds": {
     "version": "1.0.0",
     "updated_at": "2026-11-27",
@@ -231,7 +231,7 @@ window.RADAR_DATA = {
         "one_liner": "Anthropic 官方 Agent Skills 规范与示例库：用 SKILL.md + scripts/references 把可复用工作流封装成按需加载的技能包。",
         "card_path": "db/repos/anthropics__skills.md",
         "snapshot": {
-          "stars": 202649,
+          "stars": 202656,
           "last_tag": "",
           "last_sha": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
           "last_tree_hash": "ab70eace09fa",
@@ -311,7 +311,7 @@ window.RADAR_DATA = {
         "one_liner": "OpenAI 开源本地 Coding Agent（Rust 核心 + CLI/IDE/桌面），以沙箱、审批与多端协同把代码代理落到真实工程。",
         "card_path": "db/repos/openai__codex.md",
         "snapshot": {
-          "stars": 136880,
+          "stars": 136882,
           "last_tag": "rust-v0.172.0",
           "last_sha": "8cae463a69aced7705440acaaa9c9cba2d36e056",
           "last_tree_hash": "98df6e9869d6",
@@ -352,7 +352,7 @@ window.RADAR_DATA = {
         "one_liner": "DeepSeek 的『一切皆插件』Agent Harness：用 Cordis 插件树与可回滚副作用，让模型、工具、会话与 Agent Loop 全部可替换。",
         "card_path": "db/repos/deepseek-ai__deepseek-harness.md",
         "snapshot": {
-          "stars": 289168,
+          "stars": 289173,
           "last_tag": "dsh-v0.2.3-alpha.2",
           "last_sha": "4b399c39a6d1479cd84ca591b4d7c88e24d38a96",
           "last_tree_hash": "16b826b1e4f7",
@@ -392,7 +392,7 @@ window.RADAR_DATA = {
         "one_liner": "跑在自己设备上的个人助理网关：Gateway + 20 多个聊天渠道 + 设备节点，把 Personal Agent 变成常驻本地基础设施。",
         "card_path": "db/repos/openclaw__openclaw.md",
         "snapshot": {
-          "stars": 395462,
+          "stars": 395464,
           "last_tag": "v2026.11.10",
           "last_sha": "f75bd912f3fd947a9ded4176fd19238e97a06529",
           "last_tree_hash": "cdc648ca359b",
@@ -431,7 +431,7 @@ window.RADAR_DATA = {
         "one_liner": "Google 的终端 Coding Agent：TypeScript monorepo + MCP/Extensions/hooks/skills，面向 Gemini Code Assist 企业版做可治理的本地编码工作流。",
         "card_path": "db/repos/google-gemini__gemini-cli.md",
         "snapshot": {
-          "stars": 109423,
+          "stars": 109426,
           "last_tag": "v0.71.1",
           "last_sha": "60f8082b14ffa7f10b608270232f3f57b5abbec8",
           "last_tree_hash": "74e6f9be1143",
@@ -469,7 +469,7 @@ window.RADAR_DATA = {
         "one_liner": "MCP 官方参考 Server 集合：7 个活跃示范 server + 每周安全修复，是协议契约与工具参数安全的事实基准。",
         "card_path": "db/repos/modelcontextprotocol__servers.md",
         "snapshot": {
-          "stars": 92373,
+          "stars": 92375,
           "last_tag": "v2.6.0",
           "last_sha": "b502fd9fc711de7285977396db3b8a732d1c9f64",
           "last_tree_hash": "f52410a2cb3c",
@@ -507,7 +507,7 @@ window.RADAR_DATA = {
         "one_liner": "Python 版 MCP 框架：内置 OAuth、schema 校验、订阅、后台任务与 Skills 代理，把 MCP 从 demo 推到生产应用层。",
         "card_path": "db/repos/PrefectHQ__fastmcp.md",
         "snapshot": {
-          "stars": 28816,
+          "stars": 28817,
           "last_tag": "v4.2.6",
           "last_sha": "a337640e424b98cb452ed58f5af408c3cdb4bbed",
           "last_tree_hash": "df34d2beb694",
@@ -545,7 +545,7 @@ window.RADAR_DATA = {
         "one_liner": "浏览器 Agent 的库+CLI+云三件套：用 bu-4.0 与 stealth 云浏览器把无 API 网站的执行闭环产品化。",
         "card_path": "db/repos/browser-use__browser-use.md",
         "snapshot": {
-          "stars": 122400,
+          "stars": 122401,
           "last_tag": "1.0.9",
           "last_sha": "456ff150afb8fd09fc32db1a0d4d64bd85c505cd",
           "last_tree_hash": "d0f3c606be58",
@@ -698,7 +698,7 @@ window.RADAR_DATA = {
         "one_liner": "C/C++ LLM 推理引擎与 GGUF 生态核心：多后端、量化前沿、每日构建，本地/端侧推理事实标准。",
         "card_path": "db/repos/ggml-org__llama.cpp.md",
         "snapshot": {
-          "stars": 136735,
+          "stars": 136740,
           "last_tag": "v1.1.0",
           "last_sha": "8e23278c7c36f4429fb237467d50e2935a91e655",
           "last_tree_hash": "f6d3002c8965",
@@ -1440,7 +1440,7 @@ window.RADAR_DATA = {
         "manual_lock": false,
         "builder_weight": 48.1,
         "weight_multiplier": 0.8,
-        "openrank_12m_avg": 4.29,
+        "openrank_12m_avg": 4.28,
         "core_repos": [
           "anthropics/claude-code"
         ],
@@ -2654,7 +2654,7 @@ window.RADAR_DATA = {
         "manual_lock": false,
         "builder_weight": 46.0,
         "weight_multiplier": 0.8,
-        "openrank_12m_avg": 2.52,
+        "openrank_12m_avg": 2.53,
         "core_repos": [
           "coze-dev/coze-loop"
         ],
@@ -3374,6 +3374,16 @@ window.RADAR_DATA = {
     }
   ],
   "run_logs": [
+    {
+      "timestamp": "2026-11-30T15:44:19.783385+00:00",
+      "run_id": "daily-engine-20261130-154419",
+      "mode": "daily_engine",
+      "strict_validation": "passed",
+      "patrol_status": "ok",
+      "repos_checked": 0,
+      "repos_deep_read": 0,
+      "summary": "daily-engine 完成：严格门禁通过，巡检 ok，生命周期扫描/提示词/看板已按最终状态刷新（dashboard_rc=0）。"
+    },
     {
       "run_id": "brain-mvp-20261130",
       "timestamp": "2026-11-30T14:08:48.680129+00:00",

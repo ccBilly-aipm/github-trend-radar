@@ -328,7 +328,7 @@
       "manual_lock": false,
       "builder_weight": 48.1,
       "weight_multiplier": 0.8,
-      "openrank_12m_avg": 4.29,
+      "openrank_12m_avg": 4.28,
       "core_repos": [
         "anthropics/claude-code"
       ],
@@ -1542,7 +1542,7 @@
       "manual_lock": false,
       "builder_weight": 46.0,
       "weight_multiplier": 0.8,
-      "openrank_12m_avg": 2.52,
+      "openrank_12m_avg": 2.53,
       "core_repos": [
         "coze-dev/coze-loop"
       ],
