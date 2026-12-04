@@ -1,6 +1,6 @@
 # GitHub Trend Radar (AI-Agent-Readable Index)
 
-> Last Updated: 2026-12-02
+> Last Updated: 2026-12-04
 > Schema: github-trend-radar-public/v2.0
 > Purpose: Anti-star-farming AI open-source trend radar, high-signal repo index, weighted builder graph, distilled engineering insights, and purged-repo tombstones.
 
