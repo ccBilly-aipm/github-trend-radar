@@ -1,5 +1,5 @@
 window.RADAR_DATA = {
-  "generated_at": "2026-12-08 12:10 UTC",
+  "generated_at": "2026-12-09 13:20 UTC",
   "seeds": {
     "version": "1.0.0",
     "updated_at": "2026-11-27",
@@ -205,7 +205,7 @@ window.RADAR_DATA = {
         "force_deep_read": false
       }
     },
-    "updated_at": "2026-12-08",
+    "updated_at": "2026-12-09",
     "items": {
       "anthropics/skills": {
         "full_name": "anthropics/skills",
@@ -231,11 +231,11 @@ window.RADAR_DATA = {
         "one_liner": "Anthropic 官方 Agent Skills 规范与示例库：用 SKILL.md + scripts/references 把可复用工作流封装成按需加载的技能包。",
         "card_path": "db/repos/anthropics__skills.md",
         "snapshot": {
-          "stars": 205739,
+          "stars": 206184,
           "last_tag": "",
           "last_sha": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
           "last_tree_hash": "ab70eace09fa",
-          "last_checked_at": "2026-12-08",
+          "last_checked_at": "2026-12-09",
           "last_read_at": "2026-11-28"
         },
         "associated_builders": [
@@ -273,11 +273,11 @@ window.RADAR_DATA = {
         "one_liner": "终端/IDE/桌面的 Coding Agent 发行与插件枢纽：用 hooks、skills、MCP 与遥测把编码代理做成可治理的工作流。",
         "card_path": "db/repos/anthropics__claude-code.md",
         "snapshot": {
-          "stars": 158487,
+          "stars": 158611,
           "last_tag": "v2.1.332",
           "last_sha": "102fafb0953d90cff472b438e443485e7d131d36",
           "last_tree_hash": "afd826d50cb0",
-          "last_checked_at": "2026-12-08",
+          "last_checked_at": "2026-12-09",
           "last_read_at": "2026-11-28"
         },
         "associated_builders": [
@@ -311,11 +311,11 @@ window.RADAR_DATA = {
         "one_liner": "OpenAI 开源本地 Coding Agent（Rust 核心 + CLI/IDE/桌面），以沙箱、审批与多端协同把代码代理落到真实工程。",
         "card_path": "db/repos/openai__codex.md",
         "snapshot": {
-          "stars": 137616,
+          "stars": 137744,
           "last_tag": "rust-v0.172.0",
           "last_sha": "8cae463a69aced7705440acaaa9c9cba2d36e056",
           "last_tree_hash": "98df6e9869d6",
-          "last_checked_at": "2026-12-08",
+          "last_checked_at": "2026-12-09",
           "last_read_at": "2026-11-28"
         },
         "associated_builders": [
@@ -352,11 +352,11 @@ window.RADAR_DATA = {
         "one_liner": "DeepSeek 的『一切皆插件』Agent Harness：用 Cordis 插件树与可回滚副作用，让模型、工具、会话与 Agent Loop 全部可替换。",
         "card_path": "db/repos/deepseek-ai__deepseek-harness.md",
         "snapshot": {
-          "stars": 292206,
+          "stars": 292623,
           "last_tag": "dsh-v0.2.3-alpha.2",
           "last_sha": "4b399c39a6d1479cd84ca591b4d7c88e24d38a96",
           "last_tree_hash": "16b826b1e4f7",
-          "last_checked_at": "2026-12-08",
+          "last_checked_at": "2026-12-09",
           "last_read_at": "2026-11-28"
         },
         "associated_builders": [
@@ -392,11 +392,11 @@ window.RADAR_DATA = {
         "one_liner": "跑在自己设备上的个人助理网关：Gateway + 20 多个聊天渠道 + 设备节点，把 Personal Agent 变成常驻本地基础设施。",
         "card_path": "db/repos/openclaw__openclaw.md",
         "snapshot": {
-          "stars": 395842,
+          "stars": 395907,
           "last_tag": "v2026.11.10",
           "last_sha": "f75bd912f3fd947a9ded4176fd19238e97a06529",
           "last_tree_hash": "cdc648ca359b",
-          "last_checked_at": "2026-12-08",
+          "last_checked_at": "2026-12-09",
           "last_read_at": "2026-11-28"
         },
         "associated_builders": [
@@ -431,11 +431,11 @@ window.RADAR_DATA = {
         "one_liner": "Google 的终端 Coding Agent：TypeScript monorepo + MCP/Extensions/hooks/skills，面向 Gemini Code Assist 企业版做可治理的本地编码工作流。",
         "card_path": "db/repos/google-gemini__gemini-cli.md",
         "snapshot": {
-          "stars": 109770,
+          "stars": 109813,
           "last_tag": "v0.71.1",
           "last_sha": "60f8082b14ffa7f10b608270232f3f57b5abbec8",
           "last_tree_hash": "74e6f9be1143",
-          "last_checked_at": "2026-12-08",
+          "last_checked_at": "2026-12-09",
           "last_read_at": "2026-11-28"
         },
         "associated_builders": [
@@ -469,11 +469,11 @@ window.RADAR_DATA = {
         "one_liner": "MCP 官方参考 Server 集合：7 个活跃示范 server + 每周安全修复，是协议契约与工具参数安全的事实基准。",
         "card_path": "db/repos/modelcontextprotocol__servers.md",
         "snapshot": {
-          "stars": 92644,
+          "stars": 92679,
           "last_tag": "v2.6.0",
           "last_sha": "b502fd9fc711de7285977396db3b8a732d1c9f64",
           "last_tree_hash": "f52410a2cb3c",
-          "last_checked_at": "2026-12-08",
+          "last_checked_at": "2026-12-09",
           "last_read_at": "2026-11-28"
         },
         "associated_builders": [
@@ -507,11 +507,11 @@ window.RADAR_DATA = {
         "one_liner": "Python 版 MCP 框架：内置 OAuth、schema 校验、订阅、后台任务与 Skills 代理，把 MCP 从 demo 推到生产应用层。",
         "card_path": "db/repos/PrefectHQ__fastmcp.md",
         "snapshot": {
-          "stars": 28901,
+          "stars": 28918,
           "last_tag": "v4.2.6",
           "last_sha": "a337640e424b98cb452ed58f5af408c3cdb4bbed",
           "last_tree_hash": "df34d2beb694",
-          "last_checked_at": "2026-12-08",
+          "last_checked_at": "2026-12-09",
           "last_read_at": "2026-11-28"
         },
         "associated_builders": [
@@ -545,11 +545,11 @@ window.RADAR_DATA = {
         "one_liner": "浏览器 Agent 的库+CLI+云三件套：用 bu-4.0 与 stealth 云浏览器把无 API 网站的执行闭环产品化。",
         "card_path": "db/repos/browser-use__browser-use.md",
         "snapshot": {
-          "stars": 123030,
+          "stars": 123114,
           "last_tag": "1.0.9",
           "last_sha": "456ff150afb8fd09fc32db1a0d4d64bd85c505cd",
           "last_tree_hash": "d0f3c606be58",
-          "last_checked_at": "2026-12-08",
+          "last_checked_at": "2026-12-09",
           "last_read_at": "2026-11-28"
         },
         "associated_builders": [
@@ -584,11 +584,11 @@ window.RADAR_DATA = {
         "one_liner": "字节 long-horizon SuperAgent harness：子代理/记忆/沙箱/Skills/消息网关，v2.2 转向多实例与可信委派的部署级平台。",
         "card_path": "db/repos/bytedance__deer-flow.md",
         "snapshot": {
-          "stars": 86259,
+          "stars": 86298,
           "last_tag": "v2.2.0",
           "last_sha": "712feb5ae840a37530e33f004bc111579cb07862",
           "last_tree_hash": "87868a5eb637",
-          "last_checked_at": "2026-12-08",
+          "last_checked_at": "2026-12-09",
           "last_read_at": "2026-11-28"
         },
         "associated_builders": [
@@ -622,11 +622,11 @@ window.RADAR_DATA = {
         "one_liner": "字节 Coze 的开源 Agent 优化平台：Prompt 开发、评测实验、Trace 观测三段闭环，Go DDD + React；Release 节奏与代码活跃脱节。",
         "card_path": "db/repos/coze-dev__coze-loop.md",
         "snapshot": {
-          "stars": 5812,
+          "stars": 5815,
           "last_tag": "v1.5.1",
           "last_sha": "36b9796878604bc87e0fadd047dc27e89dfe8c26",
           "last_tree_hash": "c2ff9d98d617",
-          "last_checked_at": "2026-12-08",
+          "last_checked_at": "2026-12-09",
           "last_read_at": "2026-11-28"
         },
         "associated_builders": [
@@ -661,11 +661,11 @@ window.RADAR_DATA = {
         "one_liner": "腾讯开源的企业知识平台：RAG + 推理 Agent + 自维护 Wiki，覆盖飞书/Confluence 等多源与 IM 分发；评分已用 GitHub API 近 30 天实测校准。",
         "card_path": "db/repos/tencent__weknora.md",
         "snapshot": {
-          "stars": 39119,
+          "stars": 39194,
           "last_tag": "v0.9.1",
           "last_sha": "c3786353b79b0541ebd5c37b40b6fbd905053ef6",
           "last_tree_hash": "ddfec49ac57b",
-          "last_checked_at": "2026-12-08",
+          "last_checked_at": "2026-12-09",
           "last_read_at": "2026-11-28"
         },
         "associated_builders": [
@@ -698,11 +698,11 @@ window.RADAR_DATA = {
         "one_liner": "C/C++ LLM 推理引擎与 GGUF 生态核心：多后端、量化前沿、每日构建，本地/端侧推理事实标准。",
         "card_path": "db/repos/ggml-org__llama.cpp.md",
         "snapshot": {
-          "stars": 138159,
+          "stars": 138429,
           "last_tag": "v1.1.0",
           "last_sha": "8e23278c7c36f4429fb237467d50e2935a91e655",
           "last_tree_hash": "f6d3002c8965",
-          "last_checked_at": "2026-12-08",
+          "last_checked_at": "2026-12-09",
           "last_read_at": "2026-11-28"
         },
         "associated_builders": [
@@ -738,11 +738,11 @@ window.RADAR_DATA = {
         "one_liner": "OpenAI/Anthropic 兼容的自托管 AI Gateway：统一 100+ LLM 的 SSE streaming 与 tool calls 代理，带成本追踪、日志与 MCP Gateway。",
         "card_path": "db/repos/BerriAI__litellm.md",
         "snapshot": {
-          "stars": 64730,
+          "stars": 64813,
           "last_tag": "v1.111.0",
           "last_sha": "8e695e5bd2e0cb1ea0e19101d0bec2aab3cc044a",
           "last_tree_hash": "7948588e91e6",
-          "last_checked_at": "2026-12-08",
+          "last_checked_at": "2026-12-09",
           "last_read_at": "2026-11-28"
         },
         "associated_builders": [],
@@ -769,11 +769,11 @@ window.RADAR_DATA = {
         "one_liner": "Netflix 出身的 durable workflow/Agent 执行引擎：idempotency key 幂等启动、pause/resume、retry 与完整 event history。",
         "card_path": "db/repos/conductor-oss__conductor.md",
         "snapshot": {
-          "stars": 32551,
+          "stars": 32563,
           "last_tag": "v3.34.5",
           "last_sha": "f7c6772ffaac5510fff6e654edae063d4239fe7b",
           "last_tree_hash": "38ba2724ad0f",
-          "last_checked_at": "2026-12-08",
+          "last_checked_at": "2026-12-09",
           "last_read_at": "2026-11-28"
         },
         "associated_builders": [],
@@ -801,11 +801,11 @@ window.RADAR_DATA = {
         "one_liner": "Kubernetes/edge 的 durable execution runtime：Workflow + Actors + Pub/Sub，提供 pause/resume、history API、retries 与访问策略。",
         "card_path": "db/repos/dapr__dapr.md",
         "snapshot": {
-          "stars": 26235,
+          "stars": 26239,
           "last_tag": "v1.19.2",
           "last_sha": "35d4f504b1771262c34d26aa4819166c95f00779",
           "last_tree_hash": "5da0920b6803",
-          "last_checked_at": "2026-12-08",
+          "last_checked_at": "2026-12-09",
           "last_read_at": "2026-11-28"
         },
         "associated_builders": [],
@@ -835,11 +835,11 @@ window.RADAR_DATA = {
         "one_liner": "TypeScript AI Gateway：OpenAI 兼容路由多 provider LLM，SSE streaming 与 tool calls 转换、guardrails 与请求日志，含 MCP Gateway。",
         "card_path": "db/repos/Portkey-AI__gateway.md",
         "snapshot": {
-          "stars": 13491,
+          "stars": 13495,
           "last_tag": "v1.15.2",
           "last_sha": "669825cbe89ee51569918b8f78a9db486fd69dd4",
           "last_tree_hash": "88e70f5375e3",
-          "last_checked_at": "2026-12-08",
+          "last_checked_at": "2026-12-09",
           "last_read_at": "2026-11-28"
         },
         "associated_builders": [],
@@ -868,11 +868,11 @@ window.RADAR_DATA = {
         "one_liner": "单二进制 self-hosted workflow engine：YAML DAG 调度、retry、human task 暂停/恢复与 run history，支持 coordinator/worker 分布式派单。",
         "card_path": "db/repos/dagucloud__dagu.md",
         "snapshot": {
-          "stars": 4781,
+          "stars": 4787,
           "last_tag": "v2.27.0",
           "last_sha": "6895a0b537d9a0f830ba8bfed9884ac007813484",
           "last_tree_hash": "9a284619cde1",
-          "last_checked_at": "2026-12-08",
+          "last_checked_at": "2026-12-09",
           "last_read_at": "2026-11-28"
         },
         "associated_builders": [],
@@ -900,11 +900,11 @@ window.RADAR_DATA = {
         "one_liner": "自托管网页归档器，以 Crawl、Snapshot 和 ArchiveResult 组织多格式保存与失败插件重跑。",
         "card_path": "db/repos/ArchiveBox__ArchiveBox.md",
         "snapshot": {
-          "stars": 29169,
+          "stars": 29182,
           "last_tag": "v0.9.77",
           "last_sha": "3396d164ca5013547d5470b81eee72f76d05128b",
           "last_tree_hash": "1edd01a1f445",
-          "last_checked_at": "2026-12-08",
+          "last_checked_at": "2026-12-09",
           "last_read_at": "2026-11-30"
         },
         "associated_builders": [],
@@ -932,11 +932,11 @@ window.RADAR_DATA = {
         "one_liner": "面向团队的自托管收藏与网页留存工具，通过浏览器 worker 生成可读正文、图像、PDF 与离线页面。",
         "card_path": "db/repos/linkwarden__linkwarden.md",
         "snapshot": {
-          "stars": 20642,
+          "stars": 20648,
           "last_tag": "v2.17.0",
           "last_sha": "24adcc146ba356632859a1e8adb4bffae2874d11",
           "last_tree_hash": "92115a4956b8",
-          "last_checked_at": "2026-12-08",
+          "last_checked_at": "2026-12-09",
           "last_read_at": "2026-11-30"
         },
         "associated_builders": [],
@@ -966,11 +966,11 @@ window.RADAR_DATA = {
         "one_liner": "Firefox Reader View 使用的 DOM 正文提取库，输出正文、作者与站点等元数据。",
         "card_path": "db/repos/mozilla__readability.md",
         "snapshot": {
-          "stars": 11575,
+          "stars": 11577,
           "last_tag": "0.6.0",
           "last_sha": "ab4027a8b37669745016869a37a504727992b2ba",
           "last_tree_hash": "9366b0abb582",
-          "last_checked_at": "2026-12-08",
+          "last_checked_at": "2026-12-09",
           "last_read_at": "2026-11-30"
         },
         "associated_builders": [],
@@ -998,11 +998,11 @@ window.RADAR_DATA = {
         "one_liner": "Python 网页正文与元数据提取器，支持精度/召回级联、来源候选与离线结构化输出。",
         "card_path": "db/repos/adbar__trafilatura.md",
         "snapshot": {
-          "stars": 7308,
+          "stars": 7310,
           "last_tag": "v2.4.0",
           "last_sha": "f2345ea79039820140c667c5e842856544f9b011",
           "last_tree_hash": "86ec9d08454f",
-          "last_checked_at": "2026-12-08",
+          "last_checked_at": "2026-12-09",
           "last_read_at": "2026-11-30"
         },
         "associated_builders": [],
@@ -1030,11 +1030,11 @@ window.RADAR_DATA = {
         "one_liner": "Go 模型与 MCP 网关，分离路由、上游失败回退、虚拟密钥政策以及尝试级用量记录。",
         "card_path": "db/repos/maximhq__bifrost.md",
         "snapshot": {
-          "stars": 10294,
+          "stars": 10320,
           "last_tag": "transports/v2.7.0",
           "last_sha": "38e217088aad3e87e8fee6b2f8ea2c666f0d037f",
           "last_tree_hash": "df36b73a5de0",
-          "last_checked_at": "2026-12-08",
+          "last_checked_at": "2026-12-09",
           "last_read_at": "2026-11-30"
         },
         "associated_builders": [],
@@ -1064,11 +1064,11 @@ window.RADAR_DATA = {
         "one_liner": "LLM 观测与兼容网关，显式枚举自带密钥和平台付费尝试，并在执行器中接入余额预留及指标。",
         "card_path": "db/repos/Helicone__helicone.md",
         "snapshot": {
-          "stars": 6308,
+          "stars": 6313,
           "last_tag": "v2025.08.21-1",
           "last_sha": "9254d10e5f11af76912f050e6198f274abc2f005",
           "last_tree_hash": "b16eaed03c76",
-          "last_checked_at": "2026-12-08",
+          "last_checked_at": "2026-12-09",
           "last_read_at": "2026-11-30"
         },
         "associated_builders": [],
@@ -1098,11 +1098,11 @@ window.RADAR_DATA = {
         "one_liner": "Agent Skill 对照评测基准，以固定任务、容器、Oracle 和独立 verifier 比较宿主及有无 Skill 的结果。",
         "card_path": "db/repos/benchflow-ai__skillsbench.md",
         "snapshot": {
-          "stars": 1957,
+          "stars": 1962,
           "last_tag": "v1.1",
           "last_sha": "2adce5ab404c0820cb791486f27c44f09df4cfde",
           "last_tree_hash": "f3d3d432a475",
-          "last_checked_at": "2026-12-08",
+          "last_checked_at": "2026-12-09",
           "last_read_at": "2026-11-30"
         },
         "associated_builders": [],
@@ -1138,7 +1138,7 @@ window.RADAR_DATA = {
         "last_checked_at": "YYYY-MM-DD"
       }
     },
-    "updated_at": "2026-12-08",
+    "updated_at": "2026-12-09",
     "items": {
       "karpathy": {
         "login": "karpathy",
@@ -1153,7 +1153,7 @@ window.RADAR_DATA = {
           "karpathy/llm-council"
         ],
         "recent_signals_30d": [],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "simonw": {
         "login": "simonw",
@@ -1169,7 +1169,7 @@ window.RADAR_DATA = {
           "simonw/tools"
         ],
         "recent_signals_30d": [],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "steipete": {
         "login": "steipete",
@@ -1195,7 +1195,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "jlowin": {
         "login": "jlowin",
@@ -1221,7 +1221,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "ggerganov": {
         "login": "ggerganov",
@@ -1246,7 +1246,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "rlancemartin": {
         "login": "rlancemartin",
@@ -1272,7 +1272,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "klazuka": {
         "login": "klazuka",
@@ -1298,7 +1298,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "cj-ant": {
         "login": "cj-ant",
@@ -1324,7 +1324,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "peterlai-ant": {
         "login": "peterlai-ant",
@@ -1350,7 +1350,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "ericharmeling": {
         "login": "ericharmeling",
@@ -1376,7 +1376,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "poteat": {
         "login": "poteat",
@@ -1403,7 +1403,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "bcherny": {
         "login": "bcherny",
@@ -1430,7 +1430,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "ant-kurt": {
         "login": "ant-kurt",
@@ -1457,7 +1457,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "ashwin-ant": {
         "login": "ashwin-ant",
@@ -1484,7 +1484,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "bogini": {
         "login": "bogini",
@@ -1511,7 +1511,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "jif-oai": {
         "login": "jif-oai",
@@ -1537,7 +1537,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "etraut-openai": {
         "login": "etraut-openai",
@@ -1563,7 +1563,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "bolinfest": {
         "login": "bolinfest",
@@ -1589,7 +1589,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "pakrym-oai": {
         "login": "pakrym-oai",
@@ -1615,7 +1615,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "aibrahim-oai": {
         "login": "aibrahim-oai",
@@ -1641,7 +1641,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "scidomino": {
         "login": "scidomino",
@@ -1668,7 +1668,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "NTaylorMullen": {
         "login": "NTaylorMullen",
@@ -1695,7 +1695,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "abhipatel12": {
         "login": "abhipatel12",
@@ -1722,7 +1722,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "jacob314": {
         "login": "jacob314",
@@ -1749,7 +1749,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "SandyTao520": {
         "login": "SandyTao520",
@@ -1776,7 +1776,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "tianyicui": {
         "login": "tianyicui",
@@ -1802,7 +1802,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "LegGasai": {
         "login": "LegGasai",
@@ -1828,7 +1828,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "imccyu": {
         "login": "imccyu",
@@ -1854,7 +1854,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "CreatixChu": {
         "login": "CreatixChu",
@@ -1880,7 +1880,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "turtle1999": {
         "login": "turtle1999",
@@ -1906,7 +1906,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "cliffhall": {
         "login": "cliffhall",
@@ -1932,7 +1932,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "olaservo": {
         "login": "olaservo",
@@ -1958,7 +1958,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "tadasant": {
         "login": "tadasant",
@@ -1984,7 +1984,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "jspahrsummers": {
         "login": "jspahrsummers",
@@ -2010,7 +2010,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "dsp-ant": {
         "login": "dsp-ant",
@@ -2036,7 +2036,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "zzstoatzz": {
         "login": "zzstoatzz",
@@ -2062,7 +2062,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "strawgate": {
         "login": "strawgate",
@@ -2088,7 +2088,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "asasemahmed": {
         "login": "asasemahmed",
@@ -2114,7 +2114,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "chrisguidry": {
         "login": "chrisguidry",
@@ -2140,7 +2140,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "vincentkoc": {
         "login": "vincentkoc",
@@ -2166,7 +2166,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "shakkernerd": {
         "login": "shakkernerd",
@@ -2192,7 +2192,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "obviyus": {
         "login": "obviyus",
@@ -2218,7 +2218,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "RomneyDa": {
         "login": "RomneyDa",
@@ -2244,7 +2244,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "MagMueller": {
         "login": "MagMueller",
@@ -2270,7 +2270,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "pirate": {
         "login": "pirate",
@@ -2296,7 +2296,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "gregpr07": {
         "login": "gregpr07",
@@ -2322,7 +2322,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "mertunsall": {
         "login": "mertunsall",
@@ -2348,7 +2348,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "sauravpanda": {
         "login": "sauravpanda",
@@ -2374,7 +2374,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "MagicCube": {
         "login": "MagicCube",
@@ -2401,7 +2401,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "WillemJiang": {
         "login": "WillemJiang",
@@ -2428,7 +2428,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "hetaoBackend": {
         "login": "hetaoBackend",
@@ -2455,7 +2455,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "henry-byted": {
         "login": "henry-byted",
@@ -2482,7 +2482,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "hyeonsang010716": {
         "login": "hyeonsang010716",
@@ -2509,7 +2509,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "ulivz": {
         "login": "ulivz",
@@ -2524,7 +2524,7 @@ window.RADAR_DATA = {
           "bytedance/ui-tars-desktop"
         ],
         "recent_signals_30d": [],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "ycjcl868": {
         "login": "ycjcl868",
@@ -2539,7 +2539,7 @@ window.RADAR_DATA = {
           "bytedance/ui-tars-desktop"
         ],
         "recent_signals_30d": [],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "ZhaoHeh": {
         "login": "ZhaoHeh",
@@ -2554,7 +2554,7 @@ window.RADAR_DATA = {
           "bytedance/ui-tars-desktop"
         ],
         "recent_signals_30d": [],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "cjraft": {
         "login": "cjraft",
@@ -2569,7 +2569,7 @@ window.RADAR_DATA = {
           "bytedance/ui-tars-desktop"
         ],
         "recent_signals_30d": [],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "skychx": {
         "login": "skychx",
@@ -2584,7 +2584,7 @@ window.RADAR_DATA = {
           "bytedance/ui-tars-desktop"
         ],
         "recent_signals_30d": [],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "lsy357": {
         "login": "lsy357",
@@ -2599,7 +2599,7 @@ window.RADAR_DATA = {
           "coze-dev/coze-loop"
         ],
         "recent_signals_30d": [],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "tpfz": {
         "login": "tpfz",
@@ -2614,7 +2614,7 @@ window.RADAR_DATA = {
           "coze-dev/coze-loop"
         ],
         "recent_signals_30d": [],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "kidkidkid": {
         "login": "kidkidkid",
@@ -2629,7 +2629,7 @@ window.RADAR_DATA = {
           "coze-dev/coze-loop"
         ],
         "recent_signals_30d": [],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "mocayo": {
         "login": "mocayo",
@@ -2644,7 +2644,7 @@ window.RADAR_DATA = {
           "coze-dev/coze-loop"
         ],
         "recent_signals_30d": [],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "cuichen01": {
         "login": "cuichen01",
@@ -2659,7 +2659,7 @@ window.RADAR_DATA = {
           "coze-dev/coze-loop"
         ],
         "recent_signals_30d": [],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "tqfang": {
         "login": "tqfang",
@@ -2674,7 +2674,7 @@ window.RADAR_DATA = {
           "Tencent/SelfEvolvingAgent"
         ],
         "recent_signals_30d": [],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "zhangce01": {
         "login": "zhangce01",
@@ -2689,7 +2689,7 @@ window.RADAR_DATA = {
           "Tencent/SelfEvolvingAgent"
         ],
         "recent_signals_30d": [],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "lyingbug": {
         "login": "lyingbug",
@@ -2716,7 +2716,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "voidkey": {
         "login": "voidkey",
@@ -2743,7 +2743,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "begoniezhao": {
         "login": "begoniezhao",
@@ -2770,7 +2770,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "Winoren": {
         "login": "Winoren",
@@ -2797,7 +2797,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "Yzzz88": {
         "login": "Yzzz88",
@@ -2824,7 +2824,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "ngxson": {
         "login": "ngxson",
@@ -2849,7 +2849,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "JohannesGaessler": {
         "login": "JohannesGaessler",
@@ -2874,7 +2874,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "CISC": {
         "login": "CISC",
@@ -2899,7 +2899,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       },
       "slaren": {
         "login": "slaren",
@@ -2924,7 +2924,7 @@ window.RADAR_DATA = {
             "observed_at": "2026-11-28"
           }
         ],
-        "last_checked_at": "2026-12-08"
+        "last_checked_at": "2026-12-09"
       }
     }
   },
