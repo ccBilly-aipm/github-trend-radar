@@ -6,7 +6,7 @@
 [![CI Validate](https://github.com/ccBilly-aipm/github-trend-radar/actions/workflows/ci-validate.yml/badge.svg)](https://github.com/ccBilly-aipm/github-trend-radar/actions/workflows/ci-validate.yml)
 [![Daily Public Refresh](https://github.com/ccBilly-aipm/github-trend-radar/actions/workflows/daily-public-refresh.yml/badge.svg)](https://github.com/ccBilly-aipm/github-trend-radar/actions/workflows/daily-public-refresh.yml)
 [![Python 3.9+ Stdlib Only](https://img.shields.io/badge/python-3.9%2B%20stdlib%20only-3776AB)](https://www.python.org/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 
 **Live Dashboard (GitHub Pages)**：[https://ccBilly-aipm.github.io/github-trend-radar/](https://ccBilly-aipm.github.io/github-trend-radar/)  
 **For AI Agents (Zero-Scrape Entrypoints)**：[`llms.txt`](llms.txt) · [`public_trends.json`](public_trends.json) · [`db/insights/`](db/insights/README.md) · [`db/tombstones.json`](db/tombstones.json)
@@ -175,4 +175,4 @@ python3 scripts/worker_runner.py --adapter traecli --dry-run
 
 ## License
 
-[MIT License](LICENSE)
+[MITNC-1.0（MIT + NO CLAUDE）](LICENSE)
