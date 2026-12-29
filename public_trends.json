@@ -1,6 +1,6 @@
 {
   "schema": "github-trend-radar-public/v2.0",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "scoring_version": "1.1.0",
   "lifecycle_policy_version": "2.0.0",
   "scoring_summary": {
@@ -10,234 +10,7 @@
     "star_momentum": 0.2
   },
   "indexed_repos_count": 24,
-  "trend_clusters_30d": [
-    {
-      "tag": "agent-skills",
-      "weight_sum": 33.3,
-      "builders": [
-        "MagicCube",
-        "NTaylorMullen",
-        "RomneyDa",
-        "SandyTao520",
-        "WillemJiang",
-        "abhipatel12",
-        "ant-kurt",
-        "asasemahmed",
-        "ashwin-ant",
-        "bcherny",
-        "bogini",
-        "chrisguidry",
-        "cj-ant",
-        "ericharmeling",
-        "henry-byted",
-        "hetaoBackend",
-        "hyeonsang010716",
-        "jacob314",
-        "jlowin",
-        "klazuka",
-        "obviyus",
-        "peterlai-ant",
-        "poteat",
-        "rlancemartin",
-        "scidomino",
-        "shakkernerd",
-        "steipete",
-        "strawgate",
-        "vincentkoc",
-        "zzstoatzz"
-      ]
-    },
-    {
-      "tag": "agent-sandbox",
-      "weight_sum": 27.1,
-      "builders": [
-        "CreatixChu",
-        "LegGasai",
-        "MagicCube",
-        "RomneyDa",
-        "WillemJiang",
-        "Winoren",
-        "Yzzz88",
-        "aibrahim-oai",
-        "begoniezhao",
-        "bolinfest",
-        "etraut-openai",
-        "henry-byted",
-        "hetaoBackend",
-        "hyeonsang010716",
-        "imccyu",
-        "jif-oai",
-        "lyingbug",
-        "obviyus",
-        "pakrym-oai",
-        "shakkernerd",
-        "steipete",
-        "tianyicui",
-        "turtle1999",
-        "vincentkoc",
-        "voidkey"
-      ]
-    },
-    {
-      "tag": "mcp-server",
-      "weight_sum": 20.3,
-      "builders": [
-        "MagMueller",
-        "ant-kurt",
-        "asasemahmed",
-        "ashwin-ant",
-        "bcherny",
-        "bogini",
-        "chrisguidry",
-        "cliffhall",
-        "dsp-ant",
-        "gregpr07",
-        "jlowin",
-        "jspahrsummers",
-        "mertunsall",
-        "olaservo",
-        "pirate",
-        "poteat",
-        "sauravpanda",
-        "strawgate",
-        "tadasant",
-        "zzstoatzz"
-      ]
-    },
-    {
-      "tag": "tool-calling",
-      "weight_sum": 19.6,
-      "builders": [
-        "CreatixChu",
-        "LegGasai",
-        "asasemahmed",
-        "chrisguidry",
-        "cj-ant",
-        "cliffhall",
-        "dsp-ant",
-        "ericharmeling",
-        "imccyu",
-        "jlowin",
-        "jspahrsummers",
-        "klazuka",
-        "olaservo",
-        "peterlai-ant",
-        "rlancemartin",
-        "strawgate",
-        "tadasant",
-        "tianyicui",
-        "turtle1999",
-        "zzstoatzz"
-      ]
-    },
-    {
-      "tag": "coding-agent",
-      "weight_sum": 16.2,
-      "builders": [
-        "NTaylorMullen",
-        "SandyTao520",
-        "abhipatel12",
-        "aibrahim-oai",
-        "ant-kurt",
-        "ashwin-ant",
-        "bcherny",
-        "bogini",
-        "bolinfest",
-        "etraut-openai",
-        "jacob314",
-        "jif-oai",
-        "pakrym-oai",
-        "poteat",
-        "scidomino"
-      ]
-    },
-    {
-      "tag": "cli-workflow",
-      "weight_sum": 16.2,
-      "builders": [
-        "NTaylorMullen",
-        "SandyTao520",
-        "abhipatel12",
-        "aibrahim-oai",
-        "ant-kurt",
-        "ashwin-ant",
-        "bcherny",
-        "bogini",
-        "bolinfest",
-        "etraut-openai",
-        "jacob314",
-        "jif-oai",
-        "pakrym-oai",
-        "poteat",
-        "scidomino"
-      ]
-    },
-    {
-      "tag": "agent-harness",
-      "weight_sum": 8.7,
-      "builders": [
-        "CreatixChu",
-        "LegGasai",
-        "NTaylorMullen",
-        "SandyTao520",
-        "abhipatel12",
-        "imccyu",
-        "jacob314",
-        "scidomino",
-        "tianyicui",
-        "turtle1999"
-      ]
-    },
-    {
-      "tag": "document-parsing",
-      "weight_sum": 8.0,
-      "builders": [
-        "Winoren",
-        "Yzzz88",
-        "begoniezhao",
-        "cj-ant",
-        "ericharmeling",
-        "klazuka",
-        "lyingbug",
-        "peterlai-ant",
-        "rlancemartin",
-        "voidkey"
-      ]
-    },
-    {
-      "tag": "personal-agent",
-      "weight_sum": 7.6,
-      "builders": [
-        "RomneyDa",
-        "obviyus",
-        "shakkernerd",
-        "steipete",
-        "vincentkoc"
-      ]
-    },
-    {
-      "tag": "local-inference",
-      "weight_sum": 6.9,
-      "builders": [
-        "CISC",
-        "JohannesGaessler",
-        "ggerganov",
-        "ngxson",
-        "slaren"
-      ]
-    },
-    {
-      "tag": "quantization",
-      "weight_sum": 6.9,
-      "builders": [
-        "CISC",
-        "JohannesGaessler",
-        "ggerganov",
-        "ngxson",
-        "slaren"
-      ]
-    }
-  ],
+  "trend_clusters_30d": [],
   "top_repos": [
     {
       "full_name": "openai/codex",
@@ -258,7 +31,7 @@
         "agent-sandbox"
       ],
       "one_liner": "OpenAI 开源本地 Coding Agent（Rust 核心 + CLI/IDE/桌面），以沙箱、审批与多端协同把代码代理落到真实工程。",
-      "stars": 140358,
+      "stars": 140523,
       "last_tag": "rust-v0.172.0",
       "last_read_at": "2026-11-28"
     },
@@ -281,7 +54,7 @@
         "agent-sandbox"
       ],
       "one_liner": "跑在自己设备上的个人助理网关：Gateway + 20 多个聊天渠道 + 设备节点，把 Personal Agent 变成常驻本地基础设施。",
-      "stars": 396947,
+      "stars": 397007,
       "last_tag": "v2026.11.10",
       "last_read_at": "2026-11-28"
     },
@@ -305,7 +78,7 @@
         "mcp-server"
       ],
       "one_liner": "终端/IDE/桌面的 Coding Agent 发行与插件枢纽：用 hooks、skills、MCP 与遥测把编码代理做成可治理的工作流。",
-      "stars": 160750,
+      "stars": 160854,
       "last_tag": "v2.1.332",
       "last_read_at": "2026-11-28"
     },
@@ -327,7 +100,7 @@
         "quantization"
       ],
       "one_liner": "C/C++ LLM 推理引擎与 GGUF 生态核心：多后端、量化前沿、每日构建，本地/端侧推理事实标准。",
-      "stars": 141011,
+      "stars": 141129,
       "last_tag": "v1.1.0",
       "last_read_at": "2026-11-28"
     },
@@ -351,7 +124,7 @@
         "agent-sandbox"
       ],
       "one_liner": "腾讯开源的企业知识平台：RAG + 推理 Agent + 自维护 Wiki，覆盖飞书/Confluence 等多源与 IM 分发；评分已用 GitHub API 近 30 天实测校准。",
-      "stars": 40170,
+      "stars": 40226,
       "last_tag": "v0.9.1",
       "last_read_at": "2026-11-28"
     },
@@ -374,7 +147,7 @@
         "agent-sandbox"
       ],
       "one_liner": "DeepSeek 的『一切皆插件』Agent Harness：用 Cordis 插件树与可回滚副作用，让模型、工具、会话与 Agent Loop 全部可替换。",
-      "stars": 301432,
+      "stars": 301964,
       "last_tag": "dsh-v0.2.3-alpha.2",
       "last_read_at": "2026-11-28"
     },
@@ -398,7 +171,7 @@
         "agent-sandbox"
       ],
       "one_liner": "字节 long-horizon SuperAgent harness：子代理/记忆/沙箱/Skills/消息网关，v2.2 转向多实例与可信委派的部署级平台。",
-      "stars": 86870,
+      "stars": 87291,
       "last_tag": "v2.2.0",
       "last_read_at": "2026-11-28"
     },
@@ -421,7 +194,7 @@
         "agent-skills"
       ],
       "one_liner": "Python 版 MCP 框架：内置 OAuth、schema 校验、订阅、后台任务与 Skills 代理，把 MCP 从 demo 推到生产应用层。",
-      "stars": 29153,
+      "stars": 29169,
       "last_tag": "v4.2.6",
       "last_read_at": "2026-11-28"
     },
@@ -445,7 +218,7 @@
         "agent-skills"
       ],
       "one_liner": "Google 的终端 Coding Agent：TypeScript monorepo + MCP/Extensions/hooks/skills，面向 Gemini Code Assist 企业版做可治理的本地编码工作流。",
-      "stars": 110333,
+      "stars": 110378,
       "last_tag": "v0.71.1",
       "last_read_at": "2026-11-28"
     },
@@ -468,7 +241,7 @@
         "document-parsing"
       ],
       "one_liner": "Anthropic 官方 Agent Skills 规范与示例库：用 SKILL.md + scripts/references 把可复用工作流封装成按需加载的技能包。",
-      "stars": 212930,
+      "stars": 213302,
       "last_tag": "",
       "last_read_at": "2026-11-28"
     },
@@ -491,7 +264,7 @@
         "local-memory"
       ],
       "one_liner": "MCP 官方参考 Server 集合：7 个活跃示范 server + 每周安全修复，是协议契约与工具参数安全的事实基准。",
-      "stars": 93260,
+      "stars": 93278,
       "last_tag": "v2.6.0",
       "last_read_at": "2026-11-28"
     },
@@ -514,7 +287,7 @@
         "mcp-server"
       ],
       "one_liner": "浏览器 Agent 的库+CLI+云三件套：用 bu-4.0 与 stealth 云浏览器把无 API 网站的执行闭环产品化。",
-      "stars": 124541,
+      "stars": 124611,
       "last_tag": "1.0.9",
       "last_read_at": "2026-11-28"
     },
@@ -537,7 +310,7 @@
         "tool-calling"
       ],
       "one_liner": "OpenAI/Anthropic 兼容的自托管 AI Gateway：统一 100+ LLM 的 SSE streaming 与 tool calls 代理，带成本追踪、日志与 MCP Gateway。",
-      "stars": 66271,
+      "stars": 66337,
       "last_tag": "v1.111.0",
       "last_read_at": "2026-11-28"
     },
@@ -560,7 +333,7 @@
         "security-guardrails"
       ],
       "one_liner": "Go 模型与 MCP 网关，分离路由、上游失败回退、虚拟密钥政策以及尝试级用量记录。",
-      "stars": 10715,
+      "stars": 10729,
       "last_tag": "transports/v2.7.0",
       "last_read_at": "2026-11-30"
     },
@@ -582,7 +355,7 @@
         "observability"
       ],
       "one_liner": "单二进制 self-hosted workflow engine：YAML DAG 调度、retry、human task 暂停/恢复与 run history，支持 coordinator/worker 分布式派单。",
-      "stars": 4968,
+      "stars": 4984,
       "last_tag": "v2.27.0",
       "last_read_at": "2026-11-28"
     },
@@ -605,7 +378,7 @@
         "tool-calling"
       ],
       "one_liner": "TypeScript AI Gateway：OpenAI 兼容路由多 provider LLM，SSE streaming 与 tool calls 转换、guardrails 与请求日志，含 MCP Gateway。",
-      "stars": 13573,
+      "stars": 13577,
       "last_tag": "v1.15.2",
       "last_read_at": "2026-11-28"
     },
@@ -627,7 +400,7 @@
         "observability"
       ],
       "one_liner": "Netflix 出身的 durable workflow/Agent 执行引擎：idempotency key 幂等启动、pause/resume、retry 与完整 event history。",
-      "stars": 32617,
+      "stars": 32618,
       "last_tag": "v3.34.5",
       "last_read_at": "2026-11-28"
     },
@@ -650,7 +423,7 @@
         "security-guardrails"
       ],
       "one_liner": "Kubernetes/edge 的 durable execution runtime：Workflow + Actors + Pub/Sub，提供 pause/resume、history API、retries 与访问策略。",
-      "stars": 26278,
+      "stars": 26281,
       "last_tag": "v1.19.2",
       "last_read_at": "2026-11-28"
     },
@@ -673,7 +446,7 @@
         "cli-workflow"
       ],
       "one_liner": "自托管网页归档器，以 Crawl、Snapshot 和 ArchiveResult 组织多格式保存与失败插件重跑。",
-      "stars": 29274,
+      "stars": 29281,
       "last_tag": "v0.9.77",
       "last_read_at": "2026-11-30"
     },
@@ -696,7 +469,7 @@
         "local-memory"
       ],
       "one_liner": "面向团队的自托管收藏与网页留存工具，通过浏览器 worker 生成可读正文、图像、PDF 与离线页面。",
-      "stars": 20874,
+      "stars": 20884,
       "last_tag": "v2.17.0",
       "last_read_at": "2026-11-30"
     },
@@ -718,7 +491,7 @@
         "security-guardrails"
       ],
       "one_liner": "LLM 观测与兼容网关，显式枚举自带密钥和平台付费尝试，并在执行器中接入余额预留及指标。",
-      "stars": 6336,
+      "stars": 6338,
       "last_tag": "v2025.08.21-1",
       "last_read_at": "2026-11-30"
     },
@@ -741,7 +514,7 @@
         "agent-sandbox"
       ],
       "one_liner": "Agent Skill 对照评测基准，以固定任务、容器、Oracle 和独立 verifier 比较宿主及有无 Skill 的结果。",
-      "stars": 1989,
+      "stars": 1990,
       "last_tag": "v1.1",
       "last_read_at": "2026-11-30"
     },
@@ -764,7 +537,7 @@
         "context-compaction"
       ],
       "one_liner": "Python 网页正文与元数据提取器，支持精度/召回级联、来源候选与离线结构化输出。",
-      "stars": 7392,
+      "stars": 7400,
       "last_tag": "v2.4.0",
       "last_read_at": "2026-11-30"
     },
@@ -786,7 +559,7 @@
         "context-compaction"
       ],
       "one_liner": "Firefox Reader View 使用的 DOM 正文提取库，输出正文、作者与站点等元数据。",
-      "stars": 11597,
+      "stars": 11601,
       "last_tag": "0.6.0",
       "last_read_at": "2026-11-30"
     }

@@ -1,6 +1,6 @@
 # GitHub Trend Radar (AI-Agent-Readable Index)
 
-> Last Updated: 2026-12-28
+> Last Updated: 2026-12-29
 > Schema: github-trend-radar-public/v2.0
 > Purpose: Anti-star-farming AI open-source trend radar, high-signal repo index, weighted builder graph, distilled engineering insights, and purged-repo tombstones.
 
@@ -11,18 +11,6 @@
 - `db/taxonomy.json`: Controlled capability taxonomy.
 - `db/insights/patterns.md`, `anti_patterns.md`, `trend_shifts.md`: Distilled reusable engineering patterns and paradigm shifts.
 - `db/tombstones.json`: Purged/rejected repository ledger with explicit reopen criteria.
-
-## Emerging Trend Clusters (30d)
-- `#agent-skills` (Weight Sum: 33.3 | Builders: @MagicCube, @NTaylorMullen, @RomneyDa, @SandyTao520, @WillemJiang, @abhipatel12, @ant-kurt, @asasemahmed, @ashwin-ant, @bcherny, @bogini, @chrisguidry, @cj-ant, @ericharmeling, @henry-byted, @hetaoBackend, @hyeonsang010716, @jacob314, @jlowin, @klazuka, @obviyus, @peterlai-ant, @poteat, @rlancemartin, @scidomino, @shakkernerd, @steipete, @strawgate, @vincentkoc, @zzstoatzz)
-- `#agent-sandbox` (Weight Sum: 27.1 | Builders: @CreatixChu, @LegGasai, @MagicCube, @RomneyDa, @WillemJiang, @Winoren, @Yzzz88, @aibrahim-oai, @begoniezhao, @bolinfest, @etraut-openai, @henry-byted, @hetaoBackend, @hyeonsang010716, @imccyu, @jif-oai, @lyingbug, @obviyus, @pakrym-oai, @shakkernerd, @steipete, @tianyicui, @turtle1999, @vincentkoc, @voidkey)
-- `#mcp-server` (Weight Sum: 20.3 | Builders: @MagMueller, @ant-kurt, @asasemahmed, @ashwin-ant, @bcherny, @bogini, @chrisguidry, @cliffhall, @dsp-ant, @gregpr07, @jlowin, @jspahrsummers, @mertunsall, @olaservo, @pirate, @poteat, @sauravpanda, @strawgate, @tadasant, @zzstoatzz)
-- `#tool-calling` (Weight Sum: 19.6 | Builders: @CreatixChu, @LegGasai, @asasemahmed, @chrisguidry, @cj-ant, @cliffhall, @dsp-ant, @ericharmeling, @imccyu, @jlowin, @jspahrsummers, @klazuka, @olaservo, @peterlai-ant, @rlancemartin, @strawgate, @tadasant, @tianyicui, @turtle1999, @zzstoatzz)
-- `#coding-agent` (Weight Sum: 16.2 | Builders: @NTaylorMullen, @SandyTao520, @abhipatel12, @aibrahim-oai, @ant-kurt, @ashwin-ant, @bcherny, @bogini, @bolinfest, @etraut-openai, @jacob314, @jif-oai, @pakrym-oai, @poteat, @scidomino)
-- `#cli-workflow` (Weight Sum: 16.2 | Builders: @NTaylorMullen, @SandyTao520, @abhipatel12, @aibrahim-oai, @ant-kurt, @ashwin-ant, @bcherny, @bogini, @bolinfest, @etraut-openai, @jacob314, @jif-oai, @pakrym-oai, @poteat, @scidomino)
-- `#agent-harness` (Weight Sum: 8.7 | Builders: @CreatixChu, @LegGasai, @NTaylorMullen, @SandyTao520, @abhipatel12, @imccyu, @jacob314, @scidomino, @tianyicui, @turtle1999)
-- `#document-parsing` (Weight Sum: 8.0 | Builders: @Winoren, @Yzzz88, @begoniezhao, @cj-ant, @ericharmeling, @klazuka, @lyingbug, @peterlai-ant, @rlancemartin, @voidkey)
-- `#personal-agent` (Weight Sum: 7.6 | Builders: @RomneyDa, @obviyus, @shakkernerd, @steipete, @vincentkoc)
-- `#local-inference` (Weight Sum: 6.9 | Builders: @CISC, @JohannesGaessler, @ggerganov, @ngxson, @slaren)
 
 ## Top Indexed Repositories
 - [openai/codex](https://github.com/openai/codex) (Score: 100.0 | Type: code_runtime | Tags: coding-agent, cli-workflow, agent-sandbox): OpenAI 开源本地 Coding Agent（Rust 核心 + CLI/IDE/桌面），以沙箱、审批与多端协同把代码代理落到真实工程。
